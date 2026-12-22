@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 6 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-6-practice-a" aria-labelledby="lecture-6-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-6-practice-a-title" tabindex="-1">Quiz 6 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which primitive is obtained by evaluating a secure PRF at distinct fixed inputs and concatenating the outputs until they exceed the seed length?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q1"> <span>A trapdoor permutation</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q1" data-correct> <span>A PRG</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q1"> <span>A collision-resistant hash function</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q1"> <span>An authenticated cipher</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> In the random-function hybrid, distinct fixed inputs produce independent uniform blocks. This gives a uniform string of the stretched length.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which result refutes IND-CPA security?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q2"> <span>The adversary requests the encryption of one chosen message.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q2" data-correct> <span>For all sufficiently large \(\lambda\), a PPT adversary guesses \(b\) with probability \(1/2+1/\lambda^3\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q2"> <span>The challenger sends an IV with the challenge.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q2"> <span>A PPT adversary wins with probability \(1/2\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The inverse polynomial \(1/\lambda^3\) is a non-negligible advantage above random guessing.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(F_k\) be a secure PRF with \(n\)-bit output. Which statement about \(H_k(x)=F_k(x)\oplus v\) for a fixed public \(n\)-bit string \(v\) is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q3"> <span>It can only be secure if \(v\) is uniform and secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q3" data-correct> <span>It is a PRF because XOR with \(v\) maps a uniform random function to another one.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q3"> <span>Every output of \(H_k\) equals \(v\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q3"> <span>It is undefined when \(v=0^n\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Output masking is a fixed bijection. Applying it to independent uniform values preserves their distribution and repeated-query consistency.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Write \(G(s)=(G_0(s),G_1(s))\). For a GGM evaluation on input \(101\), select all correct statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q4" data-correct> <span>It follows the branch labelled \(1\) first.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q4" data-correct> <span>It applies \(G\) three times.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q4" data-correct> <span>Its result is \(G_1(G_0(G_1(k)))\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q4"> <span>It computes all eight leaves during evaluation.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Process the input left to right and retain only the selected child at each step.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(f:X\to Y\) be a uniformly random function with \(|Y|=16\). The query sequence is \(a,b,a\) for distinct \(a,b\). Select all correct statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q5" data-correct> <span>The first and third results are equal.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q5" data-correct> <span>Given the first result, the second matches it with probability \(1/16\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q5"> <span>The second result must differ from the first.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q5" data-correct> <span>Each of the two distinct input assignments is individually uniform.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A random function has independent assignments at distinct inputs and uses the same assigned value at each repetition.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>For a secure PRF \(F\), select all constructions guaranteed to remain PRFs on compatible domains. Let \(\pi\) be a fixed efficiently computable bijection of the input space.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q6" data-correct> <span>\(H_k(x)=F_k(\pi(x))\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q6"> <span>\(H_k(x)=F_k(x)\parallel F_k(x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q6" data-correct> <span>\(H_k(x)=F_k(x)\oplus 1^\ell\) for \(\ell\)-bit outputs.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q6"> <span>\(H_k(x)=F_k(x)\oplus F_k(x)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A bijection on inputs or outputs preserves the random-function distribution. Duplicated halves and constant zeroes do not have that distribution.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are permitted observations in the PRF oracle game? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q7" data-correct> <span>The result of a second query whose input depends on the first result.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q7"> <span>The secret key used by the challenger.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q7" data-correct> <span>Whether the outputs at two chosen inputs agree.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-a-q7" data-correct> <span>Whether the response to a repeated query agrees with the earlier response.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An adaptive oracle algorithm observes input/output pairs. The key is hidden. Both the real and ideal oracles answer repeated queries consistently.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the random-function hybrid of nonce-based CPA encryption, the challenge nonce is fresh. What is the conditional distribution of its mask, given the other oracle responses?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q8"> <span>It is fixed to zero.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q8" data-correct> <span>It is independent and uniform over the pad space.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q8"> <span>It must differ from every previously observed mask.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q8"> <span>It has the same value as the first queried mask.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A random function assigns independent values to distinct inputs. Independence allows coincidental equality of values.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>For a fixed key, a secure PRF is required to give a fresh independent output every time the same input is queried.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A PRF is a keyed function. A truly random function also repeats the result of a repeated input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What part of \((r,F_k(r)\oplus m)\) does the receiver use to recompute the pad?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q10"> <span>Only the masked payload.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q10"> <span>The secret challenge bit.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q10" data-correct> <span>The public \(r\) together with the secret key \(k\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-a-q10"> <span>A new independently sampled value \(r'\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Decryption evaluates the same keyed function at the nonce included in the ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 13 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-13-practice-b" aria-labelledby="lecture-13-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-13-practice-b-title" tabindex="-1">Quiz 13 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Compute \((-71)\bmod16\) and give the least nonnegative residue.</p>
+          <label for="lecture-13-practice-b-q1">Answer (number)</label>
+          <input id="lecture-13-practice-b-q1" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-b-q1" data-answer="9">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 9</p>
+            <p><strong>Feedback.</strong> \(-71=(-5)\cdot16+9\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 2</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Arrange the Euclidean steps for \(\gcd(221,153)\).</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>\(153=2\cdot68+17\)</li>
+            <li>\(68=4\cdot17+0\)</li>
+            <li>\(221=1\cdot153+68\)</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-practice-b-q2-1">Step 1</label>
+              <select id="lecture-13-practice-b-q2-1" name="lecture-13-practice-b-q2-1" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-b-q2-2">Step 2</label>
+              <select id="lecture-13-practice-b-q2-2" name="lecture-13-practice-b-q2-2" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-b-q2-3">Step 3</label>
+              <select id="lecture-13-practice-b-q2-3" name="lecture-13-practice-b-q2-3" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → C, 2 → A, 3 → B</p>
+            <p><strong>Feedback.</strong> The gcd is the last nonzero remainder, \(17\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Find the inverse of \(11\) modulo \(31\) as an integer from 0 to 30.</p>
+          <label for="lecture-13-practice-b-q3">Answer (number)</label>
+          <input id="lecture-13-practice-b-q3" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-b-q3" data-answer="17">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 17</p>
+            <p><strong>Feedback.</strong> \(11\cdot17=187=6\cdot31+1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Every nonzero element of \(\mathbb Z_{21}\) has a multiplicative inverse.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q4"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q4" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For example, \(7\) is nonzero but shares a factor with 21.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term with its defining property.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>A residue coprime to \(n\).</li>
+            <li>Combining it with any element leaves that element unchanged.</li>
+            <li>Its powers enumerate the whole group.</li>
+            <li>Combining it with the corresponding element gives the identity.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-practice-b-q5-1">Identity</label>
+              <select id="lecture-13-practice-b-q5-1" name="lecture-13-practice-b-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-b-q5-2">Inverse</label>
+              <select id="lecture-13-practice-b-q5-2" name="lecture-13-practice-b-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-b-q5-3">Unit modulo \(n\)</label>
+              <select id="lecture-13-practice-b-q5-3" name="lecture-13-practice-b-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-b-q5-4">Generator</label>
+              <select id="lecture-13-practice-b-q5-4" name="lecture-13-practice-b-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> These properties describe different roles in the group and modular structures.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Given \(143=11\cdot13\), compute \(\varphi(143)\).</p>
+          <label for="lecture-13-practice-b-q6">Answer (number)</label>
+          <input id="lecture-13-practice-b-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-b-q6" data-answer="120">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 120</p>
+            <p><strong>Feedback.</strong> Since the distinct factors are given, compute \((11-1)(13-1)=120\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is \(4^{33}\bmod17\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q7"> <span>\(1\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q7"> <span>\(16\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q7" data-correct> <span>\(4\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q7"> <span>\(8\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> \(4^{16}\equiv1\pmod{17}\), and \(33\equiv1\pmod{16}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which residue modulo \(63\) satisfies \(x\equiv2\pmod7\) and \(x\equiv5\pmod9\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q8"> <span>\(14\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q8"> <span>\(32\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q8" data-correct> <span>\(23\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-b-q8"> <span>\(41\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since \(23=3\cdot7+2=2\cdot9+5\), this residue satisfies both. The moduli are coprime.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(g\) generate a group of order \(10\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q9" data-correct> <span>\(g^3\) has order \(10\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q9" data-correct> <span>\(g^5\) has order \(2\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q9"> <span>\(g^2\) has order \(10\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q9" data-correct> <span>\(g^{12}=g^2\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Use the order formula \(10/\gcd(k,10)\), and reduce exponents modulo \(10\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about modular algebra are true?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q10" data-correct> <span>Every nonzero residue modulo a prime is a unit.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q10" data-correct> <span>CRT gives a unique class modulo the product for two coprime moduli.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q10"> <span>An additive inverse exists only for units.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-b-q10" data-correct> <span>Lagrange’s theorem says the order of an element divides the order of a finite group.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> All residues have additive inverses. Multiplicative inverses require coprimality.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

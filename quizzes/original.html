@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 3 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="original" aria-labelledby="original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="original-title" tabindex="-1">Quiz 3 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(r \xleftarrow{R} \Omega\), where \(\Omega\) is a finite set. For any fixed \(\omega \in \Omega\), what is \(\Pr[r=\omega]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q1"> <span>\(1\)</span></label>
+            <label class="choice"><input type="radio" name="original-q1"> <span>\(0\)</span></label>
+            <label class="choice"><input type="radio" name="original-q1" data-correct> <span>\(\frac{1}{|\Omega|}\)</span></label>
+            <label class="choice"><input type="radio" name="original-q1"> <span>\(\frac12\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each outcome has the same probability, and all \(|\Omega|\) outcome probabilities sum to \(1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>The Union Bound is widely used in cryptography to reason about the overall failure probability of a scheme when multiple “bad events” might occur. Consider the following statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="original-q2" data-correct> <span>The Union Bound gives an upper bound on the probability that at least one of several bad events occurs.</span></label>
+            <label class="choice"><input type="checkbox" name="original-q2"> <span>The Union Bound holds only if the events \(A_i\) are independent.</span></label>
+            <label class="choice"><input type="checkbox" name="original-q2" data-correct> <span>If each of \(n\) events has probability at most \(\varepsilon\), then the probability that any of them occurs is at most \(n\varepsilon\).</span></label>
+            <label class="choice"><input type="checkbox" name="original-q2" data-correct> <span>The Union Bound can overestimate the true probability, but never underestimate it.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Boole’s inequality gives \(\Pr[A_1\cup\cdots\cup A_n]\le\sum_{i=1}^n\Pr[A_i]\) for arbitrary events. If every term is at most \(\varepsilon\), the sum is at most \(n\varepsilon\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The birthday paradox matters because collisions occur in about sqrt(N) trials.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q3"> <span>False</span></label>
+            <label class="choice"><input type="radio" name="original-q3" data-correct> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> With \(N\) equally likely values, \(q\) independent draws give a collision probability of approximately \(1-e^{-q^2/(2N)}\). It reaches about \(1/2\) at \(q\approx\sqrt{2N\ln 2}\approx1.2\sqrt N\). For \(N=2^n\), this is on the order of \(2^{n/2}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which tool bounds the probability that any of several bad events occurs?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q4"> <span>Law of large numbers</span></label>
+            <label class="choice"><input type="radio" name="original-q4"> <span>Independence</span></label>
+            <label class="choice"><input type="radio" name="original-q4" data-correct> <span>Union bound</span></label>
+            <label class="choice"><input type="radio" name="original-q4"> <span>Random variable</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The Union Bound gives \(\Pr[A_1\cup\cdots\cup A_n]\le\sum_i\Pr[A_i]\). Equality holds for mutually exclusive events.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider a randomized algorithm written as \(y\leftarrow A(m;r)\), \(r\xleftarrow{R}\{0,1\}^n\). For a fixed input \(m\), which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q5"> <span>\(m\) must also be uniformly random.</span></label>
+            <label class="choice"><input type="radio" name="original-q5"> <span>\(y\) must always have the same value.</span></label>
+            <label class="choice"><input type="radio" name="original-q5"> <span>A randomized algorithm cannot be run twice on the same input.</span></label>
+            <label class="choice"><input type="radio" name="original-q5" data-correct> <span>\(y\) is a random variable because it depends on the random choice of \(r\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For fixed \(m\), the uniform random tape \(r\) induces a distribution on the output \(y\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(Y\) be a random variable over \(\{0,1\}\) such that \(\Pr[Y=1]=0.9\) and \(\Pr[Y=0]=0.1\). Let \(X\) be an independent uniform random variable over \(\{0,1\}\), and define \(Z:=Y\oplus X\). What is \(\Pr[Z=1]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q6"> <span>0.1</span></label>
+            <label class="choice"><input type="radio" name="original-q6"> <span>1</span></label>
+            <label class="choice"><input type="radio" name="original-q6" data-correct> <span>0.5</span></label>
+            <label class="choice"><input type="radio" name="original-q6"> <span>0.9</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The bits differ with probability \(\Pr[Y=1]\Pr[X=0]+\Pr[Y=0]\Pr[X=1]=0.9(0.5)+0.1(0.5)=0.5\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(Y\) be uniform over \(\{0,1\}\), and define \(X:=Y\). Thus, \(X\) is also uniform over \(\{0,1\}\), but \(X\) and \(Y\) are not independent. Define \(Z:=Y\oplus X\). Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q7" data-correct> <span>\(\Pr[Z=0]=1\).</span></label>
+            <label class="choice"><input type="radio" name="original-q7"> <span>\(\Pr[Z=1]=1\).</span></label>
+            <label class="choice"><input type="radio" name="original-q7"> <span>\(Z\) is uniform over \(\{0,1\}\).</span></label>
+            <label class="choice"><input type="radio" name="original-q7"> <span>\(\Pr[Z=0]=\Pr[Z=1]=1/4\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The bits are equal on every trial, so \(Z=Y\oplus Y=0\). The XOR uniformity theorem requires independence.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A smart card contains a secret bit \(\mathrm{Key}[0]\in\{0,1\}\). Assume \(\Pr[\mathrm{Key}[0]=1]=0.3\) and \(\Pr[\mathrm{Key}[0]=0]=0.7\). For one execution of the card, let \(\mathrm{HighPower}\) denote the event that a high-power reading is observed.<br><br>Suppose \(\Pr[\mathrm{HighPower}\mid\mathrm{Key}[0]=1]=0.6\) and \(\Pr[\mathrm{HighPower}\mid\mathrm{Key}[0]=0]=0.2\). A high-power reading is observed. What is \(\Pr[\mathrm{Key}[0]=1\mid\mathrm{HighPower}]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q8"> <span>\(\frac3{10}\)</span></label>
+            <label class="choice"><input type="radio" name="original-q8" data-correct> <span>\(\frac9{16}\)</span></label>
+            <label class="choice"><input type="radio" name="original-q8"> <span>\(\frac12\)</span></label>
+            <label class="choice"><input type="radio" name="original-q8"> <span>\(\frac35\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The total probability of a high reading is \(0.6(0.3)+0.2(0.7)=0.32\). Bayes’ rule gives the posterior \(0.6(0.3)/0.32=9/16\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(r_1,r_2,r_3\in U\) be independent uniformly distributed random variables, where \(|U|=N\ge 3\). What is the probability that at least two of \(r_1,r_2,r_3\) are equal?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q9"> <span>\(1-1/N^3\)</span></label>
+            <label class="choice"><input type="radio" name="original-q9" data-correct> <span>\(1-(1-1/N)(1-2/N)\)</span></label>
+            <label class="choice"><input type="radio" name="original-q9"> <span>\(3/N\)</span></label>
+            <label class="choice"><input type="radio" name="original-q9"> <span>\((1-1/N)(1-2/N)\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The second draw must avoid one value and the third must avoid two. Thus \((1-1/N)(1-2/N)\) is the probability of all distinct draws. Subtract it from \(1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two fair six-sided dice are rolled independently. What is the probability that the two dice do not show the same value?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="original-q10"> <span>\(\frac{35}{36}\)</span></label>
+            <label class="choice"><input type="radio" name="original-q10"> <span>\(\frac16\)</span></label>
+            <label class="choice"><input type="radio" name="original-q10"> <span>\(\frac13\)</span></label>
+            <label class="choice"><input type="radio" name="original-q10" data-correct> <span>\(\frac56\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For each first roll, five of the second die’s six faces differ from it. Equivalently, \(\Pr[\text{different}]=1-1/6=5/6\).</p>
+          </div>
+        </fieldset>
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exam 1 | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="exam-1" aria-labelledby="exam-1-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/exam">← All exams</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="exam-1-title" tabindex="-1">Exam 1</h2>
+      <p class="quiz-meta">25 questions · 25 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <!-- Original Quiz 2, Question 8 -->
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each Enigma component to what it contributes.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Sends the current back through the rotors and makes the map reciprocal.</li>
+            <li>A monoalphabetic substitution whose position may change with stepping.</li>
+            <li>Advances rotor positions so the substitution changes across keypresses.</li>
+            <li>Fixed letter-pair swaps applied before and after the rotors.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="exam-1-q1-1">Rotor</label>
+              <select id="exam-1-q1-1" name="exam-1-q1-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q1-2">Plugboard</label>
+              <select id="exam-1-q1-2" name="exam-1-q1-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q1-3">Reflector</label>
+              <select id="exam-1-q1-3" name="exam-1-q1-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q1-4">Odometer stepping</label>
+              <select id="exam-1-q1-4" name="exam-1-q1-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> These components govern the signal path and the evolving machine state.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 12, Question 5 -->
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>An IND-CPA-secure encryption scheme necessarily prevents an adversary from modifying a ciphertext into a different ciphertext that decrypts successfully.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q2"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q2" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> IND-CPA protects confidentiality. Ciphertext integrity is a separate property.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 18, Question 6 -->
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>For toy ElGamal signing use supplied \(p=23\), \(g=5\), \(x=6\), \(h=13\) and \(k=7\), giving \(r=17\). Compute \(s=k^{-1}(h-xr)\bmod22\).</p>
+          <label for="exam-1-q3">Answer (number)</label>
+          <input id="exam-1-q3" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-1-q3" data-answer="3">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 3</p>
+            <p><strong>Feedback.</strong> \(7^{-1}\equiv19\pmod{22}\), and \(19(13-102)\bmod22=3\).</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 9, Question 7 -->
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider OFB and CTR. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q4" data-correct> <span>OFB encryption and decryption are sequential.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q4" data-correct> <span>OFB pad values can be precomputed.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q4" data-correct> <span>CTR encryption and decryption can be parallelized.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q4" data-correct> <span>CTR pad values can be precomputed.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q4"> <span>CTR requires the previous ciphertext block to generate the next pad block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> OFB has a sequential dependency in pad generation, although XOR is independent once the pad exists. CTR evaluates the cipher on separate counter values.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 12, Question 8 -->
+        <fieldset class="question" data-ordering>
+          <legend>Question 5</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Consider Encrypt-then-MAC with ciphertext \(c'=(c,t)\) and keys \(K_E,K_M\). Arrange decryption operations so verification failure causes rejection.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>If verification fails, output \(\bot\) and stop.</li>
+            <li>Parse the received ciphertext as \((c,t)\).</li>
+            <li>Otherwise, compute and output \(\mathrm{Dec}(K_E,c)\).</li>
+            <li>Compute \(\mathrm{Verify}(K_M,c,t)\).</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="exam-1-q5-1">Step 1</label>
+              <select id="exam-1-q5-1" name="exam-1-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q5-2">Step 2</label>
+              <select id="exam-1-q5-2" name="exam-1-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q5-3">Step 3</label>
+              <select id="exam-1-q5-3" name="exam-1-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q5-4">Step 4</label>
+              <select id="exam-1-q5-4" name="exam-1-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Verify the authentication tag before decrypting the ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 14, Question 1 -->
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) be cyclic of order \(q\). In Diffie–Hellman, Alice samples \(x\xleftarrow{\$}\mathbb Z_q\) and Bob samples \(y\xleftarrow{\$}\mathbb Z_q\). Which values are exchanged?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q6" data-correct> <span>Alice sends \(g^x\) and Bob sends \(g^y\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q6"> <span>Alice sends \(x\) and Bob sends \(y\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q6"> <span>Both send \(g^{xy}\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q6"> <span>Alice sends \(g^y\) and Bob sends \(g^x\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each party publishes the generator raised to its own private exponent.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 14, Question 10 -->
+        <fieldset class="question" data-ordering>
+          <legend>Question 7</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Alice and Bob use Merkle puzzles without a pre-established key. Arrange the steps in order.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Bob sends the selected identifier to Alice.</li>
+            <li>Alice generates and sends \(n\) puzzles containing identifiers and secret keys.</li>
+            <li>Alice looks up the key corresponding to that identifier.</li>
+            <li>Bob chooses and solves one puzzle to recover its identifier and key.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="exam-1-q7-1">Step 1</label>
+              <select id="exam-1-q7-1" name="exam-1-q7-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q7-2">Step 2</label>
+              <select id="exam-1-q7-2" name="exam-1-q7-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q7-3">Step 3</label>
+              <select id="exam-1-q7-3" name="exam-1-q7-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q7-4">Step 4</label>
+              <select id="exam-1-q7-4" name="exam-1-q7-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The identifier lets Alice select the same key Bob obtained. The key itself is not sent.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 5, Question 4 -->
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following functions are negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q8"> <span>\(\nu_4(\lambda)=1/\log\lambda\)</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q8" data-correct> <span>\(\nu_1(\lambda)=2^{-\lambda}\)</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q8"> <span>\(\nu_2(\lambda)=\lambda^{-7}\)</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q8" data-correct> <span>\(\nu_3(\lambda)=2^{-(\log\lambda)^{3/2}}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Exponential decay beats every inverse polynomial. With base-two logarithms, \((\log\lambda)^{1/2}&gt;c\) eventually, so \(2^{-(\log\lambda)^{3/2}}&lt;2^{-c\log\lambda}=\lambda^{-c}\). The other two fail the inverse-polynomial test.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 8, Question 5 -->
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Recall that a block cipher is an efficiently computable keyed function \(E:K\times X\to X\). For every fixed key \(k\in K\), what property must the function \(E(k,\cdot):X\to X\) satisfy?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q9" data-correct> <span>\(E(k,\cdot)\) maps \(X\) to itself and is invertible.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q9"> <span>\(E(k,\cdot)\) may map two different plaintext blocks to the same ciphertext block.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q9"> <span>The ciphertext block must be longer than the plaintext block.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q9"> <span>Encryption must choose fresh randomness for every block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The primitive itself is deterministic, length-preserving and invertible for each fixed key. Randomness can enter through a mode of operation.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 15, Question 5 -->
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>If \(p=17\) and \(q=23\), compute \(\varphi(pq)\).</p>
+          <label for="exam-1-q10">Answer (number)</label>
+          <input id="exam-1-q10" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-1-q10" data-answer="352">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 352</p>
+            <p><strong>Feedback.</strong> The supplied distinct primes give \((17-1)(23-1)=352\).</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 11, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a main purpose of a cryptographic hash function \(H\) in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q11"> <span>Encrypt a large object using a secret key.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q11" data-correct> <span>Compress a large object into a short digest.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q11"> <span>Generate a fresh secret key.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q11"> <span>Recover the original object from its digest.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A digest serves as a compact fingerprint. Collision resistance concerns the difficulty of finding distinct objects with the same fingerprint.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 5, Question 8 -->
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the following indistinguishability experiment with a PPT adversary \(A\):</p>
+          <p>Experiment \(\mathrm{IND}_A(\lambda)\):</p>
+          <ul><li>\(A\) outputs two messages \(m_0,m_1\).</li><li>The challenger samples \(K\leftarrow\mathrm{KeyGen}(1^\lambda)\) and \(b\xleftarrow{\$}\{0,1\}\).</li><li>The challenger computes \(c^*\leftarrow\mathrm{Enc}(K,m_b)\) and gives \(c^*\) to \(A\).</li><li>\(A\) outputs a bit \(b'\).</li><li>The experiment outputs \(1\) if \(b'=b\) and \(0\) otherwise.</li></ul>
+          <p>Suppose there exists a PPT adversary \(A\) such that, for all sufficiently large \(\lambda\), its probability of winning the experiment is</p>
+          <div>\[\Pr[\mathrm{IND}_A(\lambda)=1]=1/2+1/\lambda^4.\]</div>
+          <p>What does this imply?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q12"> <span>The scheme is IND-secure because the adversary’s winning probability approaches \(1/2\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q12" data-correct> <span>The scheme is not IND-secure because \(1/\lambda^4\) is not negligible.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q12"> <span>The scheme may still be IND-secure because \(1/\lambda^4\to0\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q12"> <span>Nothing can be concluded unless \(A\) wins with probability \(1\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The adversary’s advantage above random guessing is \(1/\lambda^4\). This is inverse polynomial, so it contradicts the requirement that every PPT adversary have negligible advantage.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 4, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose an encryption scheme has message space \(\mathcal M=\{m_0,m_1\}\) and ciphertext space \(\mathcal C=\{c_0,c_1\}\). Assume \(\Pr[C=c_0\mid M=m_0]=0.7\), \(\Pr[C=c_1\mid M=m_0]=0.3\), \(\Pr[C=c_0\mid M=m_1]=0.7\), and \(\Pr[C=c_1\mid M=m_1]=0.3\).</p>
+          <p>Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q13" data-correct> <span>These probabilities satisfy the indistinguishability condition for perfect secrecy.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q13"> <span>The scheme fails perfect secrecy because \(c_0\) is more likely than \(c_1\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q13"> <span>The scheme fails perfect secrecy because ciphertexts are not uniformly distributed.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q13"> <span>Perfect secrecy requires each ciphertext to occur with probability \(1/2\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The rows agree for each ciphertext. Perfect secrecy requires the ciphertext distribution to be independent of the chosen message and allows a nonuniform common distribution.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 3, Question 4 -->
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which tool bounds the probability that any of several bad events occurs?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q14"> <span>Law of large numbers</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q14"> <span>Independence</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q14" data-correct> <span>Union bound</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q14"> <span>Random variable</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The Union Bound gives \(\Pr[A_1\cup\cdots\cup A_n]\le\sum_i\Pr[A_i]\). Equality holds for mutually exclusive events.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 15, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a KEM IND-CPA game the challenger generates \((pk,sk)\) and \((c^*,K)\leftarrow\mathrm{Encaps}(pk)\), draws \(b\xleftarrow{\$}\{0,1\}\), and sends \((pk,c^*,K^*)\). For \(b=0\) it uses \(K^*=K\); otherwise \(K^*\) is independently uniform. What must the adversary distinguish?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q15" data-correct> <span>The actual encapsulated key from an independently uniform key.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q15"> <span>Whether \(pk\) or \(sk\) was used in encapsulation.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q15"> <span>Whether decapsulation is deterministic.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q15"> <span>Which of two chosen plaintext messages \(c^*\) encrypts.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The challenge compares the real and independent candidate keys while keeping the public key and encapsulation in both worlds.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 10, Question 4 -->
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which condition expresses correctness of a MAC for every message \(m\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q16" data-correct> <span>\(\Pr[\mathrm{Verify}(K,m,\mathrm{Mac}(K,m))=1]=1\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q16"> <span>\(\Pr[\mathrm{Mac}(K,m)=m]=1\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q16"> <span>\(\Pr[\mathrm{Verify}(K,m,\mathrm{Mac}(K,m))=1]=1/2\).</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q16"> <span>\(\Pr[\mathrm{Verify}(K,m,t)=1]=1\) for every tag \(t\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Verification always accepts honestly generated tags using the same key, over any key generation and tag-generation randomness.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 1, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How many monoalphabetic permutation ciphers are there over \(n\) symbols?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q17"> <span>\(2^n\)</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q17" data-correct> <span>\(n!\)</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q17"> <span>\(2^{26}\)</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q17"> <span>\(26^n\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A bijection is formed by assigning distinct outputs to the \(n\) inputs.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 16, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>OAEP defends against which issues under the conditions discussed in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q18" data-correct> <span>Chosen-ciphertext attacks under the theorem’s assumptions.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q18" data-correct> <span>Malleability of raw RSA as encryption.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q18"> <span>Leakage of the private prime factors.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q18" data-correct> <span>Determinism of textbook RSA.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> RSA-OAEP uses randomized encoding with a security proof in the stated model. It does not protect exposed secret key material.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 13, Question 10 -->
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the discrete-logarithm and integer-factoring assumptions discussed in the lecture. Which statements describe their inputs or claims?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q19"> <span>The factoring assumption says that integer multiplication is hard.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q19" data-correct> <span>In the factoring problem, the given value is \(N=pq\) and the sought values are its prime factors.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q19"> <span>The discrete-logarithm assumption concerns computing \(g^x\) from \(g\) and \(x\).</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q19" data-correct> <span>Both are assumptions about the success probability of PPT algorithms for specified input distributions.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q19" data-correct> <span>In the discrete-logarithm problem, \(g\) and \(g^x\) are given and the sought value is \(x\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The assumptions describe inverse problems. The corresponding forward operations are efficient.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 13, Question 3 -->
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In \(\mathbb Z_{43}\), use the extended Euclidean algorithm to find the multiplicative inverse of \(17\) in \(\{0,\ldots,42\}\).</p>
+          <label for="exam-1-q20">Answer (number)</label>
+          <input id="exam-1-q20" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-1-q20" data-answer="38">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 38</p>
+            <p><strong>Feedback.</strong> Back-substitution gives \(1=2\cdot43-5\cdot17\). The residue of \(-5\) is \(38\).</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 6, Question 1 -->
+        <fieldset class="question">
+          <legend>Question 21</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The GGM construction turns a PRG into a:</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q21"> <span>Trapdoor function</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q21" data-correct> <span>PRF</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q21"> <span>PRP</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q21"> <span>One-way permutation</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> GGM builds a PRF from a length-doubling PRG via a binary tree of evaluations. See slides 26–30.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 17, Question 1 -->
+        <fieldset class="question">
+          <legend>Question 22</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>A digital signature scheme \(S=(\mathrm{Gen},\mathrm{Sign},\mathrm{Verify})\) consists of three efficient algorithms. Match each algorithm or property to its description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Produces a signature using the signing key and message.</li>
+            <li>Generates a verification key and a secret signing key.</li>
+            <li>An honestly generated signature is accepted.</li>
+            <li>Deterministically checks whether the signature is valid for the message under the verification key.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="exam-1-q22-1">\(\mathrm{Gen}(1^\lambda)\)</label>
+              <select id="exam-1-q22-1" name="exam-1-q22-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q22-2">\(\mathrm{Verify}(vk,m,\sigma)\)</label>
+              <select id="exam-1-q22-2" name="exam-1-q22-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q22-3">\(\mathrm{Sign}(sk,m)\)</label>
+              <select id="exam-1-q22-3" name="exam-1-q22-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="exam-1-q22-4">Correctness</label>
+              <select id="exam-1-q22-4" name="exam-1-q22-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Correctness requires \(\Pr[\mathrm{Verify}(vk,m,\mathrm{Sign}(sk,m))=1]=1\) over key generation and signing.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 18, Question 4 -->
+        <fieldset class="question">
+          <legend>Question 23</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Under which assumptions is RSA-PSS proven EUF-CMA secure in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="exam-1-q23"> <span>Collision resistance alone, with no RSA assumption.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q23"> <span>Unconditional security.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q23" data-correct> <span>The RSA assumption with hash-related functions idealized in the random-oracle model.</span></label>
+            <label class="choice"><input type="radio" name="exam-1-q23"> <span>The DDH assumption.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> This is a conditional theorem in the random-oracle model.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 19, Question 1 -->
+        <fieldset class="question">
+          <legend>Question 24</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe public-key identification?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q24" data-correct> <span>The prover demonstrates possession of a secret credential without sending it.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q24"> <span>The scheme necessarily encrypts all messages.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q24"> <span>The prover reveals its secret key in each attempt.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q24" data-correct> <span>The security goal includes resisting impersonation after observation of prior sessions.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q24" data-correct> <span>The verifier uses public information to check the response.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Identification authenticates an interaction without sending the secret.</p>
+          </div>
+        </fieldset>
+
+        <!-- Original Quiz 7, Question 5 -->
+        <fieldset class="question">
+          <legend>Question 25</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL that apply to Salsa20/ChaCha:</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="exam-1-q25" data-correct> <span>Nonce misuse can be catastrophic.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q25" data-correct> <span>Good diffusion with simple operations.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q25"> <span>Large S-box tables.</span></label>
+            <label class="choice"><input type="checkbox" name="exam-1-q25" data-correct> <span>ARX design (add-rotate-xor).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The designs use addition, rotation, and XOR for diffusion, without large S-box tables. Repeating a key and nonce can repeat the keystream.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit exam</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

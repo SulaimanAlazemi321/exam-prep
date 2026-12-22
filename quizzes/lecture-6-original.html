@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 6 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-6-original" aria-labelledby="lecture-6-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-6-original-title" tabindex="-1">Quiz 6 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The GGM construction turns a PRG into a:</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q1"> <span>Trapdoor function</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q1" data-correct> <span>PRF</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q1"> <span>PRP</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q1"> <span>One-way permutation</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> GGM builds a PRF from a length-doubling PRG via a binary tree of evaluations. See slides 26–30.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which observation would convincingly indicate a cipher is NOT IND-CPA secure?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q2" data-correct> <span>Adversary distinguishes the challenge ciphertexts with probability non-negligibly greater than \(1/2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q2"> <span>Key length is 128 bits.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q2"> <span>Cipher uses XOR internally.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q2"> <span>Adversary can request encryptions.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A PPT adversary with non-negligible advantage above random guessing violates IND-CPA. Access to encryptions is part of the game. See slides 4 and 6.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(F:\{0,1\}^{\lambda}\times\{0,1\}^n\to\{0,1\}^{\ell}\) be a secure PRF, and let \(m\in\{0,1\}^n\) be a fixed public string. Define \(F_k^m:\{0,1\}^n\to\{0,1\}^{\ell}\) by \(F_k^m(x):=F_k(x)\oplus F_k(m)\). Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q3"> <span>\(F^m\) is a secure PRF because it is the XOR of two pseudorandom values.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q3" data-correct> <span>\(F^m\) is not a secure PRF because \(F_k^m(m)=0^\ell\) for every key \(k\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q3"> <span>\(F^m\) is secure only when \(m\) is chosen uniformly.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q3"> <span>\(F^m\) is not well-defined because \(F_k(x)\) and \(F_k(m)\) use the same key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> At the fixed input \(m\), the two identical terms cancel. A uniform random function returns \(0^\ell\) at that input with probability \(2^{-\ell}\). See slides 10 and 13–14.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:K\to K^2\) be a length-doubling secure PRG, where \(G(s)=(G_0(s),G_1(s))\) for \(G_0,G_1:K\to K\). Recall that the GGM construction defines \(F_k:\{0,1\}^n\to K\) with key \(k\in K\) on inputs \(x=x_0x_1\ldots x_{n-1}\in\{0,1\}^n\) by:</p>
+          <div>\[F_k(x):=G_{x_{n-1}}\bigl(\cdots G_{x_1}(G_{x_0}(k))\cdots\bigr).\]</div>
+          <p>Which statements are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q4" data-correct> <span>Starting from \(k\), one applies \(G\) once for each bit of \(x\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q4"> <span>The construction outputs all \(2^n\) leaves every time the PRF is evaluated.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q4" data-correct> <span>Evaluating the PRF on an \(n\)-bit input requires \(n\) evaluations of \(G\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q4" data-correct> <span>At each level, the next state is chosen according to the corresponding bit \(x_i\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Evaluation traverses one root-to-leaf path. Each input bit selects one half of one call to \(G\). The full tree is a conceptual picture. See slides 27–30.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(H\) be chosen uniformly from \(\mathrm{Funs}[X,Y]\). Which statements are correct? (Select all that apply.)</p>
+          <p>Note: \(\mathrm{Funs}[X,Y]\) is the set of all functions from \(X\) to \(Y\).</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q5" data-correct> <span>For any two distinct inputs \(x_1\ne x_2\), the values \(H(x_1)\) and \(H(x_2)\) are independent, and each is uniformly distributed over \(Y\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q5" data-correct> <span>Once \(H(x)\) has been fixed, it remains fixed for the rest of the experiment.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q5"> <span>Each new query to the same input produces a fresh independent output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q5" data-correct> <span>If the same input \(x\) is queried twice, both queries return the same value \(H(x)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Randomness is in the choice of one function. Distinct inputs have independent outputs, and repeated inputs use the same assigned value. See slides 8–10.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(F\) and \(F'\) be length-preserving pseudorandom functions (PRFs). For each of the following, select all that are (secure) PRFs.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q6"> <span>\(F^*_k(x):=F_k(x)\parallel F_k(x\oplus 0^n)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q6" data-correct> <span>\(F^*_{k,k'}(x):=F_k(x)\oplus F'_{k'}(x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q6" data-correct> <span>\(F^*_k(x):=F_k(0\parallel x)\parallel F_k(1\parallel x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q6"> <span>\(F^*_k(x):=F_k(0\parallel x)\parallel F_k(x\parallel 1)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two-key XOR uses independent keys. The disjoint prefixes in the third option separate all underlying inputs, assuming compatible input lengths. The first option duplicates its output, and the fourth can reuse an underlying input across distinct queries. See slides 10–14.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>You suspect structure in a candidate PRF \(F_k\) that an adversary can query adaptively. Which of the following tests can distinguish an insecure candidate from a random function? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q7" data-correct> <span>Find \(x\ne x'\) with \(F_k(x)=F_k(x')\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q7" data-correct> <span>Check linear relations such as \(F_k(x)\oplus F_k(y)=F_k(x\oplus y)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q7"> <span>Time the encryption oracle precisely.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-original-q7" data-correct> <span>Compare \(F_k(x)\) to \(x\) to test for identity leakage.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The three marked tests use only inputs and outputs. To distinguish, the tested event must occur with detectably different probabilities in the candidate and random-function worlds. Timing is outside this oracle model. See slides 8–10.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(G:K\to K^2\) be a secure length-doubling PRG, and write its two halves as \(G(k)[0]\) and \(G(k)[1]\). Suppose we attempt to define \(H(k,x_0x_1\ldots x_{n-1}):=G(k)[x_0]\). Why is \(H\) not a secure PRF when \(n\ge2\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q8"> <span>Its output is too long.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q8"> <span>Its output is deterministic.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q8" data-correct> <span>Two distinct inputs with the same first bit always receive exactly the same output, while a truly random function gives equal outputs on two distinct inputs only with probability \(2^{-\lambda}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q8"> <span>A PRF cannot be constructed from a PRG.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Inputs sharing the first bit lead to the same output. For a random function into \(K\), the match probability for two distinct inputs is \(1/|K|\) (equal to \(2^{-\lambda}\) for \(\lambda\)-bit outputs). See slides 26–30.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>An IND-CPA-secure symmetric encryption scheme can use a deterministic encryption algorithm.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For deterministic stateless encryption, an encryption-oracle result for a fixed challenge message can be compared with the challenge. Correctness separates the encryptions of distinct messages. See slides 7 and 15.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the IND-CPA experiment, what additional capability does the adversary have compared with the one-ciphertext IND experiment?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-original-q10"> <span>The adversary chooses the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q10" data-correct> <span>The adversary can submit plaintexts of its choice to an encryption oracle and receive their encryptions under the same secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q10"> <span>The adversary can submit ciphertexts to a decryption oracle.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-original-q10"> <span>The adversary learns the secret key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The CPA experiment permits chosen-plaintext encryption queries under the challenge key, including before and after the challenge. See slides 4–6.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

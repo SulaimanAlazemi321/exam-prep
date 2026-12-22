@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 13 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-13-original" aria-labelledby="lecture-13-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-13-original-title" tabindex="-1">Quiz 13 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Compute \((-43)\bmod12\). Give your answer as an integer in \(\{0,\ldots,11\}\).</p>
+          <label for="lecture-13-original-q1">Answer (number)</label>
+          <input id="lecture-13-original-q1" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-original-q1" data-answer="5">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 5</p>
+            <p><strong>Feedback.</strong> Since \(-43=(-4)\cdot12+5\) with \(0\le5&lt;12\), the residue is \(5\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 2</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Apply the Euclidean algorithm to compute \(\gcd(252,198)\). Arrange the division steps in the correct order.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>\(54=1\cdot36+18\)</li>
+            <li>\(252=1\cdot198+54\)</li>
+            <li>\(36=2\cdot18+0\)</li>
+            <li>\(198=3\cdot54+36\)</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-original-q2-1">Step 1</label>
+              <select id="lecture-13-original-q2-1" name="lecture-13-original-q2-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q2-2">Step 2</label>
+              <select id="lecture-13-original-q2-2" name="lecture-13-original-q2-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q2-3">Step 3</label>
+              <select id="lecture-13-original-q2-3" name="lecture-13-original-q2-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q2-4">Step 4</label>
+              <select id="lecture-13-original-q2-4" name="lecture-13-original-q2-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The last nonzero remainder is \(18\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In \(\mathbb Z_{43}\), use the extended Euclidean algorithm to find the multiplicative inverse of \(17\) in \(\{0,\ldots,42\}\).</p>
+          <label for="lecture-13-original-q3">Answer (number)</label>
+          <input id="lecture-13-original-q3" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-original-q3" data-answer="38">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 38</p>
+            <p><strong>Feedback.</strong> Back-substitution gives \(1=2\cdot43-5\cdot17\). The residue of \(-5\) is \(38\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>An element \(a\in\mathbb Z_N\) has a multiplicative inverse modulo \(N\) if and only if \(\gcd(a,N)=1\).</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-original-q4" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q4"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Bézout’s identity gives a coefficient \(u\) with \(au\equiv1\pmod N\) exactly when the gcd is one.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each algebraic structure to the most accurate description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Addition forms an abelian group, with associative multiplication that distributes over addition.</li>
+            <li>A set with one associative operation, an identity, and inverses for all elements.</li>
+            <li>A commutative ring with identity in which every nonzero element has a multiplicative inverse.</li>
+            <li>A group whose operation is commutative.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-original-q5-1">Group</label>
+              <select id="lecture-13-original-q5-1" name="lecture-13-original-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q5-2">Abelian group</label>
+              <select id="lecture-13-original-q5-2" name="lecture-13-original-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q5-3">Ring</label>
+              <select id="lecture-13-original-q5-3" name="lecture-13-original-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-original-q5-4">Field</label>
+              <select id="lecture-13-original-q5-4" name="lecture-13-original-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The recorded attempt swapped Group and Abelian group and matched Ring and Field correctly.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Let \(N=55\). Compute Euler’s totient \(\varphi(N)\), counting integers \(a\in\{1,\ldots,54\}\) with \(\gcd(a,55)=1\).</p>
+          <label for="lecture-13-original-q6">Answer (number)</label>
+          <input id="lecture-13-original-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-original-q6" data-answer="40">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 40</p>
+            <p><strong>Feedback.</strong> Since \(55=5\cdot11\), \(\varphi(55)=(5-1)(11-1)=40\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(p=13\) be prime. Use Fermat’s little theorem to compute \(5^{25}\bmod13\).</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-original-q7"> <span>\(12\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q7" data-correct> <span>\(5\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q7"> <span>\(8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q7"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since \(5^{12}\equiv1\pmod{13}\) and \(25=2\cdot12+1\), the residue is \(5\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(p=7\) and \(q=11\). Which integer \(x\in\{0,\ldots,76\}\) satisfies \(x\equiv5\pmod7\) and \(x\equiv2\pmod{11}\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-original-q8"> <span>\(35\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q8"> <span>\(46\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q8"> <span>\(57\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-original-q8" data-correct> <span>\(68\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Substitute \(x=5+7k\) into the second congruence to get \(7k\equiv8\pmod{11}\), so \(k\equiv9\pmod{11}\). The CRT gives uniqueness modulo \(77\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have order \(12\) and \(h=g^k\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q9" data-correct> <span>\(h\) generates \(G\) if and only if \(\gcd(k,12)=1\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q9" data-correct> <span>An element generates \(G\) if and only if its order is \(12\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q9" data-correct> <span>\(g^5\) and \(g^7\) generate \(G\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q9"> <span>\(g^4\) generates \(G\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The order of \(g^k\) is \(12/\gcd(k,12)\). Both 5 and 7 are coprime to 12, while 4 is not.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the discrete-logarithm and integer-factoring assumptions discussed in the lecture. Which statements describe their inputs or claims?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q10"> <span>The factoring assumption says that integer multiplication is hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q10" data-correct> <span>In the factoring problem, the given value is \(N=pq\) and the sought values are its prime factors.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q10"> <span>The discrete-logarithm assumption concerns computing \(g^x\) from \(g\) and \(x\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q10" data-correct> <span>Both are assumptions about the success probability of PPT algorithms for specified input distributions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-original-q10" data-correct> <span>In the discrete-logarithm problem, \(g\) and \(g^x\) are given and the sought value is \(x\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The assumptions describe inverse problems. The corresponding forward operations are efficient.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

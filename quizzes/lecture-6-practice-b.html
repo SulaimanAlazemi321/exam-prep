@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 6 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-6-practice-b" aria-labelledby="lecture-6-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-6-practice-b-title" tabindex="-1">Quiz 6 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the role of the input bits in the GGM construction?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q1"> <span>They form the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q1" data-correct> <span>They select successive left or right children in the generator tree.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q1"> <span>They choose which output bits to reveal after the whole tree is computed.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q1"> <span>They specify how many times to sample a fresh key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A GGM evaluation follows the path specified by the input starting at the key as the root seed.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In an IND-CPA game, a PPT adversary can choose plaintexts for encryption. Which statement describes the meaning of that ability?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q2"> <span>It is sufficient evidence that the scheme is insecure.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q2"> <span>It lets the adversary choose the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q2" data-correct> <span>It is part of the security model; success still requires predicting the challenge bit with non-negligible advantage.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q2"> <span>It is equivalent to decryption access.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The CPA oracle supplies chosen encryptions, while the test of security is advantage in guessing the challenge bit.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(H_k(x)=F_k(x)\parallel 0\) for a secure PRF \(F\). Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q3"> <span>It is secure because its length increases.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q3"> <span>The final bit is hidden by the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q3" data-correct> <span>It fails the PRF definition because a random function’s last output bit is uniform at a fixed input.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q3"> <span>It fails only if the input is repeated.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A fixed terminal bit gives a difference of \(1/2\) versus the uniform-function distribution.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>For a depth-four GGM tree, an evaluator receives the input \(0100\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q4" data-correct> <span>The possible input space contains 16 paths.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q4"> <span>The evaluator must perform 16 evaluations of \(G\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q4" data-correct> <span>The first state after the root is \(G_0(k)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q4" data-correct> <span>The evaluation applies four calls to \(G\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The tree has 16 leaves, but evaluation follows one path of length four.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(H\) be a uniform random function from a three-element set \(X\) to a four-element set \(Y\). Select all correct statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q5" data-correct> <span>There are \(4^3\) possible functions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q5" data-correct> <span>Two distinct queried inputs may have equal outputs.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q5" data-correct> <span>The probability of a match for two fixed distinct inputs is \(1/4\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q5"> <span>Outputs are sampled without replacement on distinct inputs.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> At each new input the value is uniform on all four outputs, independently of assignments to other inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(F\) and \(F'\) be secure PRFs with equal-length outputs and independently sampled keys. Which transformations are guaranteed to be secure PRFs on the indicated compatible domains?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q6" data-correct> <span>\(H_{k,k'}(x)=F_k(x)\oplus F'_{k'}(x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q6"> <span>\(H_k(x)=F_k(0^n)\) for every \(x\in\{0,1\}^n\), \(n\ge1\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q6" data-correct> <span>\(H_k(x)=F_k(0\parallel x)\parallel F_k(1\parallel x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q6"> <span>\(H_k(x)=F_k(x)\oplus F_k(x)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Independence supports the two-key hybrid. Distinct prefixes make the underlying inputs disjoint. The other transformations give constant functions.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A CPA experiment uses a fresh uniform \(\lambda\)-bit nonce in each response, with \(q\) other responses. In the random-function hybrid, which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q7" data-correct> <span>The probability the challenge nonce matches one of the other nonces is at most \(q/2^\lambda\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q7"> <span>For polynomial \(q\), the bound is inverse polynomial in \(\lambda\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q7" data-correct> <span>Conditioned on a fresh challenge nonce, the pad hides the challenge bit.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-6-practice-b-q7" data-correct> <span>The nonces may accompany ciphertext in the clear.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A union bound covers the at most \(q\) matches. The random function provides an independent challenge pad on a fresh input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A proposed function on three-bit inputs is \(H(k,x_0x_1x_2)=G(k)[x_2]\). Which pair is guaranteed to have equal outputs under every key?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q8"> <span>\(000\) and \(001\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q8"> <span>\(010\) and \(111\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q8" data-correct> <span>\(011\) and \(101\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q8"> <span>\(100\) and \(101\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both \(011\) and \(101\) end in \(1\), and this construction reads only the last bit.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Replacing the PRF by a random function in the CPA proof changes the encryption format from two components to one.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both worlds send the nonce and masked payload. The proof swaps only the function used to produce the mask.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the lecture’s IND-CPA experiment, how is the key for the encryption oracle related to the key for the challenge ciphertext?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q10"> <span>A new unrelated key is generated on each oracle query.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q10" data-correct> <span>The oracle and challenge use the same hidden key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q10"> <span>The adversary sets both keys.</span></label>
+            <label class="choice"><input type="radio" name="lecture-6-practice-b-q10"> <span>The oracle uses the public nonce as its key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The model captures multiple encryptions under the same secret key.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

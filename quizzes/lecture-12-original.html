@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 12 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-12-original" aria-labelledby="lecture-12-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-12-original-title" tabindex="-1">Quiz 12 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are required security properties of authenticated encryption (AE)? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q1"> <span>Decryption must return a plaintext for every ciphertext.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q1" data-correct> <span>Ciphertext integrity.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q1"> <span>Perfect secrecy against computationally unbounded adversaries.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q1" data-correct> <span>CPA security (confidentiality).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> AE combines IND-CPA and ciphertext integrity. Decryption can reject with \(\bot\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In an IND-CCA proof for a scheme with IND-CPA security and ciphertext integrity, the challenger records plaintexts for earlier encryption-oracle results. The modified decryption oracle returns the recorded plaintext for an earlier result and \(\bot\) otherwise. The challenge ciphertext \(c^*\) remains excluded. Which statements justify the modification?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q2" data-correct> <span>Previously returned encryption-oracle ciphertexts can be handled using recorded plaintexts.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q2" data-correct> <span>Ciphertext integrity bounds successful fresh-ciphertext submissions by a negligible probability.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q2"> <span>IND-CPA guarantees that every fresh ciphertext is rejected.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q2"> <span>The modified oracle is exactly equivalent for every encryption scheme.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two games differ only when a fresh permitted query would be accepted. Ciphertext integrity bounds that event.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>An adversary obtains \(c_1,\ldots,c_q\) from the encryption oracle and then submits \(c\). Which conditions together exactly describe winning the ciphertext-integrity experiment?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q3"> <span>The recovered plaintext differs from every earlier encrypted message.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q3" data-correct> <span>\(D(K,c)\ne\bot\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q3" data-correct> <span>\(c\notin\{c_1,\ldots,c_q\}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q3"> <span>Replaying a previously returned ciphertext is sufficient.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Freshness is tested on the ciphertext; a fresh ciphertext can decrypt to a previously encrypted plaintext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the IND-CCA experiment, the adversary receives \(c^*=\mathrm{Enc}(K,m_b)\) for \(b\xleftarrow{\$}\{0,1\}\). Which restriction applies to decryption queries after the challenge?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-original-q4"> <span>The challenge ciphertext may be decrypted once.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q4" data-correct> <span>Any ciphertext \(c\ne c^*\) may be submitted for decryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q4"> <span>No decryption queries are permitted after the challenge.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q4"> <span>Only previously returned encryption-oracle ciphertexts may be queried.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Adaptive chosen-ciphertext security forbids decrypting the exact challenge ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>An IND-CPA-secure encryption scheme necessarily prevents an adversary from modifying a ciphertext into a different ciphertext that decrypts successfully.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-original-q5"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q5" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> IND-CPA protects confidentiality. Ciphertext integrity is a separate property.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>In random-IV CBC, why must integrity protection cover the IV as well as every ciphertext block?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-original-q6"> <span>The IV defines the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q6"> <span>The IV appears only in the final padding block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q6" data-correct> <span>The IV contributes to decryption of the first plaintext block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q6"> <span>The IV is always confidential.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CBC combines the IV with decryption of the first block. Authenticating the whole record prevents tampering with this input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each construction to its corresponding description. Assume independent encryption and MAC keys \(K_E,K_M\).</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Encrypt the message, then authenticate the ciphertext.</li>
+            <li>Encrypt the concatenation of the message and its public hash.</li>
+            <li>Encrypt the concatenation of the message and its MAC tag.</li>
+            <li>Transmit an encryption of the message together with a MAC of the plaintext.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-12-original-q7-1">Hash-then-Encrypt</label>
+              <select id="lecture-12-original-q7-1" name="lecture-12-original-q7-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q7-2">MAC-and-Encrypt</label>
+              <select id="lecture-12-original-q7-2" name="lecture-12-original-q7-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q7-3">Encrypt-then-MAC</label>
+              <select id="lecture-12-original-q7-3" name="lecture-12-original-q7-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q7-4">MAC-then-Encrypt</label>
+              <select id="lecture-12-original-q7-4" name="lecture-12-original-q7-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The position of the MAC or hash and the input it covers distinguish the constructions. The lecture establishes generic AE for Encrypt-then-MAC under the stated assumptions. In the recorded attempt only the first match was correct; the other selections corresponded to the fourth, second, and third descriptions in that order.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 8</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Consider Encrypt-then-MAC with ciphertext \(c'=(c,t)\) and keys \(K_E,K_M\). Arrange decryption operations so verification failure causes rejection.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>If verification fails, output \(\bot\) and stop.</li>
+            <li>Parse the received ciphertext as \((c,t)\).</li>
+            <li>Otherwise, compute and output \(\mathrm{Dec}(K_E,c)\).</li>
+            <li>Compute \(\mathrm{Verify}(K_M,c,t)\).</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-12-original-q8-1">Step 1</label>
+              <select id="lecture-12-original-q8-1" name="lecture-12-original-q8-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q8-2">Step 2</label>
+              <select id="lecture-12-original-q8-2" name="lecture-12-original-q8-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q8-3">Step 3</label>
+              <select id="lecture-12-original-q8-3" name="lecture-12-original-q8-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-original-q8-4">Step 4</label>
+              <select id="lecture-12-original-q8-4" name="lecture-12-original-q8-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Verify the authentication tag before decrypting the ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Encrypt-and-MAC sends \(c=\mathrm{Enc}(K_E,m)\) and \(t=\mathrm{MAC}(K_M,m)\). Which statement explains why the component guarantees do not establish authenticated encryption for this generic composition?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-original-q9"> <span>Any secure MAC encrypts its input.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q9"> <span>Independent keys make a plaintext tag indistinguishable from uniform.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q9"> <span>The encryption primitive automatically authenticates the tag.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-original-q9" data-correct> <span>Unforgeability alone does not ensure that a public tag of the plaintext hides information about the message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Use a composition with a proof for the intended security properties, or an established AEAD construction.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In authenticated encryption with associated data (AEAD), which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q10" data-correct> <span>Associated data may remain publicly readable.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q10"> <span>Associated data must be encrypted.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q10" data-correct> <span>Associated data is authenticated.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-original-q10" data-correct> <span>Modifications to associated data must be detected by authentication.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Associated data can be cleartext, as with a protocol header, and is covered by the authentication check.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

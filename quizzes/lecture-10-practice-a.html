@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 10 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-10-practice-a" aria-labelledby="lecture-10-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-10-practice-a-title" tabindex="-1">Quiz 10 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A receiver wants to detect unauthorized edits to a signed-in session's data. Which property is directly needed?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q1"> <span>Availability.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q1" data-correct> <span>Integrity.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q1"> <span>Compression.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q1"> <span>Traffic confidentiality.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Integrity addresses unauthorized changes to data.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>For a PRF \(F\) with tag space \(Y\), what does the verifier compare with the supplied tag \(t\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q2"> <span>\(F(K,t)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q2"> <span>\(F(m,m)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q2" data-correct> <span>\(F(K,m)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q2"> <span>The key \(K\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The verifier recomputes the tag on the supplied message using the secret key.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does a valid MAC tag by itself fail to establish about an authentic message from an earlier session?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q3"> <span>That the tag verifies under the key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q3" data-correct> <span>That the message is fresh rather than replayed.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q3"> <span>That the tag binds the message.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q3"> <span>That the recipient can verify the message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A MAC validates authenticity. Replay protection needs protocol state or authenticated freshness information.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>When must correctness require a MAC verifier to accept?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q4"> <span>When a random tag is submitted.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q4" data-correct> <span>When given a tag generated for that message under the verification key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q4"> <span>When the message length is even.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q4"> <span>When any valid tag under a different key is used.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correctness concerns authentic generation and verification over the same key and message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A protocol uses raw CBC-MAC on arbitrary-length messages. What is the appropriate review finding?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q5" data-correct> <span>Its fixed-length security argument does not cover arbitrary lengths.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q5"> <span>The block cipher must be randomized.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q5"> <span>The main risk is failing to hide message length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q5"> <span>The MAC should transmit its signing key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Use a construction defined and analyzed for variable-length messages.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which describe the lecture's PMAC construction?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-a-q6" data-correct> <span>It supports independent block evaluations.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-a-q6" data-correct> <span>It combines contributions after block evaluation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-a-q6"> <span>Each block must await the previous block's cipher output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-a-q6" data-correct> <span>Position-dependent offsets distinguish different block locations.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Offsets replace the need for a previous output as input to each block computation.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why should a variable-length MAC encoding avoid padding that merely appends zero bits?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q7"> <span>Zero bits reveal the key length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q7" data-correct> <span>A message and a distinct message ending in a zero may acquire the same encoding.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q7"> <span>Zero-padding always exceeds the block limit.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q7"> <span>An efficient PRF cannot accept a padded block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> If two messages have the same encoding, the following MAC computation cannot tell them apart.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the random-function MAC hybrid, how likely is one correct guess for a fresh message with a uniformly random 80-bit tag?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q8"> <span>\(2^{-40}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q8"> <span>\(1/80\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q8" data-correct> <span>\(2^{-80}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q8"> <span>\(2^{-160}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are \(2^{80}\) equally possible tags for the fresh input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How does CMAC distinguish a complete final block from an incomplete final block?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q9"> <span>By skipping the last block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q9" data-correct> <span>By masking the complete and padded cases with different subkeys.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q9"> <span>By using a public tag key for the complete case.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q9"> <span>By encrypting the message twice in ECB.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CMAC uses two derived masks and pads the incomplete case.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A MAC tag format repeats a secure \(\ell\)-bit tag twice. What is the best conclusion?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q10"> <span>Its tag has \(2\ell\) bits of independent unpredictability.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q10"> <span>It becomes secure encryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q10" data-correct> <span>Its duplicated pattern is distinguishable from a uniform \(2\ell\)-bit string.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-a-q10"> <span>An honest tag can never pass verification.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Equality of halves is a deterministic relation and therefore visible even if the original MAC is secure.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

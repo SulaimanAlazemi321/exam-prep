@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 7 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-7-practice-b" aria-labelledby="lecture-7-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-7-practice-b-title" tabindex="-1">Quiz 7 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A protocol sends \((n,c)\) with \(c=m\oplus y(k,n)\). Which statements are correct for the lecture’s independent-message setting?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q1" data-correct> <span>The nonce \(n\) can be transmitted in the clear.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q1" data-correct> <span>Uniqueness is relative to the key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q1"> <span>Every public nonce causes loss of confidentiality.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q1" data-correct> <span>Repeating the nonce under the same key can cause a repeated pad.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Nonce uniqueness and pseudorandom derivation are what matter here. Secrecy of the nonce is unnecessary.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A protocol uses one secret key for both directions. Each side starts a counter at zero. Select all correct statements when the direction is not part of the generator input.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q2" data-correct> <span>The first stream block can be identical in both directions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q2" data-correct> <span>Separate direction keys address this reuse.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q2"> <span>Using distinct sockets necessarily gives separate generator inputs.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q2" data-correct> <span>Adding a distinct direction label to a uniquely encoded nonce/counter input separates the domains.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Equal effective inputs under the same key yield equal outputs. Direction separation can happen through distinct keys or disjoint input domains.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the stream-cipher security experiment, which observation best supports a distinction from uniform?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q3"> <span>The generation algorithm is deterministic for a fixed key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q3"> <span>The stream can be produced one block at a time.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q3" data-correct> <span>An output byte equals a fixed value significantly more often than \(1/256\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q3"> <span>The IV is transmitted.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A measurable difference in the event probability gives a distinguisher. Determinism under a fixed secret seed is normal.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A construction uses a counter-driven PRF to generate keystream blocks. Which statements apply?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q4" data-correct> <span>The receiver can regenerate the same block deterministically.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q4" data-correct> <span>The counter has a finite range and must not wrap into previously used inputs.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q4"> <span>The same key and counter give fresh independent outputs on each call.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q4" data-correct> <span>The block values on distinct inputs should look like independent uniform blocks to efficient tests.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The PRF is consistent under repeated input but pseudorandom on distinct inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL correct comparisons between RC4 and Salsa20/ChaCha.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q5" data-correct> <span>RC4 has documented biases in early output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q5" data-correct> <span>Salsa20 and ChaCha use ARX operations.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q5"> <span>Salsa20 and ChaCha require a large state-permutation lookup table like RC4.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q5" data-correct> <span>Nonce reuse remains a separate issue from statistical output bias.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The designs have different cores. Even a core without the stated bias can fail if the protocol repeats a pad.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>For deterministic \(\mathrm{Init}\) and \(\mathrm{Next}\), select all correct statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q6" data-correct> <span>Repeated initialisation with identical arguments gives identical initial states.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q6" data-correct> <span>\(\mathrm{Next}\) returns a value and a successor state.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q6"> <span>The secret key must be sent to the receiver with each ciphertext.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-practice-b-q6" data-correct> <span>The stream can be generated incrementally.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Endpoints that share the key and public initialisation data can reproduce the same sequence of states.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which counter expression gives block \(i\) for message nonce \(n\) under key \(k\) when \(F\) takes a fixed-width pair as input?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q7"> <span>\(F_i(k\parallel n)\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q7"> <span>\(F_k(n)\) regardless of \(i\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q7"> <span>\(F_n(k\parallel i)\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q7" data-correct> <span>\(F_k(n\parallel i)\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The fixed secret key remains in the key slot. Both public values identify the keystream position.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the main difference between a random 24-bit IV and a 24-bit monotone counter initialized once under a key?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q8"> <span>The counter values are secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q8" data-correct> <span>Random choices can collide around \(2^{12}\) draws, while the counter avoids repeats until its \(2^{24}\) values are exhausted.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q8"> <span>Both methods must repeat exactly on draw \(2^{12}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q8"> <span>Random choices cannot repeat until all possible values appear.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Sampling with replacement has a birthday bound. A monotone counter traverses distinct values before wrap or reset.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A raw stream cipher successfully hides plaintexts under unique nonces. What can we conclude about integrity against ciphertext modification?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q9"> <span>The nonce automatically authenticates every ciphertext.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q9"> <span>The cipher detects any changed bit.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q9" data-correct> <span>Confidentiality by itself does not establish integrity.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q9"> <span>A longer keystream guarantees integrity.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The XOR construction is malleable without an authentication check. Integrity requires an additional property.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the best response when a sender is about to exhaust its per-key nonce space?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q10"> <span>Reuse early nonces with different plaintexts.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q10"> <span>Restart the same counter under the same key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q10"> <span>Hide the reused nonce from the receiver.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-practice-b-q10" data-correct> <span>Use a new key before any nonce is repeated.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Separating the key domains prevents repeating a key–nonce pair.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

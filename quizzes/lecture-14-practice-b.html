@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 14 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-14-practice-b" aria-labelledby="lecture-14-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-14-practice-b-title" tabindex="-1">Quiz 14 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If Bob has private exponent \(y\) and receives Alice’s public share \(h_1\), which expression gives Bob’s group secret?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q1"> <span>\(g^y\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q1"> <span>\(h_1^x\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q1" data-correct> <span>\(h_1^y\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q1"> <span>\(y\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Bob exponentiates the received public share with his own private exponent.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>For a toy Diffie–Hellman calculation modulo \(23\), take generator \(g=2\) of a subgroup of order \(11\), with supplied exponents \(x=3\) and \(y=4\). What shared element do the parties compute?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q2"> <span>\(8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q2" data-correct> <span>\(2\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q2"> <span>\(16\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q2"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> \(xy=12\equiv1\pmod{11}\), so the shared element is \(2^{12}\bmod23=2\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If \(g\) has order \(17\), what equals \(g^{51}\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q3"> <span>\(g^{17-1}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q3"> <span>\(g^3\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q3" data-correct> <span>\(1_G\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q3"> <span>\(g^{51\bmod16}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The exponent 51 is divisible by 17.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each experiment term to its meaning.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>An independent uniform element from the key space.</li>
+            <li>The values exchanged on the channel.</li>
+            <li>The guessed branch equals the hidden branch.</li>
+            <li>The protocol’s shared group element.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-practice-b-q4-1">Public transcript</label>
+              <select id="lecture-14-practice-b-q4-1" name="lecture-14-practice-b-q4-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q4-2">Real candidate</label>
+              <select id="lecture-14-practice-b-q4-2" name="lecture-14-practice-b-q4-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q4-3">Random candidate</label>
+              <select id="lecture-14-practice-b-q4-3" name="lecture-14-practice-b-q4-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q4-4">Winning event</label>
+              <select id="lecture-14-practice-b-q4-4" name="lecture-14-practice-b-q4-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The experiment supplies the transcript in both branches; the candidate depends on the branch.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are valid interpretations of the DDH assumption and the lecture’s proof?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q5" data-correct> <span>The two distributions share the same kind of public transcript.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q5" data-correct> <span>The random branch has an independent third group element.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q5"> <span>The real branch sends the two private exponents in the transcript.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q5" data-correct> <span>The passive proof uses indistinguishability of the candidate given the transcript.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The compared tuples differ in how their third group element is sampled.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe the passive key-exchange game’s security bound?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q6" data-correct> <span>Random guessing succeeds with probability \(1/2\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q6" data-correct> <span>A negligible advantage over guessing is allowed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q6"> <span>Every candidate key must be generated from a public transcript.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q6" data-correct> <span>Security quantifies over probabilistic polynomial-time adversaries.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The experiment measures computational advantage with the public transcript and the candidate.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(p=59=2\cdot29+1\) and let \(G\) be its quadratic-residue subgroup. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q7" data-correct> <span>The subgroup order is \(29\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q7" data-correct> <span>The subgroup contains the identity.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q7"> <span>The subgroup order is \(58\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-b-q7" data-correct> <span>Any nonidentity member of \(G\) generates it.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The squares form a subgroup of half the full order, and 29 is prime.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In the idealized Merkle-puzzle work comparison, let \(n=2^{20}\). What is the exponent in the scale \(n^2\)?</p>
+          <label for="lecture-14-practice-b-q8">Answer (number)</label>
+          <input id="lecture-14-practice-b-q8" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-14-practice-b-q8" data-answer="40">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 40</p>
+            <p><strong>Feedback.</strong> \((2^{20})^2=2^{40}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>A raw Diffie–Hellman group element is automatically a uniform bit string suitable for every symmetric cipher.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-b-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The proof compares group elements. Derive symmetric key material with the protocol's KDF.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 10</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Arrange this Merkle puzzle exchange from first action to last.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Bob sends the recovered identifier back.</li>
+            <li>Alice prepares a batch containing distinct identifiers and candidate secrets.</li>
+            <li>Alice looks up the corresponding secret.</li>
+            <li>Alice sends the batch and Bob selects a single puzzle to solve.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-practice-b-q10-1">Step 1</label>
+              <select id="lecture-14-practice-b-q10-1" name="lecture-14-practice-b-q10-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q10-2">Step 2</label>
+              <select id="lecture-14-practice-b-q10-2" name="lecture-14-practice-b-q10-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q10-3">Step 3</label>
+              <select id="lecture-14-practice-b-q10-3" name="lecture-14-practice-b-q10-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-b-q10-4">Step 4</label>
+              <select id="lecture-14-practice-b-q10-4" name="lecture-14-practice-b-q10-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Identifying the chosen puzzle lets Alice recover the same candidate secret Bob found.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 3 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="practice-b" aria-labelledby="practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="practice-b-title" tabindex="-1">Quiz 3 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(\Omega=\{a,b,c,d\}\) with \(\Pr[a]=0.2\), \(\Pr[b]=0.3\), \(\Pr[c]=0.1\), and \(\Pr[d]=0.4\). Let \(A=\{b,d\}\). What is \(\Pr[\overline A]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q1" data-correct> <span>\(0.3\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q1"> <span>\(0.7\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q1"> <span>\(0.5\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q1"> <span>\(0.4\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The complement contains \(a\) and \(c\). Their probabilities add to \(0.2+0.1=0.3\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(A\) and \(B\) be events in a finite probability space \(\Omega\). Consider the following statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="practice-b-q2" data-correct> <span>If \(A\subseteq B\), then \(\Pr[A]\le\Pr[B]\).</span></label>
+            <label class="choice"><input type="checkbox" name="practice-b-q2"> <span>\(\Pr[A\cup B]=\Pr[A]+\Pr[B]\) for every pair of events.</span></label>
+            <label class="choice"><input type="checkbox" name="practice-b-q2" data-correct> <span>\(\Pr[\overline A]=1-\Pr[A]\).</span></label>
+            <label class="choice"><input type="checkbox" name="practice-b-q2" data-correct> <span>\(\Pr[A\cap B]\le\Pr[A]\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Probabilities respect set inclusion, and the complement has the remaining probability. The union formula subtracts \(\Pr[A\cap B]\) so overlapping outcomes are counted once.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If two events are mutually exclusive and both have positive probability, the events are independent.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q3" data-correct> <span>False</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q3"> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Mutually exclusive events have \(\Pr[A\cap B]=0\), while positive probabilities give \(\Pr[A]\Pr[B]>0\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An 8-bit string is chosen uniformly. Let \(A\) be the event that the two most significant bits are \(11\), and \(B\) the event that the two least significant bits are \(11\). What is the exact value of \(\Pr[A\cup B]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q4"> <span>\(\frac12\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q4"> <span>\(\frac1{16}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q4"> <span>\(\frac38\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q4" data-correct> <span>\(\frac7{16}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each event has probability \(1/4\). The intersection fixes four bits and has probability \(1/16\). Therefore the union has probability \(1/4+1/4-1/16=7/16\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>For a fixed input \(m\), a randomized algorithm draws \(r\xleftarrow{R}\{0,1\}^2\). It outputs \(1\) if \(r=00\) and \(0\) otherwise. Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q5"> <span>The output is uniform over \(\{0,1\}\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q5" data-correct> <span>The output is a random variable with \(\Pr[y=1]=1/4\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q5"> <span>The output is a random variable with \(\Pr[y=1]=3/4\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q5"> <span>The output is always \(0\) because \(m\) is fixed.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The four tapes are equally likely, and only \(00\) yields output \(1\). A uniform tape can induce a nonuniform output.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(X\) be uniform over \(\{0,1\}^5\), and let \(Y=10110\) with probability \(1\). Define \(Z:=X\oplus Y\). Which statement is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q6"> <span>\(Z\) is always \(10110\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q6"> <span>\(Z\) is always \(00000\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q6" data-correct> <span>\(Z\) is uniform over \(\{0,1\}^5\).</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q6"> <span>\(Z\) takes only the values \(00000\) and \(10110\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> XOR with a fixed string is a bijection on \(\{0,1\}^5\). Each output has exactly one equally likely input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(Y\) and \(X\) be independent bits with \(\Pr[Y=1]=0.8\) and \(\Pr[X=1]=0.75\). What is \(\Pr[Y\oplus X=1]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q7" data-correct> <span>\(0.35\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q7"> <span>\(0.50\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q7"> <span>\(0.60\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q7"> <span>\(0.65\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The XOR is \(1\) when the bits differ, which has probability \(0.8(0.25)+0.2(0.75)=0.35\). Neither bit is uniform.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A smart card contains a secret bit \(K\) with \(\Pr[K=1]=1/4\). Let \(H\) be a high-power reading, with \(\Pr[H\mid K=1]=4/5\) and \(\Pr[H\mid K=0]=1/5\). The reading is not high. What is \(\Pr[K=1\mid\overline H]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q8"> <span>\(\frac14\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q8"> <span>\(\frac15\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q8"> <span>\(\frac47\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q8" data-correct> <span>\(\frac1{13}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two probabilities of a non-high reading are \(1/5\) and \(4/5\). The contribution from \(K=1\) is \(1/20\), and the total is \(1/20+3/5=13/20\). Their ratio is \(1/13\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(r_1,r_2,r_3\) be drawn independently and uniformly from a set of size \(N\). What is the probability that all three values are equal?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q9"> <span>\(\frac1N\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q9" data-correct> <span>\(\frac1{N^2}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q9"> <span>\(\frac1{N^3}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q9"> <span>\(\frac3N\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The first value can be anything. The other two must each match it, independently with probability \(1/N\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two fair six-sided dice are rolled independently. Given that the first die shows an even value, what is the probability that the two values are equal?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-b-q10"> <span>\(\frac13\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q10"> <span>\(\frac12\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q10" data-correct> <span>\(\frac16\)</span></label>
+            <label class="choice"><input type="radio" name="practice-b-q10"> <span>\(\frac1{12}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For each possible even first roll, exactly one face of the independent second die matches it.</p>
+          </div>
+        </fieldset>
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

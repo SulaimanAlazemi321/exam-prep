@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 1 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-1-practice-a" aria-labelledby="lecture-1-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-1-practice-a-title" tabindex="-1">Quiz 1 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>A historical Vigenère key has four letters from a 26-letter alphabet. How many ordered keys are possible?</p>
+          <label for="lecture-1-practice-a-q1">Answer (number)</label>
+          <input id="lecture-1-practice-a-q1" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-1-practice-a-q1" data-answer="456976">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 456976</p>
+            <p><strong>Feedback.</strong> Each of four positions has 26 choices, so \(26^4=456{,}976\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A designer reports that a cipher passed a battery of statistical tests. What additional evidence supports the lecture's rigorous approach?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q2"> <span>Keep the algorithm secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q2"> <span>Publish the actual session keys.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q2" data-correct> <span>Specify the security game and prove security under stated assumptions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q2"> <span>Measure encryption speed only.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Tests can uncover problems, but a definition and proof address a specified threat model.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which requirement is primarily a systems availability concern?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q3"> <span>Prevent unauthorized reading.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q3"> <span>Detect unauthorized changes.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q3"> <span>Authenticate a sender.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q3" data-correct> <span>Keep the service reachable during an outage.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Availability concerns access to the service.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which descriptions of classical keys are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-1-practice-a-q4" data-correct> <span>A simple substitution uses a permutation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-practice-a-q4" data-correct> <span>A shift cipher uses a single offset.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-practice-a-q4" data-correct> <span>Vigenère uses a sequence of offsets.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-practice-a-q4"> <span>A frozen substitution requires a fresh permutation for every character.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Different key representations determine whether the mapping changes by position.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which invariant does one fixed alphabet permutation preserve?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q5"> <span>The literal identity of each letter.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q5" data-correct> <span>Whether two positions contain the same letter.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q5"> <span>The length of every word after arbitrary compression.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q5"> <span>The probability of network delivery.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Injectivity preserves equality and inequality of symbols.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which design can be publicly reviewed while keeping the running system's secrets private?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q6" data-correct> <span>A public algorithm with independently chosen secret keys.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q6"> <span>A public key used as the only secret in a symmetric cipher.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q6"> <span>A secret algorithm with no key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q6"> <span>A publicly known key used by every deployment.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Kerckhoffs' principle makes the algorithm public and protects the key.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Given shift key \(4\) and alphabet \(A=0\), what is the encryption of ZAP?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q7"> <span>\(XWN\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q7" data-correct> <span>\(\text{DET}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q7"> <span>\(\text{BEV}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q7"> <span>\(\text{AXQ}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The supplied shift maps Z to D, A to E, and P to T.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which positions must be equal after a one-to-one substitution of LEVEL?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q8"> <span>Positions 1 and 2.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q8"> <span>Positions 3 and 4.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q8" data-correct> <span>Positions 1 and 5, and 2 and 4.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q8"> <span>Positions 1 and 3 only.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The repeated L and E remain repeated under any fixed substitution.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Assertion: A single-use full-length random Vigenère-style pad has no repeated key positions within the message. Reason: Its offsets are fresh and each is consumed once. Choose the best evaluation.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q9" data-correct> <span>Both are true and the reason explains the assertion.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q9"> <span>Both are true but unrelated.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q9"> <span>The reason is false.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q9"> <span>The assertion is false.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Fresh independent offsets avoid a repeated key period.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How many permutations are there on five distinct symbols?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q10"> <span>\(25\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q10"> <span>\(32\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q10" data-correct> <span>\(120\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q10"> <span>\(625\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are \(5\cdot4\cdot3\cdot2\cdot1=120\) bijections.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>The known shift key is \(2\). Decrypt the toy word UVWFA.</p>
+          <label for="lecture-1-practice-a-q11">Answer</label>
+          <input id="lecture-1-practice-a-q11" class="form-control" type="text" name="lecture-1-practice-a-q11" spellcheck="false" data-answer="study">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> study</p>
+            <p><strong>Feedback.</strong> Subtract two from each letter, with wraparound.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement about a repeating polyalphabetic cipher is false?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q12"> <span>It may apply different substitutions at successive positions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q12"> <span>It may use a key to choose the substitutions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q12"> <span>Its key can repeat across positions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-practice-a-q12" data-correct> <span>Using more than one alphabet automatically gives perfect secrecy.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Changing mappings by position does not itself achieve perfect secrecy.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

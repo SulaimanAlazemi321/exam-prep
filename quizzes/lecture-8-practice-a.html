@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 8 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-8-practice-a" aria-labelledby="lecture-8-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-8-practice-a-title" tabindex="-1">Quiz 8 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(|X|=16\). For two distinct fixed inputs, what is the probability of equal outputs for a uniformly random \(f:X\to X\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q1"> <span>\(0\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q1"> <span>\(1/8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q1" data-correct> <span>\(1/16\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q1"> <span>\(1/256\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> After fixing one output, the other is an independent uniform element of \(X\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Let \(|X|=6\). How many bijections \(X\to X\) are there?</p>
+          <label for="lecture-8-practice-a-q2">Answer (number)</label>
+          <input id="lecture-8-practice-a-q2" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-8-practice-a-q2" data-answer="720">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 720</p>
+            <p><strong>Feedback.</strong> The count is \(6!=720\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select all correct statements about Feistel networks and substitution–permutation networks.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q3" data-correct> <span>Feistel round functions need not themselves be invertible.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q3" data-correct> <span>The inverse of a Feistel network undoes the rounds in reverse order.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q3"> <span>AES uses the same Feistel architecture as DES.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q3" data-correct> <span>An SPN can achieve diffusion with a mixing layer.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Feistel invertibility comes from preserving one half and using XOR. AES uses an SPN with diffusion from ShiftRows and MixColumns.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>For a keyed permutation family \(E:K\times X\to X\) on finite \(X\), which statements apply?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q4" data-correct> <span>For each fixed key, every \(y\in X\) has a preimage.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q4" data-correct> <span>For fixed \(k,x\), repeated evaluations give the same output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q4"> <span>Two distinct inputs may map to the same output under a fixed key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q4" data-correct> <span>Given the key, the inversion algorithm recovers \(x\) from \(E(k,x)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each fixed-key map is a deterministic bijection with keyed inversion.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which is a necessary property of the mapping induced by fixing one AES key?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q5"> <span>It maps each input to a freshly randomized output.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q5" data-correct> <span>It permutes the 128-bit blocks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q5"> <span>It maps a 128-bit plaintext block to a 256-bit ciphertext block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q5"> <span>It must use the same round key in every round.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> AES is length-preserving and bijective on its 128-bit block space for each key.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements apply to AES as standardized?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q6" data-correct> <span>AES-192 uses a 192-bit key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q6" data-correct> <span>AES-192 encrypts 128-bit blocks.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q6"> <span>AES-256 encrypts 256-bit blocks.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q6" data-correct> <span>AES-256 uses 14 rounds.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The key length changes the number of rounds. The block length remains 128 bits.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In an ideal block cipher with a 40-bit key and 48-bit blocks, what is a simple upper bound on the chance that at least one wrong key matches a fixed plaintext/ciphertext pair?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q7" data-correct> <span>\(2^{-8}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q7"> <span>\(2^{-40}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q7"> <span>\(2^{-48}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q7"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are fewer than \(2^{40}\) wrong keys, each matching with probability \(2^{-48}\), so the union bound is \(2^{-8}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In one Feistel round, suppose \((L',R')=(R,L\oplus f(R))\). Select all true statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q8" data-correct> <span>\(R=L'\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q8" data-correct> <span>\(L=R'\oplus f(L')\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q8"> <span>Decryption requires \(f^{-1}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-practice-a-q8" data-correct> <span>An all-zero \(f\) still gives an invertible round.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Solve the first equation for \(R\), then cancel \(f(R)\) from the second using XOR.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A Feistel network with constant-zero round functions can still be a permutation.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q9"> <span>False</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q9" data-correct> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An all-zero round function makes one round a swap. Swaps are invertible, though that does not make the network secure.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A random permutation on \(X\) can give equal outputs for two distinct inputs if \(|X|\) is very large.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q10" data-correct> <span>False</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-practice-a-q10"> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Every permutation is injective, regardless of domain size.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

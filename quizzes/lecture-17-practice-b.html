@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 17 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-17-practice-b" aria-labelledby="lecture-17-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-17-practice-b-title" tabindex="-1">Quiz 17 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match the notation to the role in a signature scheme.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Returns acceptance or rejection.</li>
+            <li>Creates keys for a security parameter.</li>
+            <li>Correctness condition.</li>
+            <li>Computes the signature on \(m\).</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-practice-b-q1-1">\(\mathrm{Gen}(1^\lambda)\)</label>
+              <select id="lecture-17-practice-b-q1-1" name="lecture-17-practice-b-q1-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q1-2">\(\mathrm{Sign}(sk,m)\)</label>
+              <select id="lecture-17-practice-b-q1-2" name="lecture-17-practice-b-q1-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q1-3">\(\mathrm{Verify}(vk,m,\sigma)\)</label>
+              <select id="lecture-17-practice-b-q1-3" name="lecture-17-practice-b-q1-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q1-4">\(\Pr[\mathrm{Verify}(vk,m,\mathrm{Sign}(sk,m))=1]=1\)</label>
+              <select id="lecture-17-practice-b-q1-4" name="lecture-17-practice-b-q1-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Correctness is evaluated over honest key generation and signing.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements apply to public signatures?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q2" data-correct> <span>Someone who has only an authentic verification key can validate a signature.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q2" data-correct> <span>The verification key can be distributed to many recipients.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q2" data-correct> <span>Obtaining a trusted copy of the verification key matters for authentication.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q2"> <span>The signer must disclose the signing key to each verifier.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Public verification does not replace trust in the association between key and identity.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly compare the ordinary EUF-CMA game with strong unforgeability?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q3" data-correct> <span>Ordinary EUF-CMA requires that the forged message be fresh.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q3" data-correct> <span>Strong unforgeability can additionally cover a new valid signature on an old message.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q3" data-correct> <span>Both settings permit chosen-message signing queries.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q3"> <span>The ordinary game gives away the signing key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The strong variant checks freshness of the pair rather than only the message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An adversary returns an invalid signature on a message it has never queried. Does it win?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q4"> <span>Yes, because the message is new.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q4" data-correct> <span>No, because verification must accept.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q4"> <span>Yes, if it made no signing queries.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q4"> <span>It wins whenever the verifier runs in polynomial time.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A win needs acceptance and message freshness.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In a toy correctness example, the signer uses supplied \(N=33\) and \(d=7\) with representative \(m=4\). Compute \(4^7\bmod33\).</p>
+          <label for="lecture-17-practice-b-q5">Answer (number)</label>
+          <input id="lecture-17-practice-b-q5" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-17-practice-b-q5" data-answer="16">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 16</p>
+            <p><strong>Feedback.</strong> \(4^5\equiv1\pmod{33}\), so \(4^7\equiv16\pmod{33}\). With \(e=3\), verification yields \(4\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does verifying an honestly generated toy RSA signature demonstrate?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q6"> <span>The raw construction is EUF-CMA secure.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q6"> <span>The signature keeps the message confidential.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q6" data-correct> <span>The specific signing and verification arithmetic is consistent.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-practice-b-q6"> <span>The same verification result is guaranteed for unrelated messages.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A functional check is distinct from an unforgeability proof.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about deploying signatures are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q7" data-correct> <span>The verification key must be authenticated for the intended signer.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q7" data-correct> <span>An established signature scheme specifies how messages are encoded and checked.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q7"> <span>A larger raw RSA modulus alone is a complete signature construction.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q7" data-correct> <span>Verification must cover the intended message or a properly defined encoding.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Authentication depends on the complete signature and trust design.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe the proof model used for RSA-FDH?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q8" data-correct> <span>A hash query repeated on the same message returns its previous value.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q8" data-correct> <span>The model treats hash values at fresh inputs as uniform over the specified encoding domain.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q8"> <span>The full-domain hash is a mechanism for protecting leaked private keys.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-practice-b-q8" data-correct> <span>The proof connects a hypothetical successful forger to the underlying assumption.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The random oracle is consistent on repeated inputs, and the theorem is conditional.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each check to the issue it addresses.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Certificate contents were signed by the issuing CA.</li>
+            <li>Certificate represents the intended service.</li>
+            <li>Issuer chain terminates at a trusted authority.</li>
+            <li>Current time is within the authorized interval.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-practice-b-q9-1">Hostname check</label>
+              <select id="lecture-17-practice-b-q9-1" name="lecture-17-practice-b-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q9-2">Validity-period check</label>
+              <select id="lecture-17-practice-b-q9-2" name="lecture-17-practice-b-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q9-3">Issuer signature check</label>
+              <select id="lecture-17-practice-b-q9-3" name="lecture-17-practice-b-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q9-4">Trust chain check</label>
+              <select id="lecture-17-practice-b-q9-4" name="lecture-17-practice-b-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> A valid signature alone is not the entire certificate validation process.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 10</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Order these steps for signed package distribution with a pre-established vendor trust path.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Sign the package release.</li>
+            <li>Generate the vendor verification and signing keys.</li>
+            <li>Verify package and signature before use.</li>
+            <li>Authenticate the vendor verification key to recipients.</li>
+            <li>Distribute the signed package and its signature.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-practice-b-q10-1">Step 1</label>
+              <select id="lecture-17-practice-b-q10-1" name="lecture-17-practice-b-q10-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q10-2">Step 2</label>
+              <select id="lecture-17-practice-b-q10-2" name="lecture-17-practice-b-q10-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q10-3">Step 3</label>
+              <select id="lecture-17-practice-b-q10-3" name="lecture-17-practice-b-q10-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q10-4">Step 4</label>
+              <select id="lecture-17-practice-b-q10-4" name="lecture-17-practice-b-q10-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-practice-b-q10-5">Step 5</label>
+              <select id="lecture-17-practice-b-q10-5" name="lecture-17-practice-b-q10-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> The client binds the signature to the intended package under the authenticated key.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

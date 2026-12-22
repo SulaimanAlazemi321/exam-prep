@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 9 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-9-original" aria-labelledby="lecture-9-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-9-original-title" tabindex="-1">Quiz 9 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>CTR mode creates a keystream by:</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q1" data-correct> <span>Encrypting counters with the block cipher</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q1"> <span>Using S-box lookups only</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q1"> <span>Hashing the message</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q1"> <span>Encrypting previous ciphertext</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CTR encrypts successive counter inputs and XORs the result with plaintext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A developer implements AES-CTR with a 96-bit nonce and a 32-bit counter, and stores each nonce alongside its ciphertext. Which of the following break confidentiality? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q2" data-correct> <span>Using the same (nonce, counter) start for two messages under the same key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q2"> <span>Transmitting the nonce in clear.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q2"> <span>Starting the counter at 0.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q2"> <span>Deriving nonces from a PRF of a message number, ensuring uniqueness.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The same key and counter input yield the same pad. A public nonce and counter starting at zero are fine when full inputs never repeat under the key; the last option assumes uniqueness is actually enforced.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose CBC encrypts \(m[0],m[1],\ldots,m[\ell-1]\) using the same key and IV. One bit of plaintext block \(m[i]\) is changed, while all other plaintext blocks remain unchanged. Which ciphertext blocks can be affected?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q3"> <span>All ciphertext blocks, including those before \(c[i]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q3"> <span>Only \(c[i+1]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q3"> <span>Only \(c[i]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q3" data-correct> <span>\(c[i]\) and all subsequent ciphertext blocks.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since \(c[i]=E(k,m[i]\oplus c[i-1])\), changing \(m[i]\) changes \(c[i]\) and then the input to each subsequent encryption.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the purpose of a block-cipher mode of operation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q4" data-correct> <span>To use a block cipher to encrypt messages consisting of multiple blocks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q4"> <span>To increase the block size of the underlying block cipher.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q4"> <span>To generate a new secret key for each plaintext block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q4"> <span>To make the block cipher itself randomized.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mode specifies how to build a message encryption scheme from a fixed-size primitive.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider CBC mode using a uniformly random IV for every encryption. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q5" data-correct> <span>CBC is IND-CPA secure if the underlying block cipher is a secure PRP.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q5" data-correct> <span>CBC encryption must be performed sequentially.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q5" data-correct> <span>CBC decryption is local.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q5"> <span>The IV must remain secret for CBC to be secure.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The random IV can be sent with the ciphertext. Encryption chains previous outputs, whereas decryption at each position needs only neighboring ciphertext blocks.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(y_1:=E(k,IV)\) be the first OFB pad block. How is the next pad block \(y_2\) generated?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q6"> <span>\(y_2:=y_1\oplus m[1]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q6"> <span>\(y_2:=E(k,m[1])\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q6"> <span>\(y_2:=E(k,c[1])\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q6" data-correct> <span>\(y_2:=E(k,y_1)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The pad is generated without using plaintext or ciphertext. Each step applies \(E(k,\cdot)\) to the previous pad block.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider OFB and CTR. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q7" data-correct> <span>OFB encryption and decryption are sequential.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q7" data-correct> <span>OFB pad values can be precomputed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q7" data-correct> <span>CTR encryption and decryption can be parallelized.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q7" data-correct> <span>CTR pad values can be precomputed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q7"> <span>CTR requires the previous ciphertext block to generate the next pad block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> OFB has a sequential dependency in pad generation, although XOR is independent once the pad exists. CTR evaluates the cipher on separate counter values.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Which behavior creates a CBC padding oracle?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q8"> <span>A fresh random IV is sent with each ciphertext.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q8"> <span>A receiver verifies authenticity before CBC decryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q8"> <span>A ciphertext always contains a whole number of blocks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q8" data-correct> <span>Responses reveal whether decrypted padding was valid.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A distinguishable padding-validity response leaks information. Authenticated encryption or authenticating ciphertext before decrypting prevents untrusted modifications from reaching the padding check.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly compare the modes in this lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q9" data-correct> <span>OFB encryption and decryption are sequential.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q9" data-correct> <span>ECB reveals equality patterns between equal plaintext blocks.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q9"> <span>ECB is IND-CPA secure when the underlying block cipher is a secure PRP.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q9" data-correct> <span>CTR encryption and decryption are local and can be parallelized.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-original-q9" data-correct> <span>CBC encryption is sequential, but CBC decryption is local.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> ECB is deterministic. CBC chains ciphertext blocks, OFB chains pad blocks, and CTR can compute pads independently.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>With 128-bit block ciphers in ECB, collisions in blocks become likely around:</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-original-q10" data-correct> <span>\(2^{64}\) blocks</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q10"> <span>\(2^{16}\) blocks</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q10"> <span>\(2^{128}\) blocks</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-original-q10"> <span>\(2^{32}\) blocks</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> This is the birthday scale for independent uniform plaintext blocks. A fixed-key block cipher is a permutation, so distinct plaintext blocks cannot collide under ECB.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 16 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-16-original" aria-labelledby="lecture-16-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-16-original-title" tabindex="-1">Quiz 16 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have prime order \(q\). For ElGamal with message space \(G\), the receiver samples \(a\xleftarrow{\$}\mathbb Z_q\) and computes \(h=g^a\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q1" data-correct> <span>Encryption samples a fresh exponent \(b\in\mathbb Z_q\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q1" data-correct> <span>The secret key is \(a\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q1"> <span>The ciphertext contains only \(m\cdot h^b\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q1" data-correct> <span>The public key is \(h\), with \(g\) and \(G\) publicly fixed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q1"> <span>The sender must know \(a\) to encrypt.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The sender uses the public key and fresh randomness, and returns \((g^b,mh^b)\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Let \(G=\langle2\rangle\subseteq\mathbb Z_{23}^*\) have order 11. Use ElGamal public key \(h=8\) for \(a=3\). To encrypt \(m=4\), the sender chooses \(b=7\). Compute the ciphertext component \(C=mh^b\bmod23\).</p>
+          <label for="lecture-16-original-q2">Answer (number)</label>
+          <input id="lecture-16-original-q2" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-16-original-q2" data-answer="2">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 2</p>
+            <p><strong>Feedback.</strong> \(8^7\equiv12\pmod{23}\), so \(C=4\cdot12\bmod23=2\). The first component is \(2^7\bmod23=13\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The ElGamal receiver has \(a\) and obtains \((B,C)=(g^b,mh^b)\) for \(h=g^a\). Which expression recovers \(m\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-original-q3" data-correct> <span>\(C(B^a)^{-1}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q3"> <span>\(CB^a\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q3"> <span>\(Ch^{-1}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q3"> <span>\(CB^{-1}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since \(B^a=h^b\), multiplying by its group inverse removes the mask.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have prime order. Why does DDH give ElGamal IND-CPA security?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q4" data-correct> <span>\((g^a,g^b,g^{ab})\) is computationally indistinguishable from \((g^a,g^b,R)\) for independently uniform \(R\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q4"> <span>DDH says multiplication in \(G\) is hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q4" data-correct> <span>For fixed \(m\in G\), uniform \(R\) makes \(mR\) uniform.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q4" data-correct> <span>Replacing \(h^b\) with independent uniform \(R\) makes the second component independent of the plaintext.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q4"> <span>Fresh randomness is unnecessary in the standard proof.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The reduction substitutes a uniform mask. Multiplication by any fixed group element is a bijection.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Which guarantee is missing from ordinary ElGamal even when its IND-CPA theorem applies?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-original-q5"> <span>Correctness of honest decryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q5"> <span>Efficient public encryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q5" data-correct> <span>Protection against active ciphertext modification.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q5"> <span>Use of a fresh encryption exponent.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Ordinary ElGamal is malleable. Passive secrecy alone does not establish integrity or chosen-ciphertext security.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have prime order and let \(a,b,c\) be independent uniform exponents. Match the expression or problem to its description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>The task specifies computing \(g^{ab}\) from \(g,g^a,g^b\).</li>
+            <li>A triple with an independently uniform third component.</li>
+            <li>Distinguishing the real distribution from one with an independently uniform third component.</li>
+            <li>A real Diffie–Hellman triple.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-16-original-q6-1">\((g^a,g^b,g^c)\)</label>
+              <select id="lecture-16-original-q6-1" name="lecture-16-original-q6-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-original-q6-2">\((g^a,g^b,g^{ab})\)</label>
+              <select id="lecture-16-original-q6-2" name="lecture-16-original-q6-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-original-q6-3">Computational Diffie–Hellman (CDH)</label>
+              <select id="lecture-16-original-q6-3" name="lecture-16-original-q6-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-original-q6-4">Decisional Diffie–Hellman (DDH)</label>
+              <select id="lecture-16-original-q6-4" name="lecture-16-original-q6-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The recorded attempt swapped the middle two descriptions. CDH and DDH define different computational tasks.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>In public-key IND-CCA, the adversary may submit the exact challenge ciphertext \(c^*\) to the decryption oracle after receiving it.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-original-q7"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q7" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> All permitted ciphertexts differ from the exact challenge.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A KEM IND-CCA challenger gives \((pk,c^*,K^*)\) with \(K^*\) real or independently uniform according to \(b\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q8" data-correct> <span>The adversary must distinguish a real encapsulated key from an independent uniform key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q8"> <span>The adversary may decapsulate the exact challenge after receiving it.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q8" data-correct> <span>The adversary wins if \(b'=b\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q8"> <span>Every PPT adversary must win with probability exactly \(1/2\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q8" data-correct> <span>The adversary may query the decapsulation oracle on \(c\ne c^*\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The guarantee permits negligible advantage above \(1/2\). The challenge encapsulation is excluded from queries.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A legacy PKCS#1 v1.5 RSA server returns distinguishable valid-padding and invalid-padding responses. What is the security problem?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-original-q9"> <span>PKCS#1 v1.5 guarantees IND-CCA whenever RSA inversion is hard.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q9" data-correct> <span>The server exposes a padding-validity oracle.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q9"> <span>No information is revealed unless the server returns the complete plaintext.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-original-q9"> <span>The server directly reveals the private exponent.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A validity difference is a side channel. Treat legacy decoding uniformly and prefer a supported, proved construction.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>OAEP defends against which issues under the conditions discussed in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q10" data-correct> <span>Chosen-ciphertext attacks under the theorem’s assumptions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q10" data-correct> <span>Malleability of raw RSA as encryption.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q10"> <span>Leakage of the private prime factors.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-original-q10" data-correct> <span>Determinism of textbook RSA.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> RSA-OAEP uses randomized encoding with a security proof in the stated model. It does not protect exposed secret key material.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

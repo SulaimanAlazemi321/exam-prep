@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 18 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-18-practice-b" aria-labelledby="lecture-18-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-18-practice-b-title" tabindex="-1">Quiz 18 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why can two honest RSA-PSS signatures on the same message differ?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q1"> <span>The modulus changes on each signing.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q1" data-correct> <span>Different salts can change the encoded message.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q1"> <span>Verification chooses a different private key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q1"> <span>The message bytes are altered before delivery.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Randomized encoding changes the signed representative.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are properties of the lecture's EMSA-PSS encoding?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q2" data-correct> <span>It incorporates a hash of the message.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q2" data-correct> <span>It uses a mask derived from a digest.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q2" data-correct> <span>The verifier can recover the salt from the encoded structure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q2"> <span>It is a substitute for keeping the RSA private key secret.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Encoding defines how messages are prepared before RSA and inspected afterward.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term to its role in classical ElGamal signatures.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Fresh secret invertible nonce.</li>
+            <li>Long-term secret signing exponent.</li>
+            <li>Message-derived representative.</li>
+            <li>Public verification value.</li>
+            <li>First signature component.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-18-practice-b-q3-1">\(x\)</label>
+              <select id="lecture-18-practice-b-q3-1" name="lecture-18-practice-b-q3-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q3-2">\(y=g^x\bmod p\)</label>
+              <select id="lecture-18-practice-b-q3-2" name="lecture-18-practice-b-q3-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q3-3">\(k\)</label>
+              <select id="lecture-18-practice-b-q3-3" name="lecture-18-practice-b-q3-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q3-4">\(r=g^k\bmod p\)</label>
+              <select id="lecture-18-practice-b-q3-4" name="lecture-18-practice-b-q3-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q3-5">\(h\)</label>
+              <select id="lecture-18-practice-b-q3-5" name="lecture-18-practice-b-q3-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> The signing key and nonce are separate secrets, and verification uses public data.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>When changing a signed message while retaining its original signature, what is the intended result?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q4"> <span>The verifier always accepts.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q4"> <span>The signer adopts the verifier's key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q4" data-correct> <span>The message-dependent verification check fails.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q4"> <span>The new message decrypts to the original.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A signature binds the decision to the supplied message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In honest ElGamal verification, which equality should be checked after the range checks?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q5"> <span>\(g^h\equiv r+s\pmod p\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q5"> <span>\(g^h\equiv y+r^s\pmod p\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q5" data-correct> <span>\(g^h\equiv y^r r^s\pmod p\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q5"> <span>\(g^h\equiv y^s r^r\pmod p\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The equality follows from the signer's relation \(h\equiv xr+ks\pmod{p-1}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>For toy honest ElGamal signing with supplied \(p=23,g=5,x=4,h=11,k=5\), use \(r=20\). Compute \(s=5^{-1}(11-4\cdot20)\bmod22\).</p>
+          <label for="lecture-18-practice-b-q6">Answer (number)</label>
+          <input id="lecture-18-practice-b-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-18-practice-b-q6" data-answer="17">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 17</p>
+            <p><strong>Feedback.</strong> \(5^{-1}\equiv9\pmod{22}\) and \(9(-69)\bmod22=17\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If \(p=47\) and \(q=23\) in a toy DSA parameter example, what group order is required of \(g\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q7"> <span>\(47\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q7"> <span>\(46\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q7" data-correct> <span>\(23\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-practice-b-q7"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> DSA's generator has order \(q\), which divides \(p-1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 8</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Order legitimate DSA signature generation.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Calculate the group value and reduce it to produce \(r\).</li>
+            <li>Form the specified message hash representative.</li>
+            <li>Check that neither output component is zero before returning the signature.</li>
+            <li>Select the fresh secret nonzero nonce.</li>
+            <li>Calculate \(s\) using the nonce inverse and message representative.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-18-practice-b-q8-1">Step 1</label>
+              <select id="lecture-18-practice-b-q8-1" name="lecture-18-practice-b-q8-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q8-2">Step 2</label>
+              <select id="lecture-18-practice-b-q8-2" name="lecture-18-practice-b-q8-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q8-3">Step 3</label>
+              <select id="lecture-18-practice-b-q8-3" name="lecture-18-practice-b-q8-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q8-4">Step 4</label>
+              <select id="lecture-18-practice-b-q8-4" name="lecture-18-practice-b-q8-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-practice-b-q8-5">Step 5</label>
+              <select id="lecture-18-practice-b-q8-5" name="lecture-18-practice-b-q8-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> The output depends on the hash, nonce and intermediate group calculation.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which describe the difference between PSS salt and a DSA signing nonce?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q9" data-correct> <span>The PSS salt is part of the randomized encoding.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q9" data-correct> <span>The DSA nonce must stay secret.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q9" data-correct> <span>The DSA nonce should not repeat across distinct message digests.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q9"> <span>Both are long-term public verification keys.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two kinds of per-signature values serve different security roles.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about a CA-issued certificate are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q10" data-correct> <span>It names a subject.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q10" data-correct> <span>It binds the subject's public key to the signed certificate data.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q10" data-correct> <span>It can be publicly transmitted.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-practice-b-q10"> <span>It contains the subject's private key for the browser.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The signature authenticates the contents. A separate handshake signature can demonstrate private-key possession.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 18 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-18-original" aria-labelledby="lecture-18-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-18-original-title" tabindex="-1">Quiz 18 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>RSA-PSS keeps ordinary RSA key generation and the RSA exponentiations. What does it change compared with textbook RSA signing?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-original-q1"> <span>It replaces the hash with a MAC keyed by \(d\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q1" data-correct> <span>It prepares a structured encoded message containing hash-derived fields, salt and a trailer before the private operation.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q1"> <span>It replaces the modulus with a prime-order group.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q1"> <span>It resamples the private exponent for each signature.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> PSS applies the RSA private operation to the EMSA-PSS encoding, rather than signing the raw representative of the message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are ingredients of EMSA-PSS?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2"> <span>A secret per-signature nonce which must never be revealed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2"> <span>A second RSA key pair for salt.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2" data-correct> <span>A cryptographic hash.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2" data-correct> <span>A random salt incorporated into the encoding.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2" data-correct> <span>A mask generation function such as MGF1.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q2" data-correct> <span>A trailer byte \(\mathtt{0xbc}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The salt randomizes encoding and is recoverable during verification. It is different from a secret discrete-log signing nonce.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each RSA-PSS term to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Structured encoded message interpreted as an integer for the RSA operation.</li>
+            <li>Random string incorporated into the encoding.</li>
+            <li>Converts an octet string into an integer.</li>
+            <li>Expands a seed into a mask of the required length.</li>
+            <li>Trailer byte.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-18-original-q3-1">Salt</label>
+              <select id="lecture-18-original-q3-1" name="lecture-18-original-q3-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q3-2">MGF1</label>
+              <select id="lecture-18-original-q3-2" name="lecture-18-original-q3-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q3-3">EM</label>
+              <select id="lecture-18-original-q3-3" name="lecture-18-original-q3-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q3-4">\(\mathtt{0xbc}\)</label>
+              <select id="lecture-18-original-q3-4" name="lecture-18-original-q3-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q3-5">OS2IP</label>
+              <select id="lecture-18-original-q3-5" name="lecture-18-original-q3-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> The encoding combines these parts before RSA signing.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Under which assumptions is RSA-PSS proven EUF-CMA secure in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-original-q4"> <span>Collision resistance alone, with no RSA assumption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q4"> <span>Unconditional security.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q4" data-correct> <span>The RSA assumption with hash-related functions idealized in the random-oracle model.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q4"> <span>The DDH assumption.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> This is a conditional theorem in the random-oracle model.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>For classical ElGamal signatures, let \(y=g^x\bmod p\), \(h=H(m)\bmod(p-1)\) and choose fresh invertible \(k\bmod(p-1)\). Which formula is the honest signing algorithm?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-original-q5"> <span>\(r=g^x\bmod p\) and \(s=x^{-1}(h-kr)\bmod(p-1)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q5" data-correct> <span>\(r=g^k\bmod p\) and \(s=k^{-1}(h-xr)\bmod(p-1)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q5"> <span>\(r=(g^k\bmod p)\bmod q\) and \(s=k^{-1}(h+xr)\bmod q\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q5"> <span>\(r=g^k\bmod p\) and \(s=k(h-xr)\bmod(p-1)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The second component satisfies \(ks\equiv h-xr\pmod{p-1}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>For toy ElGamal signing use supplied \(p=23\), \(g=5\), \(x=6\), \(h=13\) and \(k=7\), giving \(r=17\). Compute \(s=k^{-1}(h-xr)\bmod22\).</p>
+          <label for="lecture-18-original-q6">Answer (number)</label>
+          <input id="lecture-18-original-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-18-original-q6" data-answer="3">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 3</p>
+            <p><strong>Feedback.</strong> \(7^{-1}\equiv19\pmod{22}\), and \(19(13-102)\bmod22=3\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How are DSA parameters \(p,q,g\) related?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-18-original-q7"> <span>\(p=q\) and \(g\) is any nonidentity element.</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q7"> <span>\(q\) is a product of two large primes and \(\gcd(g,q)=1\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q7" data-correct> <span>\(p,q\) are prime, \(q\mid(p-1)\), and \(g\) has order \(q\) modulo \(p\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-18-original-q7"> <span>\(q=p-1\) and \(g\) generates all of \(\mathbb Z_p^*\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> DSA uses a prime-order subgroup rather than the entire multiplicative group.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 8</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Arrange DSA verification steps for \((r,s)\) and message-hash integer \(h\).</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Compute \(a=hw\bmod q\) and \(b=rw\bmod q\).</li>
+            <li>Check \(1\le r,s\le q-1\).</li>
+            <li>Accept if and only if \(v=r\).</li>
+            <li>Compute \(w=s^{-1}\bmod q\).</li>
+            <li>Compute \(v=(g^a y^b\bmod p)\bmod q\).</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-18-original-q8-1">Step 1</label>
+              <select id="lecture-18-original-q8-1" name="lecture-18-original-q8-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q8-2">Step 2</label>
+              <select id="lecture-18-original-q8-2" name="lecture-18-original-q8-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q8-3">Step 3</label>
+              <select id="lecture-18-original-q8-3" name="lecture-18-original-q8-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q8-4">Step 4</label>
+              <select id="lecture-18-original-q8-4" name="lecture-18-original-q8-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-18-original-q8-5">Step 5</label>
+              <select id="lecture-18-original-q8-5" name="lecture-18-original-q8-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> Range checks precede inversion, and the final comparison follows reconstruction. The recorded attempt ordered the steps 2, 3, 4, 1, 5.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · Adapted · 1 point</p>
+          <p>Which statements describe safe handling of a DSA signing nonce?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q9" data-correct> <span>It is a per-signature secret.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q9" data-correct> <span>Reusing it across distinct message digests can compromise the signing key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q9" data-correct> <span>An implementation must use an approved nonce-generation method that prevents reuse across distinct digests.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q9"> <span>A PSS salt is the same kind of secret signing nonce.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q9"> <span>A nonce-handling fault is harmless if the signature still verifies.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correctness does not detect nonce misuse. PSS salts have a different purpose and secrecy requirement.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which public-key certificate statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q10" data-correct> <span>A verifier checks a trusted issuer and relevant policy, such as name, validity and restrictions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q10"> <span>A valid issuer signature alone is enough to trust the key for any purpose.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q10"> <span>Certificates make the underlying signature algorithm unforgeable.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q10" data-correct> <span>A certificate binds a subject identity to a public key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-18-original-q10" data-correct> <span>A certificate authority signs that binding.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Certificate validation establishes trust in a binding under a policy.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

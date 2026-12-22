@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 19 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-19-practice-b" aria-labelledby="lecture-19-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-19-practice-b-title" tabindex="-1">Quiz 19 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which comparisons between identification and an unprotected password replay are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q1" data-correct> <span>An identification protocol can require successful response to a fresh challenge.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q1" data-correct> <span>A reusable static response alone can be copied.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q1" data-correct> <span>Public verification information need not disclose the secret credential.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q1"> <span>Identification guarantees confidentiality of all network traffic.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Proof of possession and encryption are separate protocol goals.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 2</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Order the roles in a public-coin identification exchange.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Compute and send the response for this challenge.</li>
+            <li>Send the prover's first commitment.</li>
+            <li>Apply the public verification rule to the received values.</li>
+            <li>Sample and send the verifier's public challenge.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-practice-b-q2-1">Step 1</label>
+              <select id="lecture-19-practice-b-q2-1" name="lecture-19-practice-b-q2-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q2-2">Step 2</label>
+              <select id="lecture-19-practice-b-q2-2" name="lecture-19-practice-b-q2-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q2-3">Step 3</label>
+              <select id="lecture-19-practice-b-q2-3" name="lecture-19-practice-b-q2-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q2-4">Step 4</label>
+              <select id="lecture-19-practice-b-q2-4" name="lecture-19-practice-b-q2-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The interactive check follows the challenge-dependent response.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does an accept decision mean in the security experiment?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q3"> <span>Only that the transcript contains three messages.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q3"> <span>That the verifier has learned the secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q3" data-correct> <span>The prover's presented interaction passed the verifier's check.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q3"> <span>That the user encrypted the network session.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The impersonation game measures acceptance under the specified adversarial conditions.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>If a verifier accepts an old static response again without checking freshness, merely recording that response can matter to security.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q4" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q4"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A static response that remains accepted can be replayed.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each Schnorr identification input or value to its meaning.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Uniform challenge chosen by the verifier.</li>
+            <li>Prover's fresh nonce.</li>
+            <li>Reconstructed commitment in verification.</li>
+            <li>Commitment sent before the challenge.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-practice-b-q5-1">\(k\)</label>
+              <select id="lecture-19-practice-b-q5-1" name="lecture-19-practice-b-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q5-2">\(I=g^k\)</label>
+              <select id="lecture-19-practice-b-q5-2" name="lecture-19-practice-b-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q5-3">\(r\)</label>
+              <select id="lecture-19-practice-b-q5-3" name="lecture-19-practice-b-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q5-4">\(g^s y^{-r}\)</label>
+              <select id="lecture-19-practice-b-q5-4" name="lecture-19-practice-b-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The public reconstruction uses the response, challenge and verification key.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In an honest toy Schnorr exchange use supplied \(p=17,x=6,k=4,r=3\). Compute \(s=(rx+k)\bmod17\).</p>
+          <label for="lecture-19-practice-b-q6">Answer (number)</label>
+          <input id="lecture-19-practice-b-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-19-practice-b-q6" data-answer="5">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 5</p>
+            <p><strong>Feedback.</strong> \((18+4)\bmod17=5\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which ordering property makes a verifier's challenge useful for identification?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q7"> <span>It is known to the prover before it makes its commitment.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q7" data-correct> <span>It is chosen after the commitment and remains unpredictable until then.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q7"> <span>It is always repeated from the previous run.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-practice-b-q7"> <span>It is generated from the prover's long-term secret.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The verifier should select its challenge independently after the first message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Choose the correct claims about the lecture's Schnorr signature verification.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q8" data-correct> <span>It uses the public key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q8" data-correct> <span>It reconstructs a commitment from the signature values and public key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q8" data-correct> <span>It checks the challenge against the hash of the message and reconstructed commitment.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q8"> <span>It obtains the private exponent from the signer.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Verification is public and binds acceptance to the message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each construction with its challenge source.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>The verifier recomputes the hash-derived challenge.</li>
+            <li>The verifier samples a fresh random challenge.</li>
+            <li>The verifier sends fresh data for the prover to sign.</li>
+            <li>The signer derives a challenge by hashing message and commitment.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-practice-b-q9-1">Interactive Schnorr identification</label>
+              <select id="lecture-19-practice-b-q9-1" name="lecture-19-practice-b-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q9-2">Fiat–Shamir signing</label>
+              <select id="lecture-19-practice-b-q9-2" name="lecture-19-practice-b-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q9-3">Fiat–Shamir verification</label>
+              <select id="lecture-19-practice-b-q9-3" name="lecture-19-practice-b-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-practice-b-q9-4">Signature-based identification</label>
+              <select id="lecture-19-practice-b-q9-4" name="lecture-19-practice-b-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Interaction determines who chooses the challenge and how it is validated.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which measures support defensive use of Schnorr signatures?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q10" data-correct> <span>Use the full standardized algorithm rather than an ad hoc nonce generator.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q10" data-correct> <span>Bind the challenge to the intended message.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q10" data-correct> <span>Treat reuse across distinct challenges as a serious failure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-practice-b-q10"> <span>Reuse an identical nonce for different challenges to make verification faster.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correctness alone does not make the signing process safe.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

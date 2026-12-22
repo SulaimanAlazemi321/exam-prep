@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 16 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-16-practice-b" aria-labelledby="lecture-16-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-16-practice-b-title" tabindex="-1">Quiz 16 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(h=g^a\) be an ElGamal public key. Which statements are true?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q1" data-correct> <span>The secret receiver key is \(a\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q1" data-correct> <span>Honest encryption uses randomness.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q1" data-correct> <span>The plaintext is multiplied by a group mask.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q1"> <span>The plaintext space is every integer without an encoding step.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> This version uses messages in a fixed group and returns a pair of group elements.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In the toy subgroup \(\langle2\rangle\) modulo \(23\), take \(h=16\), \(m=4\) and \(b=2\). Compute \(C=mh^b\bmod23\).</p>
+          <label for="lecture-16-practice-b-q2">Answer (number)</label>
+          <input id="lecture-16-practice-b-q2" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-16-practice-b-q2" data-answer="12">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 12</p>
+            <p><strong>Feedback.</strong> \(16^2\bmod23=3\) and \(4\cdot3=12\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which operation removes the ElGamal group mask when \(C=mh^b\) and \(B=g^b\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q3"> <span>Multiply \(C\) by \(B\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q3"> <span>Multiply \(C\) by \(h\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q3" data-correct> <span>Multiply \(C\) by the inverse of \(B^a\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q3"> <span>Raise \(C\) to the inverse of \(a\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The authorized recipient computes the same mask via \(B^a\) and inverts it.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe the real and random hybrids in the ElGamal proof?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q4" data-correct> <span>The real hybrid uses a DH-derived mask.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q4" data-correct> <span>The random hybrid uses an independently uniform group element.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q4" data-correct> <span>For any fixed \(m\), the random hybrid's masked value has the same distribution.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q4"> <span>The proof returns the private exponent to the adversary.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Replacing the mask is the only relevant change in the challenge distribution.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which construction does the lecture use to obtain CCA-secure hybrid public-key encryption?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q5"> <span>A raw trapdoor permutation on every message block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q5"> <span>Textbook ElGamal followed by a public checksum.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q5" data-correct> <span>An IND-CCA KEM combined with authenticated symmetric encryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q5"> <span>Any IND-CPA KEM and any deterministic symmetric cipher.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The encapsulation and payload need complementary guarantees against active modification.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each experiment term to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Public value excluded from decapsulation queries.</li>
+            <li>Candidate in the real branch.</li>
+            <li>Oracle for permitted other encapsulations.</li>
+            <li>Candidate in the random branch.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-16-practice-b-q6-1">Actual encapsulated key</label>
+              <select id="lecture-16-practice-b-q6-1" name="lecture-16-practice-b-q6-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-practice-b-q6-2">Independent uniform key</label>
+              <select id="lecture-16-practice-b-q6-2" name="lecture-16-practice-b-q6-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-practice-b-q6-3">Challenge encapsulation</label>
+              <select id="lecture-16-practice-b-q6-3" name="lecture-16-practice-b-q6-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-16-practice-b-q6-4">Decapsulation oracle</label>
+              <select id="lecture-16-practice-b-q6-4" name="lecture-16-practice-b-q6-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The candidate is the object being distinguished.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>In public-key IND-CCA, permissible ciphertexts other than the challenge can be queried after the challenge is received.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q7" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q7"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Adaptive queries are allowed subject to the exact challenge restriction.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which considerations apply to a DH-based KEM and its hybrid deployment?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q8" data-correct> <span>The encapsulation can carry an ephemeral group element.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q8" data-correct> <span>The recipient validates the group input before deriving the key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q8" data-correct> <span>Authenticated symmetric encryption protects the data payload.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q8"> <span>The recipient publishes its private exponent in the header.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both parties compute an authorized group secret and derive a symmetric key from it.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is a validity-only response from a private decoder still a confidentiality concern?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q9"> <span>It always reveals the full private key immediately.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q9"> <span>It proves that RSA inversion is efficient in general.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q9" data-correct> <span>It exposes information correlated with the decrypted value.</span></label>
+            <label class="choice"><input type="radio" name="lecture-16-practice-b-q9"> <span>It prevents the receiver from processing authenticated ciphertexts.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Even a single bit about private processing can create a side channel.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Choose the correct comparisons.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q10" data-correct> <span>Ordinary ElGamal has an IND-CPA theorem under DDH.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q10" data-correct> <span>RSA-OAEP is an encryption construction with randomized encoding.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q10" data-correct> <span>CCA considers queries to a private decoding interface under the game's restrictions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-16-practice-b-q10"> <span>OAEP protects leaked prime factors after publication.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The guarantees apply under different assumptions and interface restrictions.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

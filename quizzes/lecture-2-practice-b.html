@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 2 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-2-practice-b" aria-labelledby="lecture-2-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-2-practice-b-title" tabindex="-1">Quiz 2 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a key function of the Enigma reflector at a fixed rotor state?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q1"> <span>It increments all the rotors at once.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q1" data-correct> <span>It makes the return path reciprocal, so the substitution is its own inverse.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q1"> <span>It turns letters into numbers without a mapping.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q1"> <span>It changes the number of keys on the keyboard.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The signal crosses the rotor path in reverse after reflection.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Fill in the term: A mathematical mapping whose square is the identity is an _____.</p>
+          <label for="lecture-2-practice-b-q2">Answer</label>
+          <input id="lecture-2-practice-b-q2" class="form-control" type="text" name="lecture-2-practice-b-q2" spellcheck="false" data-answer="involution">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> involution</p>
+            <p><strong>Feedback.</strong> Applying an involution twice gives the original input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Four hypothetical rotors have six possible positions each. How many starting positions are available?</p>
+          <label for="lecture-2-practice-b-q3">Answer (number)</label>
+          <input id="lecture-2-practice-b-q3" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-2-practice-b-q3" data-answer="1296">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1296</p>
+            <p><strong>Feedback.</strong> The total is \(6^4=1{,}296\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Choose three disjoint pair swaps on a six-letter plugboard so every letter is paired. How many unordered wirings are possible?</p>
+          <label for="lecture-2-practice-b-q4">Answer (number)</label>
+          <input id="lecture-2-practice-b-q4" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-2-practice-b-q4" data-answer="15">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 15</p>
+            <p><strong>Feedback.</strong> \(6!/(2^3\,3!)=15\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why did changes in wartime message procedures matter for historical Enigma analysis?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q5"> <span>They changed the laws of probability.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q5"> <span>They made every cipher text mathematically independent of the key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q5" data-correct> <span>They changed what information was exposed by routine operation.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q5"> <span>They increased the size of the general-purpose alphabet.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Security depends on protocol use and operational behavior as well as hardware.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does stepping provide compared with permanently fixed disks?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q6"> <span>A secret key chosen anew from the whole space for every keystroke.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q6" data-correct> <span>Different effective substitutions at different positions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q6"> <span>A guarantee of perfect secrecy.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q6"> <span>A noninvertible alphabet map.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Adjacent positions can use different permutations because the machine advances.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If a fixed-state mapping is reciprocal and maps A to J, what does it map J to?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q7"> <span>J.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q7"> <span>B.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q7" data-correct> <span>A.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q7"> <span>There is no uniquely defined output.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An involution undoes the mapping when applied a second time at the same state.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each historical or mathematical term to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Contributed to the British wartime effort.</li>
+            <li>Developed an early Enigma machine.</li>
+            <li>Multiset of permutation cycle lengths.</li>
+            <li>Worked on Enigma at the Polish Cipher Bureau.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-2-practice-b-q8-1">Arthur Scherbius</label>
+              <select id="lecture-2-practice-b-q8-1" name="lecture-2-practice-b-q8-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-2-practice-b-q8-2">Marian Rejewski</label>
+              <select id="lecture-2-practice-b-q8-2" name="lecture-2-practice-b-q8-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-2-practice-b-q8-3">Alan Turing</label>
+              <select id="lecture-2-practice-b-q8-3" name="lecture-2-practice-b-q8-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-2-practice-b-q8-4">Cycle signature</label>
+              <select id="lecture-2-practice-b-q8-4" name="lecture-2-practice-b-q8-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> This distinguishes historical participants from a mathematical invariant.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Composing a sequence of fixed permutations always gives another permutation.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q9" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q9"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The inverse of a composition uses the individual inverses in reverse order.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Relabel every member of a permutation's cycles with a bijection. What happens to the multiset of cycle lengths?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q10"> <span>Each cycle doubles in length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q10"> <span>It becomes a single cycle.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q10" data-correct> <span>It is unchanged.</span></label>
+            <label class="choice"><input type="radio" name="lecture-2-practice-b-q10"> <span>All cycles become fixed points.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Relabeling changes the names, while preserving the cycle graph.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

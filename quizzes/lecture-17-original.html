@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 17 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-17-original" aria-labelledby="lecture-17-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-17-original-title" tabindex="-1">Quiz 17 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>A digital signature scheme \(S=(\mathrm{Gen},\mathrm{Sign},\mathrm{Verify})\) consists of three efficient algorithms. Match each algorithm or property to its description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Produces a signature using the signing key and message.</li>
+            <li>Generates a verification key and a secret signing key.</li>
+            <li>An honestly generated signature is accepted.</li>
+            <li>Deterministically checks whether the signature is valid for the message under the verification key.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-original-q1-1">\(\mathrm{Gen}(1^\lambda)\)</label>
+              <select id="lecture-17-original-q1-1" name="lecture-17-original-q1-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q1-2">\(\mathrm{Verify}(vk,m,\sigma)\)</label>
+              <select id="lecture-17-original-q1-2" name="lecture-17-original-q1-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q1-3">\(\mathrm{Sign}(sk,m)\)</label>
+              <select id="lecture-17-original-q1-3" name="lecture-17-original-q1-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q1-4">Correctness</label>
+              <select id="lecture-17-original-q1-4" name="lecture-17-original-q1-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Correctness requires \(\Pr[\mathrm{Verify}(vk,m,\mathrm{Sign}(sk,m))=1]=1\) over key generation and signing.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly compare MACs and digital signatures?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q2" data-correct> <span>Anyone holding the public verification key can verify a digital signature without learning the signing key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q2" data-correct> <span>The signing key is secret and the verification key can be public.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q2"> <span>A holder of the shared MAC key can verify but cannot generate valid tags.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q2" data-correct> <span>A MAC uses a shared secret for authentication and verification.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q2"> <span>Digital signatures guarantee message confidentiality.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both primitives address authenticity. Signatures separate the signing and verification keys.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In the EUF-CMA experiment for digital signatures, an adversary outputs \((m^*,\sigma^*)\) after making signing queries. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q3"> <span>The guarantee also holds against adversaries with unlimited resources by definition.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q3"> <span>The adversary receives the secret signing key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q3" data-correct> <span>The adversary receives the public verification key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q3" data-correct> <span>It may request signatures on messages of its choice.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q3" data-correct> <span>It wins if \(\mathrm{Verify}(vk,m^*,\sigma^*)=1\) and \(m^*\) was never queried.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For every PPT adversary the winning probability must be negligible.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An adversary queried distinct messages \(m_1,m_2\) and received \(\sigma_1,\sigma_2\). It later outputs another valid signature \(\sigma'_1\ne\sigma_1\) on \(m_1\). Does it win ordinary EUF-CMA?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-17-original-q4" data-correct> <span>No, because \(m_1\) was queried.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q4"> <span>Yes, provided signing is randomized.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q4"> <span>Yes, because the signature differs.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q4"> <span>No, because making more than one query is forbidden.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Ordinary EUF-CMA requires a fresh message. Freshness of only the message/signature pair is the stronger notion.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>For a toy textbook RSA signing calculation with \(N=55\), \(e=3\) and supplied \(d=27\), compute \(\sigma=7^{27}\bmod55\).</p>
+          <label for="lecture-17-original-q5">Answer (number)</label>
+          <input id="lecture-17-original-q5" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-17-original-q5" data-answer="28">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 28</p>
+            <p><strong>Feedback.</strong> The authorized signing computation gives \(\sigma=28\). Correctness is confirmed by \(28^3\bmod55=7\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Which statement describes why a correct textbook RSA signing operation is not enough for a deployable signature scheme?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-17-original-q6"> <span>Correctness implies EUF-CMA.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q6" data-correct> <span>Correctness checks honestly generated signatures, whereas unforgeability needs a separate security argument.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q6"> <span>Verification must require the signing key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-17-original-q6"> <span>A deployable digital signature must conceal the message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Textbook RSA arithmetic is correct, but an established signature construction needs its own unforgeability guarantee.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · Adapted · 1 point</p>
+          <p>Which statements correctly distinguish textbook RSA arithmetic from a complete signature scheme?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q7" data-correct> <span>Raw textbook signing has algebraic structure and does not satisfy EUF-CMA.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q7"> <span>Its weaknesses establish that every RSA-based signature construction is insecure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q7" data-correct> <span>EUF-CMA tests whether a fresh message can be authenticated without the signing key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q7" data-correct> <span>A proved signature construction needs a separate security argument beyond RSA correctness.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q7"> <span>Modifying the key length alone establishes signature security.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Use a complete signature scheme. Correctness and unforgeability are distinct requirements.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · Adapted · 1 point</p>
+          <p>Consider the lecture’s RSA Hash-and-Sign construction. Which statements correctly describe its assurance?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q8"> <span>Hashing makes the signing exponent public.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q8"> <span>Unforgeability follows solely from correct RSA arithmetic.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q8" data-correct> <span>The proof models the full-domain hash as a random oracle.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q8" data-correct> <span>The proof uses the specified RSA assumption.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-17-original-q8" data-correct> <span>If two messages hash to the same value, the digest cannot distinguish them for the verifier.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Separate the proof’s assumptions from correctness. A correct verifier must bind its decision to the intended message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>A browser already trusts a CA verification key and wants to recognize a server key for example.org. Match each component to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Authenticates the binding between example.org and the server key.</li>
+            <li>The public key to associate with the server.</li>
+            <li>The secret used by the CA to sign certificates.</li>
+            <li>Verifies the CA’s signature.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-original-q9-1">Server public key \(pk_S\)</label>
+              <select id="lecture-17-original-q9-1" name="lecture-17-original-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q9-2">CA verification key \(vk_{\mathrm{CA}}\)</label>
+              <select id="lecture-17-original-q9-2" name="lecture-17-original-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q9-3">CA signature on the certificate</label>
+              <select id="lecture-17-original-q9-3" name="lecture-17-original-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q9-4">CA signing key \(sk_{\mathrm{CA}}\)</label>
+              <select id="lecture-17-original-q9-4" name="lecture-17-original-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The browser checks the issuer signature, identity and other relevant constraints before trusting the binding.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 10</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>A software vendor authenticates updates with digital signatures. Order the operations assuming clients initially receive an authenticated verification key.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>The vendor signs update \(m\), producing \(\sigma\).</li>
+            <li>The vendor generates \((vk,sk)\leftarrow\mathrm{Gen}(1^\lambda)\).</li>
+            <li>The client verifies using \(vk\) and installs only after acceptance.</li>
+            <li>The verification key \(vk\) is authenticated and distributed to clients.</li>
+            <li>The vendor distributes \((m,\sigma)\).</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-17-original-q10-1">Step 1</label>
+              <select id="lecture-17-original-q10-1" name="lecture-17-original-q10-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q10-2">Step 2</label>
+              <select id="lecture-17-original-q10-2" name="lecture-17-original-q10-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q10-3">Step 3</label>
+              <select id="lecture-17-original-q10-3" name="lecture-17-original-q10-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q10-4">Step 4</label>
+              <select id="lecture-17-original-q10-4" name="lecture-17-original-q10-4" class="form-control input-sm" data-answer="E">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+            <li><label for="lecture-17-original-q10-5">Step 5</label>
+              <select id="lecture-17-original-q10-5" name="lecture-17-original-q10-5" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → E, 5 → C</p>
+            <p><strong>Feedback.</strong> The recorded attempt distributed the verification key after distributing the update; the quiz places initial trust setup before release signing.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

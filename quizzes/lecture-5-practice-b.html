@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 5 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-5-practice-b" aria-labelledby="lecture-5-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-5-practice-b-title" tabindex="-1">Quiz 5 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL properties that hold for a secure deterministic PRG \(G:\{0,1\}^n\to\{0,1\}^{2n}\).</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q1" data-correct> <span>\(G\) is computable in polynomial time.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q1" data-correct> <span>The same seed always gives the same output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q1" data-correct> <span>\(G\) stretches its seed to a longer bit string.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q1"> <span>A uniform seed makes every \(2n\)-bit string equally likely.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are only \(2^n\) seeds. Security concerns efficient distinguishability even though the generator expands and cannot cover the whole output space.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:\{0,1\}^n\to\{0,1\}^{\ell(n)}\) be a secure PRG with \(\ell(n)&gt;n\). Select all constructions guaranteed to remain secure PRGs.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q2"> <span>\(G'(k):=G(k)\parallel\operatorname{parity}(G(k))\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q2" data-correct> <span>\(G'(k):=G(k\oplus 0^{n-1}1)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q2"> <span>\(G'(k):=G(k)\parallel G(k\oplus 0^n)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q2" data-correct> <span>\(G'(k):=G(k)\oplus 0^{\ell(n)-1}1\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The seed and output bit flips are bijections. The parity bit is efficiently predictable from its prefix, and XORing a seed with \(0^n\) leaves it unchanged, so the third construction duplicates its output.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following functions of \(n\) are negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q3"> <span>\(f(n)=2^{-2\log_2 n}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q3" data-correct> <span>\(f(n)=n^{-\sqrt{\log_2 n}}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q3"> <span>\(f(n)=1/(\log_2 n)^4\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q3" data-correct> <span>\(f(n)=2^{-\sqrt[4]{n}}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The second has an exponent on \(n\) whose magnitude grows unboundedly. The fourth decays faster than every inverse power since \(n^{1/4}/\log_2 n\to\infty\). The other two decay too slowly.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(\nu_1,\nu_2\) be nonnegative negligible functions and let \(p\) be a nonnegative polynomial. Which are guaranteed negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q4" data-correct> <span>\(p(\lambda)\nu_1(\lambda)+\nu_2(\lambda)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q4"> <span>\(\max\{\nu_1(\lambda),1/\lambda^3\}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q4" data-correct> <span>\(\nu_1(\lambda)+\nu_2(\lambda)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q4" data-correct> <span>\(\max\{\nu_1(\lambda),\nu_2(\lambda)\}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The sum and polynomial scaling are negligible, and the maximum of the two negligible functions is bounded by their sum. A maximum involving \(1/\lambda^3\) stays at least that large.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A deterministic generator takes \(n\)-bit seeds and produces \(3n\)-bit outputs. Which statement best explains how it can still be a secure PRG?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q5"> <span>Its range must contain all \(2^{3n}\) possible outputs.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q5"> <span>Its statistical distance from uniform must vanish as \(n\) grows.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q5"> <span>It is enough that the first output bit is unbiased.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q5" data-correct> <span>The small range limits statistical coverage, but its membership test need not be feasible for a PPT distinguisher.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A computational test must be efficient. The existence of a mathematical set that distinguishes the distributions gives no efficient membership algorithm by itself.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>If \(D\) achieves an acceptance-probability difference of \(0.08\) for two distributions, then the test \(D'\) that outputs \(1-D\) has the same absolute distinguishing advantage.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q6" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q6"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both acceptance probabilities are subtracted from one, which negates their difference without changing its absolute value.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A PPT distinguisher accepts \(G(K)\) with probability \(0.74\) and a uniform output-length string with probability \(0.62\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q7"> <span>The distinguishing advantage is \(0.24\) because the reference probability is \(0.50\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q7" data-correct> <span>The distinguishing advantage is \(0.12\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q7" data-correct> <span>A single observation of this gap at a fixed parameter does not by itself establish an asymptotic break.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q7" data-correct> <span>If this gap persists for all sufficiently large parameters, it contradicts pseudorandomness.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For PRG tests, compare the two acceptance probabilities directly: \(|0.74-0.62|=0.12\). An asymptotic break requires a non-negligible advantage as a function of the security parameter.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a one-ciphertext \(\mathrm{IND}_A(\lambda)\) experiment, one PPT adversary wins with probability \(1/2+2^{-\sqrt\lambda}\) for all sufficiently large \(\lambda\). Which conclusion follows?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q8"> <span>The scheme fails IND security because the winning probability exceeds \(1/2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q8" data-correct> <span>This adversary does not by itself refute IND security, because its advantage is negligible.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q8"> <span>The scheme is IND-secure against all PPT adversaries.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-b-q8"> <span>The adversary’s advantage is \(1/\sqrt\lambda\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> \(2^{-\sqrt\lambda}\) eventually beats every inverse polynomial. The security definition still quantifies over all PPT adversaries, so the behavior of one adversary does not establish security.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G\) be a secure PRG with seed length \(\lambda\) and output length \(\lambda+5\). A stream cipher encrypts a single \((\lambda+5)\)-bit message as \(G(K)\oplus m\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q9" data-correct> <span>\(|\operatorname{Range}(G)|\le2^\lambda\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q9" data-correct> <span>At most \(1/32\) of uniform \((\lambda+5)\)-bit strings lie in the range.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q9"> <span>Perfect secrecy follows since the seed is uniform.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q9" data-correct> <span>Replacing the PRG pad by a uniform pad gives the one-time pad experiment.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q9"> <span>Since some strings are impossible outputs, a PPT test for them is guaranteed to exist.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are \(2^\lambda\) seeds and \(2^{\lambda+5}\) candidate outputs. The support bound is statistical. In the security proof the uniform pad is independent of the message and the challenge bit.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G,H\) be arbitrary secure PRGs with the same stretching parameters. Which constructions are guaranteed to be secure PRGs?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q10"> <span>\(G'(k):=G(k)\oplus H(k)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q10" data-correct> <span>\(G'(k):=G(k)\oplus H(1^n)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q10"> <span>\(G'(k):=G(k)\parallel 0\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-b-q10" data-correct> <span>\(G'(k):=H(k\oplus 1^n)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The constant mask \(H(1^n)\) is an output bijection, and seed flipping preserves uniform seeds. For the same-seed XOR, choosing \(H=G\) gives a constant zero output. A fixed suffix is detectable.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

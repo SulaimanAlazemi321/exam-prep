@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 11 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-11-original" aria-labelledby="lecture-11-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-11-original-title" tabindex="-1">Quiz 11 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(H:\{0,1\}^\lambda\to\{0,1\}^\lambda\) be any function, and define \(H^*(x\parallel y):=H(H(x)\oplus y)\oplus x\) for \(x,y\in\{0,1\}^\lambda\). Given an input \(x\parallel y\), define \(z:=H(x)\oplus y\) and \(w:=H^*(x\parallel y)=H(z)\oplus x\). Choose \(z'\ne z\). Which choice gives a valid second preimage in this toy construction?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q1"> <span>\(x':=H(z')\oplus x\) and \(y':=H(x')\oplus y\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q1" data-correct> <span>\(x':=H(z')\oplus w\) and \(y':=H(x')\oplus z'\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q1"> <span>\(x':=H(w)\oplus z'\) and \(y':=H(z')\oplus x'\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q1"> <span>\(x':=w\oplus z'\) and \(y':=H(x')\oplus z'\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The marked choice gives \(H(x')\oplus y'=z'\) and \(H(z')\oplus x'=w\). Distinct intermediate values ensure distinct input pairs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(\Pi=(\mathrm{MAC},\mathrm{Ver})\) be a secure MAC on \(\mathcal M\), and \(H:\mathcal M_{\mathrm{big}}\to\mathcal M\) be collision resistant. Define \(\mathrm{MAC}_{\mathrm{big}}(k,m):=\mathrm{MAC}(k,H(m))\). An adversary queries \(m_1,\ldots,m_q\) and outputs a valid forgery \((m^*,t^*)\). Suppose \(H(m^*)\notin\{H(m_1),\ldots,H(m_q)\}\). What does this imply?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q2" data-correct> <span>\((H(m^*),t^*)\) is a forgery against the underlying MAC on a fresh MAC input.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q2"> <span>The forgery gives no information about the security of the underlying MAC.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q2"> <span>The adversary has found a collision in \(H\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q2"> <span>The adversary has found a preimage of \(H(m^*)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A fresh digest is a fresh input to the short-message MAC. A repeated digest for a distinct message would instead yield a collision.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose Davies–Meyer uses an ideal cipher with 192-bit blocks. Approximately how many block-cipher evaluations does generic collision finding require?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q3"> <span>\(2^{48}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q3"> <span>\(2^{192}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q3" data-correct> <span>\(2^{96}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q3"> <span>\(192\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The ideal generic collision scale for an \(n\)-bit output is \(2^{n/2}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(h:\{0,1\}^{n+t}\to\{0,1\}^n\). In the toy construction \(G(y_0\parallel x_1\parallel x_2):=h(h(y_0\parallel x_1)\parallel x_2)\), the first \(n\) bits of the input specify the initial state. Let \(y_1:=h(y_0\parallel x_1)\). Which shorter input produces the same hash value?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q4"> <span>\(x_1\parallel x_2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q4"> <span>\(y_1\parallel x_1\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q4" data-correct> <span>\(y_1\parallel x_2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q4"> <span>\(y_0\parallel x_2\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Starting at the intermediate value and using the same final block yields the same final compression call. Standard Merkle–Damgård has a fixed starting IV and unambiguous length padding.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>An iterated hash publishes the bitwise complement \(\overline{y_r}\) of its final internal state \(y_r\). Does this prevent exposure of the final state?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q5"> <span>Yes, because bitwise complement is one-way.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q5" data-correct> <span>No, because bitwise complement is publicly invertible.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q5"> <span>Yes, because the transformed digest is longer.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q5"> <span>No, because it necessarily creates new collisions.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Complement preserves the information in the state. A reversible output transformation does not address length-extension risk in a naive secret-prefix MAC.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider a collision-resistant hash function \(H:\{0,1\}^*\to\{0,1\}^{256}\). Approximately how many different messages would an adversary hash before the chance of a collision is above 50%?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q6" data-correct> <span>\(2^{128}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q6"> <span>\(2^{255}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q6"> <span>\(256!\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q6"> <span>\(256^{50}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For uniform independent digests, the 50% point is about \(1.177\cdot2^{128}\). The marked answer gives the order of growth.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose \(H:\mathcal M\to\{0,1\}^\ell\) and \(|\mathcal M|&gt;2^\ell\). Which statement must be true?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q7"> <span>Finding a collision must be easy.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q7" data-correct> <span>There exist distinct messages \(m\ne m'\) with \(H(m)=H(m')\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q7"> <span>Every digest has exactly one preimage.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q7"> <span>\(H\) must be injective.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The pigeonhole principle guarantees the existence of a collision, regardless of how hard it is to find one.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly describe the three security properties discussed in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-11-original-q8" data-correct> <span>Second-preimage resistance: given \(x\), finding \(x'\ne x\) such that \(H_s(x')=H_s(x)\) should be hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-original-q8" data-correct> <span>Preimage resistance: given \(h\in\{0,1\}^\ell\), finding \(x\) such that \(H_s(x)=h\) should be hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-original-q8" data-correct> <span>Collision resistance: finding any \(x\ne x'\) such that \(H_s(x)=H_s(x')\) should be hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-original-q8"> <span>Second-preimage resistance: given \(h\in\{0,1\}^\ell\), finding any two inputs that hash to \(h\) should be hard.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A collision fixes neither input. A second-preimage task fixes one input. A preimage task starts from a digest.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each property of hash functions with its appropriate definition.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Given only the hash output \(y\), it is computationally infeasible to find an input \(x'\) with \(H(x')=y\).</li>
+            <li>It is computationally infeasible to find any pair \(x\ne y\) with \(H(x)=H(y)\).</li>
+            <li>An arbitrary-size message \(x\) produces a fixed-size \(H(x)\).</li>
+            <li>Given \(x\), it is computationally infeasible to find \(y\ne x\) with \(H(x)=H(y)\).</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-11-original-q9-1">Collision-resistance (or strong collision resistance).</label>
+              <select id="lecture-11-original-q9-1" name="lecture-11-original-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-original-q9-2">Second pre-image resistance (or weak collision resistance).</label>
+              <select id="lecture-11-original-q9-2" name="lecture-11-original-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-original-q9-3">Pre-image resistance (or one-wayness).</label>
+              <select id="lecture-11-original-q9-3" name="lecture-11-original-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-original-q9-4">Compressing.</label>
+              <select id="lecture-11-original-q9-4" name="lecture-11-original-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The first three distinguish which value is fixed in the security experiment. Compressing is a property of the input and output lengths.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a main purpose of a cryptographic hash function \(H\) in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-original-q10"> <span>Encrypt a large object using a secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q10" data-correct> <span>Compress a large object into a short digest.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q10"> <span>Generate a fresh secret key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-original-q10"> <span>Recover the original object from its digest.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A digest serves as a compact fingerprint. Collision resistance concerns the difficulty of finding distinct objects with the same fingerprint.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

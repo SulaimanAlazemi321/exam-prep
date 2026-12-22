@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 19 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-19-original" aria-labelledby="lecture-19-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-19-original-title" tabindex="-1">Quiz 19 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe public-key identification?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q1" data-correct> <span>The prover demonstrates possession of a secret credential without sending it.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q1"> <span>The scheme necessarily encrypts all messages.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q1"> <span>The prover reveals its secret key in each attempt.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q1" data-correct> <span>The security goal includes resisting impersonation after observation of prior sessions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q1" data-correct> <span>The verifier uses public information to check the response.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Identification authenticates an interaction without sending the secret.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 2</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>In the identification scheme \((\mathrm{Gen},P_1,P_2,V)\), order the protocol steps.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>The prover computes \(s\leftarrow P_2(sk,st,r)\) and sends \(s\).</li>
+            <li>The prover computes \((I,st)\leftarrow P_1(sk)\) and sends \(I\).</li>
+            <li>The verifier checks \(V(pk,r,s)=I\).</li>
+            <li>The verifier samples \(r\xleftarrow{\$}\Omega_{pk}\) and sends it.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-original-q2-1">Step 1</label>
+              <select id="lecture-19-original-q2-1" name="lecture-19-original-q2-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q2-2">Step 2</label>
+              <select id="lecture-19-original-q2-2" name="lecture-19-original-q2-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q2-3">Step 3</label>
+              <select id="lecture-19-original-q2-3" name="lecture-19-original-q2-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q2-4">Step 4</label>
+              <select id="lecture-19-original-q2-4" name="lecture-19-original-q2-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The challenge arrives after the commitment and before the response.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the impersonation-resistance experiment, what is the adversary's objective after observing honest transcripts?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-original-q3" data-correct> <span>Make a fresh honest verifier accept an interaction without possessing the legitimate prover's secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q3"> <span>Recover the verifier's encryption key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q3"> <span>Encrypt the transcript.</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q3"> <span>Make the verifier reject all honest provers.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Acceptance of an impersonation attempt is the winning event.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Fresh unpredictable challenges with responses checked against the current challenge make replaying a previously observed response generally insufficient.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-original-q4" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q4"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Authentication must be bound to the current challenge rather than accepted solely because a response was valid earlier.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each Schnorr identification expression to its role. The public key is \(y=g^x\).</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Expression used by the verifier to check the commitment.</li>
+            <li>Verifier's random challenge.</li>
+            <li>Prover's commitment.</li>
+            <li>Prover's response.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-original-q5-1">\(r\)</label>
+              <select id="lecture-19-original-q5-1" name="lecture-19-original-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q5-2">\(s=(rx+k)\bmod p\)</label>
+              <select id="lecture-19-original-q5-2" name="lecture-19-original-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q5-3">\(g^s y^{-r}\)</label>
+              <select id="lecture-19-original-q5-3" name="lecture-19-original-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q5-4">\(I=g^k\)</label>
+              <select id="lecture-19-original-q5-4" name="lecture-19-original-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Honest responses satisfy \(g^s y^{-r}=I\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In honest Schnorr identification in a toy group of order \(p=11\), use supplied \(x=3\), \(k=4\) and challenge \(r=5\). Compute \(s=(rx+k)\bmod p\).</p>
+          <label for="lecture-19-original-q6">Answer (number)</label>
+          <input id="lecture-19-original-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-19-original-q6" data-answer="8">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 8</p>
+            <p><strong>Feedback.</strong> \((5\cdot3+4)\bmod11=8\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>A verifier draws a single independent uniform challenge from a toy set of size \(p\). What is the probability it equals one previously fixed value?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-19-original-q7"> <span>\(1\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q7"> <span>\(1/2\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q7" data-correct> <span>\(1/p\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-19-original-q7"> <span>\(0\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There is one matching challenge among \(p\) equiprobable outcomes. This captures the simple probability calculation without an impersonation procedure.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe the Fiat–Shamir transform in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q8" data-correct> <span>The verifier recomputes \(H(I,m)\) when checking a signature.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q8" data-correct> <span>The signer derives the challenge as \(r=H(I,m)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q8" data-correct> <span>Signature generation does not require an interactive verifier.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q8"> <span>The signer publishes its secret key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q8"> <span>An online verifier independently selects the signing challenge.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The message and commitment are bound to a hash-derived challenge.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each expression in the lecture's Schnorr signature scheme to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Challenge derived from the commitment and message.</li>
+            <li>Signer's commitment.</li>
+            <li>Commitment reconstructed by the verifier.</li>
+            <li>Signer's response.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-19-original-q9-1">\(I=g^k\)</label>
+              <select id="lecture-19-original-q9-1" name="lecture-19-original-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q9-2">\(s=(rx+k)\bmod p\)</label>
+              <select id="lecture-19-original-q9-2" name="lecture-19-original-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q9-3">\(r=H(I,m)\)</label>
+              <select id="lecture-19-original-q9-3" name="lecture-19-original-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-19-original-q9-4">\(I'=g^s y^{-r}\)</label>
+              <select id="lecture-19-original-q9-4" name="lecture-19-original-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The verifier reconstructs \(I'\) and recomputes the hash challenge for the message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · Adapted · 1 point</p>
+          <p>Which statements correctly describe nonce handling in Schnorr signatures?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q10" data-correct> <span>Reusing a nonce across distinct challenges can compromise the signing key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q10" data-correct> <span>Signers should follow the scheme's specified nonce-derivation or random-generation procedure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q10"> <span>Different messages automatically make reuse harmless.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q10" data-correct> <span>Nonce generation must be treated as part of the signature scheme's security.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-19-original-q10"> <span>A signing key cannot be compromised by nonce misuse as long as the group assumption holds.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Group hardness assumptions do not make incorrectly generated signing nonces safe.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 5 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-5-original" aria-labelledby="lecture-5-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-5-original-title" tabindex="-1">Quiz 5 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL properties a secure PRG should have:</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q1"> <span>Statistical indistinguishability from random</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q1" data-correct> <span>Efficient to compute</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q1"> <span>Output length equal to the seed length</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q1" data-correct> <span>Next-bit unpredictability</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A PRG is an efficient deterministic algorithm \(G:\{0,1\}^\lambda\to\{0,1\}^{\ell(\lambda)}\) with \(\ell(\lambda)&gt;\lambda\). Its output on a uniform seed must be computationally indistinguishable from uniform. Next-bit unpredictability is equivalent to standard PRG security.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:\{0,1\}^n\to\{0,1\}^{\ell(n)}\) be a pseudorandom generator, where \(\ell(n)&gt;n\). For each of the following constructions, select all cases where \(G'\) is also a secure pseudorandom generator.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q2"> <span>\(G'(k):=G(k)\parallel G(k)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q2" data-correct> <span>\(G'(k):=G(k\oplus 1^n)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q2"> <span>\(G'(k):=G(k)\parallel 0\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q2" data-correct> <span>\(G'(k):=G(k)\oplus 1^{\ell(n)}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> XOR by a fixed mask is an efficient bijection. Applying it to the seed preserves uniform seeds, and applying it to the output preserves uniformity in the comparison distribution. Duplicating an output or appending a fixed bit creates an efficiently checkable relation.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A function \(f:\mathbb N\to\mathbb R^+\) is said to be negligible if, for every polynomial \(p\), there exists an \(N\) such that for all \(n&gt;N\), we have</p>
+          <div>\[f(n)&lt;\frac{1}{p(n)}.\]</div>
+          <p>Which of the following functions are negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q3" data-correct> <span>\(f(n)=2^{-n}\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q3"> <span>\(f(n)=\frac{1}{n^3}\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q3" data-correct> <span>\(f(n)=2^{-\sqrt n}\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q3" data-correct> <span>\(f(n)=n^{-\log n}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each marked function eventually falls below every inverse polynomial. For \(1/n^3\), testing against \(1/n^4\) disproves negligibility. Convergence to zero alone is insufficient.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following functions are negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q4"> <span>\(\nu_4(\lambda)=1/\log\lambda\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q4" data-correct> <span>\(\nu_1(\lambda)=2^{-\lambda}\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q4"> <span>\(\nu_2(\lambda)=\lambda^{-7}\)</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q4" data-correct> <span>\(\nu_3(\lambda)=2^{-(\log\lambda)^{3/2}}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Exponential decay beats every inverse polynomial. With base-two logarithms, \((\log\lambda)^{1/2}&gt;c\) eventually, so \(2^{-(\log\lambda)^{3/2}}&lt;2^{-c\log\lambda}=\lambda^{-c}\). The other two fail the inverse-polynomial test.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement best describes a pseudorandom generator (PRG) \(G\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-original-q5"> <span>\(G\) compresses a long uniformly random string into a shorter seed.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q5"> <span>\(G\) is randomized and its output is exactly uniform.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q5" data-correct> <span>\(G\) is deterministic and expands a short uniformly chosen seed into a longer output that no PPT distinguisher can distinguish from uniform with non-negligible advantage.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q5"> <span>\(G\) must produce every possible output string with equal probability.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A PRG is deterministic, expanding, and computationally indistinguishable from uniform. Statistical distance can be large even when all efficient tests have negligible distinguishing advantage.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Every nonnegative function \(f(\lambda)\) that satisfies \(\lim_{\lambda\to\infty}f(\lambda)=0\) is negligible.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-original-q6"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q6" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An inverse polynomial such as \(1/\lambda\) or \(1/\lambda^{10}\) converges to zero and fails the definition. Negligibility requires eventual decay below every inverse polynomial.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(K\xleftarrow{\$}\{0,1\}^\lambda\) and let \(u\) be uniform over \(\{0,1\}^\ell\). Suppose a PPT distinguisher \(D\) satisfies \(\Pr[D(G(K))=1]=0.64\) and \(\Pr[D(u)=1]=0.59\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q7" data-correct> <span>The distinguishing advantage is \(0.05\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q7"> <span>The distinguishing advantage is \(0.23\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q7" data-correct> <span>If this gap remains \(0.05\) for all sufficiently large \(\lambda\), then \(G\) is not a PRG.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q7"> <span>A constant distinguishing gap is negligible.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The advantage is \(|\Pr[D(G(K))=1]-\Pr[D(u)=1]|=|0.64-0.59|=0.05\). A positive constant gap at all sufficiently large parameters violates computational indistinguishability.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the following indistinguishability experiment with a PPT adversary \(A\):</p>
+          <p>Experiment \(\mathrm{IND}_A(\lambda)\):</p>
+          <ul><li>\(A\) outputs two messages \(m_0,m_1\).</li><li>The challenger samples \(K\leftarrow\mathrm{KeyGen}(1^\lambda)\) and \(b\xleftarrow{\$}\{0,1\}\).</li><li>The challenger computes \(c^*\leftarrow\mathrm{Enc}(K,m_b)\) and gives \(c^*\) to \(A\).</li><li>\(A\) outputs a bit \(b'\).</li><li>The experiment outputs \(1\) if \(b'=b\) and \(0\) otherwise.</li></ul>
+          <p>Suppose there exists a PPT adversary \(A\) such that, for all sufficiently large \(\lambda\), its probability of winning the experiment is</p>
+          <div>\[\Pr[\mathrm{IND}_A(\lambda)=1]=1/2+1/\lambda^4.\]</div>
+          <p>What does this imply?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-original-q8"> <span>The scheme is IND-secure because the adversary’s winning probability approaches \(1/2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q8" data-correct> <span>The scheme is not IND-secure because \(1/\lambda^4\) is not negligible.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q8"> <span>The scheme may still be IND-secure because \(1/\lambda^4\to0\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-original-q8"> <span>Nothing can be concluded unless \(A\) wins with probability \(1\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The adversary’s advantage above random guessing is \(1/\lambda^4\). This is inverse polynomial, so it contradicts the requirement that every PPT adversary have negligible advantage.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:\{0,1\}^\lambda\to\{0,1\}^\ell\), with \(\ell&gt;\lambda\), be a secure pseudorandom generator. Consider the encryption scheme with \(K\xleftarrow{\$}\{0,1\}^\lambda\) and \(\mathrm{Enc}(K,m):=G(K)\oplus m\), for \(m\in\{0,1\}^\ell\). Which of the following statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q9" data-correct> <span>If \(G\) is a secure PRG, then the scheme is computationally IND-secure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q9"> <span>The scheme is perfectly secret.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q9" data-correct> <span>Since \(G\) has only \(2^\lambda\) possible seeds, \(|\operatorname{Range}(G)|\le2^\lambda&lt;2^\ell\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q9" data-correct> <span>There exist strings in \(\{0,1\}^\ell\) that never occur as \(G(K)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q9"> <span>The fact that the scheme is not perfectly secret contradicts its computational IND security.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> In the one-ciphertext experiment, replacing \(G(K)\) with a uniform pad gives an OTP. A PPT difference between these experiments would break the PRG. The limited number of seeds bounds its range and also prevents perfect secrecy for this message space.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:\{0,1\}^n\to\{0,1\}^{\ell(n)}\) be a secure pseudorandom generator, where \(\ell(n)&gt;n\). For each of the following constructions, select all cases where \(G'\) is also a secure pseudorandom generator.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q10" data-correct> <span>\(G'(k):=G(k\oplus 10^{n-1})\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q10"> <span>\(G'(k):=1\parallel G(k)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q10" data-correct> <span>\(G'(k):=G(k)\oplus 10^{\ell(n)-1}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-original-q10"> <span>\(G'(k):=G(k)\parallel\operatorname{parity}(G(k))\), where \(\operatorname{parity}(y)\) is the XOR of all bits of \(y\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The fixed seed and output masks preserve uniformity by bijections. A prepended constant or appended parity bit can be checked efficiently and has a distinguishing gap of \(1/2\) against uniform. A secure PRG must both expand and preserve computational pseudorandomness.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

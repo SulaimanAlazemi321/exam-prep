@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 14 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-14-original" aria-labelledby="lecture-14-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-14-original-title" tabindex="-1">Quiz 14 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) be cyclic of order \(q\). In Diffie–Hellman, Alice samples \(x\xleftarrow{\$}\mathbb Z_q\) and Bob samples \(y\xleftarrow{\$}\mathbb Z_q\). Which values are exchanged?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-original-q1" data-correct> <span>Alice sends \(g^x\) and Bob sends \(g^y\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q1"> <span>Alice sends \(x\) and Bob sends \(y\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q1"> <span>Both send \(g^{xy}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q1"> <span>Alice sends \(g^y\) and Bob sends \(g^x\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each party publishes the generator raised to its own private exponent.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the illustrative group \(G=\langle4\rangle\subseteq\mathbb Z_{47}^*\) of order \(23\), Alice uses \(x=5\) and Bob uses \(y=9\). What shared element do the parties compute?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-original-q2"> <span>\(37\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q2"> <span>\(8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q2"> <span>\(23\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q2" data-correct> <span>\(12\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Their public values are \(4^5\bmod47=37\) and \(4^9\bmod47=25\). The shared element is \(4^{45}\bmod47=12\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) be cyclic of order \(11\). Which of the following equals \(g^{29}\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-original-q3"> <span>\(g^{10}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q3"> <span>\(g^4\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q3"> <span>\(g^8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q3" data-correct> <span>\(g^7\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since \(g^{11}=1_G\) and \(29\equiv7\pmod{11}\), the value is \(g^7\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have prime order \(q\) and \(a,b,c\) be independent uniform exponents in \(\mathbb Z_q\). Match each expression to its description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>A real Diffie–Hellman triple.</li>
+            <li>The public transcript of the exchange.</li>
+            <li>A triple whose third component is independently uniform in \(G\).</li>
+            <li>The shared group element.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-original-q4-1">\((g^a,g^b)\)</label>
+              <select id="lecture-14-original-q4-1" name="lecture-14-original-q4-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q4-2">\(g^{ab}\)</label>
+              <select id="lecture-14-original-q4-2" name="lecture-14-original-q4-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q4-3">\((g^a,g^b,g^{ab})\)</label>
+              <select id="lecture-14-original-q4-3" name="lecture-14-original-q4-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q4-4">\((g^a,g^b,g^c)\)</label>
+              <select id="lecture-14-original-q4-4" name="lecture-14-original-q4-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The difference in the two triples is the relationship between the transcript and the third element.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let the Diffie–Hellman transcript be \((g^x,g^y)\) and the shared group element \(g^{xy}\). Assume DDH in \(G\), so \((g^x,g^y,g^{xy})\) and \((g^x,g^y,g^z)\) for independent uniform \(z\) are computationally indistinguishable. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q5" data-correct> <span>A distinction between the shared element and an independently uniform group element given the transcript would distinguish the two distributions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q5"> <span>Discrete-logarithm hardness alone establishes DDH.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q5"> <span>The shared element is automatically a uniformly random bit string.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q5"> <span>DDH guarantees security if an adversary replaces public protocol messages.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q5" data-correct> <span>DDH implies passive key-exchange security of the basic protocol in \(G\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The stated proof is a reduction for passive eavesdropping. Authentication and deriving a symmetric key are additional protocol steps.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In the passive key-exchange game, the participants produce a transcript \(t\) and key \(k\in\mathcal K\). The challenger draws \(b\xleftarrow{\$}\{0,1\}\), sets \(\hat k=k\) if \(b=1\), and otherwise samples \(\hat k\) uniformly and independently from \(\mathcal K\). The adversary receives \((t,\hat k)\) and guesses \(b'\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q6" data-correct> <span>The adversary wins when \(b'=b\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q6" data-correct> <span>If \(b=0\), the candidate key is independent and uniform in \(\mathcal K\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q6"> <span>The adversary receives the private exponents.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q6"> <span>The adversary’s win probability must be exactly \(1/2\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q6" data-correct> <span>The adversary receives the public transcript and candidate key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Security allows negligible advantage over \(1/2\). The game gives the transcript rather than any private randomness.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(p=47=2q+1\) with \(q=23\). Let \(G=\{x^2\bmod47:x\in\mathbb Z_{47}^*\}\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q7"> <span>The order of \(G\) is \(46\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q7" data-correct> <span>\(p=47\) is a safe prime.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q7"> <span>DDH has been mathematically proven in \(G\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q7" data-correct> <span>\(4\) belongs to \(G\) and generates it.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-original-q7" data-correct> <span>The order of \(G\) is \(23\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The squares form the subgroup of order \(23\). The square \(4\) is not the identity and therefore generates a prime-order group. These tiny numbers illustrate the group structure only.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>In the idealized Merkle puzzles comparison, honest work scales as \(O(n)\) and eavesdropper work as \(O(n^2)\). If \(n=2^{18}\), what is the exponent \(e\) in the quadratic work scale \(2^e\)?</p>
+          <label for="lecture-14-original-q8">Answer (number)</label>
+          <input id="lecture-14-original-q8" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-14-original-q8" data-answer="36">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 36</p>
+            <p><strong>Feedback.</strong> Squaring \(2^{18}\) gives \(2^{36}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Under DDH, basic Diffie–Hellman guarantees secure key establishment even against an active adversary who can replace public messages.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-original-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-original-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The proof covers passive observation. An authenticated exchange is needed to bind messages to the intended participants.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 10</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Alice and Bob use Merkle puzzles without a pre-established key. Arrange the steps in order.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Bob sends the selected identifier to Alice.</li>
+            <li>Alice generates and sends \(n\) puzzles containing identifiers and secret keys.</li>
+            <li>Alice looks up the key corresponding to that identifier.</li>
+            <li>Bob chooses and solves one puzzle to recover its identifier and key.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-original-q10-1">Step 1</label>
+              <select id="lecture-14-original-q10-1" name="lecture-14-original-q10-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q10-2">Step 2</label>
+              <select id="lecture-14-original-q10-2" name="lecture-14-original-q10-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q10-3">Step 3</label>
+              <select id="lecture-14-original-q10-3" name="lecture-14-original-q10-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-original-q10-4">Step 4</label>
+              <select id="lecture-14-original-q10-4" name="lecture-14-original-q10-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The identifier lets Alice select the same key Bob obtained. The key itself is not sent.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

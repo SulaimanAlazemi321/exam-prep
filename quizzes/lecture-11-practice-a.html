@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 11 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-11-practice-a" aria-labelledby="lecture-11-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-11-practice-a-title" tabindex="-1">Quiz 11 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a second-preimage experiment for a public hash, what is fixed before the search?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q1"> <span>Both distinct inputs.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q1" data-correct> <span>One specific input message.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q1"> <span>Only the output bit length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q1"> <span>Neither message nor target value.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The goal is to find a second, different input with the same digest as the fixed first input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A hash-then-MAC forgery is for a new message, but its digest equals the digest of an earlier queried message. Which property is implicated directly?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q2"> <span>Correctness of the verifier.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q2"> <span>The size of the MAC key space.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q2" data-correct> <span>Collision resistance of the hash.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q2"> <span>Preimage resistance on an unrelated digest.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two distinct messages have the same digest.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Under the ideal model, what is the generic collision scale for a 160-bit compression output?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q3"> <span>\(2^{40}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q3"> <span>\(2^{160}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q3" data-correct> <span>\(2^{80}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q3"> <span>\(160^2\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The birthday scale is \(2^{n/2}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does fixed initial state \(IV\) mean in standard Merkle–Damgård?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q4"> <span>Every message begins with a user-selected hash state.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q4" data-correct> <span>All invocations begin from the defined starting state.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q4"> <span>The final digest always equals \(IV\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q4"> <span>The state is reset to \(IV\) after each block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The fixed IV is used only to start the chaining process.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is HMAC preferable to a naive secret-prefix hash for message authentication?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q5"> <span>It hides message contents.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q5"> <span>It depends on making all hash outputs unique.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q5" data-correct> <span>It uses inner and outer keyed computations with distinct masks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q5"> <span>It publishes the secret key with the tag.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The HMAC structure is a standard keyed construction and avoids exposing the inner state as the tag.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A hash produces 128-bit digests. How many independent uniform digests put generic collision search on its birthday scale?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q6"> <span>\(2^{128}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q6" data-correct> <span>\(2^{64}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q6"> <span>\(2^{32}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q6"> <span>128.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The square root of the digest-space size is \(2^{64}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What follows if a hash maps 1,025 different inputs to a 10-bit digest space?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q7"> <span>It must have no collisions.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q7"> <span>Every output has at least two preimages.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q7" data-correct> <span>Some two different inputs share a digest.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q7"> <span>A collision must be efficiently computable.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are only \(2^{10}=1024\) possible outputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about the security experiments are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-a-q8" data-correct> <span>The adversary chooses both messages in collision finding.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-a-q8" data-correct> <span>Second-preimage finding starts with a given message.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-a-q8" data-correct> <span>Preimage finding starts with a target digest.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-a-q8"> <span>Hash correctness implies the hash can be inverted efficiently.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The experiments differ by what is fixed at the start. Correct computation does not make inversion efficient.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each goal with the corresponding task.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Given a target digest, find an input that hashes to it.</li>
+            <li>Find any distinct inputs that hash to the same value.</li>
+            <li>Map variable-length inputs to fixed-length digests.</li>
+            <li>Given a specific message, find a different message with the same digest.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-11-practice-a-q9-1">Collision finding</label>
+              <select id="lecture-11-practice-a-q9-1" name="lecture-11-practice-a-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-a-q9-2">Second-preimage finding</label>
+              <select id="lecture-11-practice-a-q9-2" name="lecture-11-practice-a-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-a-q9-3">Preimage finding</label>
+              <select id="lecture-11-practice-a-q9-3" name="lecture-11-practice-a-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-a-q9-4">Compression</label>
+              <select id="lecture-11-practice-a-q9-4" name="lecture-11-practice-a-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The first three concern security tasks; compression describes the output length.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What must be trusted when checking a downloaded file against its expected digest?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q10"> <span>The filename displayed by the download server alone.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q10" data-correct> <span>The authenticity of the expected digest.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q10"> <span>The secrecy of the hash implementation.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-a-q10"> <span>The invertibility of the hash function.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An attacker who can replace both the file and its reference digest can make them agree.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

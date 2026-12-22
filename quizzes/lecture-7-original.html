@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 7 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-7-original" aria-labelledby="lecture-7-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-7-original-title" tabindex="-1">Quiz 7 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A developer builds a stream cipher as \(C=M\oplus G(k,n)\), sending the per-message nonce \(n\) alongside the ciphertext. Which statements are required for CPA security? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q1" data-correct> <span>The nonce must be unique per key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q1"> <span>The same nonce may be reused with the same key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q1"> <span>The nonce must be unpredictable.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q1" data-correct> <span>\(G\) is a secure PRG.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Each nonce must select an independent-looking pad under the same key, and the nonce must be unique per key. The nonce can be public and predictable. Here the quiz’s PRG option refers to pseudorandom keystreams jointly across distinct nonces.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A client and server use the same stream-cipher key and accidentally generate the same keystream \(y\) for traffic in both directions. The client sends \(c=m\oplus y\), while the server sends \(c'=m'\oplus y\). Which statements are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q2" data-correct> <span>Using different keys for the two communication directions prevents this particular keystream-reuse problem.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q2"> <span>The reuse is harmless because the two messages travel in opposite directions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q2" data-correct> <span>If an attacker knows \(m\), then the attacker can recover \(m'\) from \(c,c'\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q2" data-correct> <span>\(c\oplus c'=m\oplus m'\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Reusing the same pad cancels it when comparing ciphertexts. Independent direction keys separate the streams.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose a stream cipher has the following weakness: the probability that its second output byte equals \(0\) differs detectably from \(1/256\) for a uniformly random byte. Which attack best exploits this weakness?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-original-q3"> <span>A distinguisher ignores the output completely.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q3"> <span>An attacker checks whether the key is all zeroes.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q3" data-correct> <span>A distinguisher checks whether the second output byte is \(0\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q3"> <span>An attacker changes the ciphertext length.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The test’s distinguishing advantage is \(|\Pr[\mathrm{byte}_2=0]-1/256|\), the magnitude of the stated bias.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Suppose a stream cipher generates blocks as \(y_i:=F_k(i)\), where \(F\) is a PRF. Which statements are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q4" data-correct> <span>If the same key \(k\) and the same counter value \(i\) are used again, the same block \(F_k(i)\) is produced.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q4" data-correct> <span>The counter values \(i\) allow the sender to request as many keystream blocks as needed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q4"> <span>\(F_k(i)\) must be truly random.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q4" data-correct> <span>The construction uses the PRF output as pseudorandom keystream material.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The deterministic PRF yields the same block for the same key and counter. It yields independent-looking blocks on distinct counters up to the counter’s capacity.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL that apply to Salsa20/ChaCha:</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q5" data-correct> <span>Nonce misuse can be catastrophic.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q5" data-correct> <span>Good diffusion with simple operations.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q5"> <span>Large S-box tables.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q5" data-correct> <span>ARX design (add-rotate-xor).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The designs use addition, rotation, and XOR for diffusion, without large S-box tables. Repeating a key and nonce can repeat the keystream.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A stream cipher consists of efficient deterministic algorithms \(\mathrm{Init}(k,IV)\) and \(\mathrm{Next}(st)\). Which statements are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q6" data-correct> <span>In practice, the output \(y\) may be a block rather than a single bit.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q6" data-correct> <span>\(\mathrm{Next}(st)\) outputs a keystream value \(y\) and an updated state \(st'\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q6" data-correct> <span>\(\mathrm{Init}(k,IV)\) outputs an initial state \(st_0\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-7-original-q6"> <span>\(\mathrm{Next}(st)\) must generate the entire keystream in one call.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Initialisation produces the starting state. Repeated calls produce values and update the state: \(st_0\leftarrow\mathrm{Init}(k,IV)\), then \((y_i,st_{i+1})\leftarrow\mathrm{Next}(st_i)\). Determinism reproduces the stream for identical initial inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(F\) be a PRF keyed by \(k\), and write \(F_k(x):=F(k,x)\). A stream cipher generates successive keystream blocks by evaluating the PRF on counter values \(i=0,1,2,\ldots\). Which expression gives the \(i\)-th keystream block?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-original-q7" data-correct> <span>\(y_i:=F_k(i)\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q7"> <span>\(y_i:=F_i(k)\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q7"> <span>\(y_i:=F_k(k)\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q7"> <span>\(y_i:=F_i(i)\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The secret key stays fixed, while the public counter is the varying input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>One key security difference between Salsa20 and RC4 is that Salsa20:</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-original-q8" data-correct> <span>Is ARX and designed to avoid early keystream biases.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q8"> <span>Requires per-byte key scheduling.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q8"> <span>Demands block chaining.</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q8"> <span>Uses S-boxes with known biases.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Salsa20 uses a counter-driven ARX core rather than RC4’s byte permutation. RC4 has detectable early-output biases.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A stream cipher encrypts \(m\) as \(c=m\oplus y\). An attacker replaces \(c\) by \(c':=c\oplus p\), where \(p=001010\).</p>
+          <p>If the original plaintext is \(m=110101\), what plaintext is obtained after decrypting \(c'\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-original-q9"> <span>\(101111\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q9"> <span>\(110101\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q9"> <span>\(001010\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q9" data-correct> <span>\(111111\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Decrypting cancels the pad: \((c\oplus p)\oplus y=m\oplus p=111111\). This toy example illustrates why confidentiality alone does not supply integrity.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In unsynchronized mode, suppose two messages are encrypted under the same key \(k\) and, by mistake, the same IV. Since \(\mathrm{Init}\) and \(\mathrm{Next}\) are deterministic, the same keystream \(y\) is generated. Thus \(c_1=m_1\oplus y\) and \(c_2=m_2\oplus y\).</p>
+          <p>If an attacker knows \(m_1\), which expression recovers \(m_2\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-7-original-q10"> <span>\(m_2=c_1\oplus c_2\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q10"> <span>\(m_2=c_1\oplus m_1\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q10"> <span>\(m_2=c_2\oplus m_1\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-7-original-q10" data-correct> <span>\(m_2=c_1\oplus c_2\oplus m_1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> In this algebraic example, \(c_1\oplus c_2=m_1\oplus m_2\), so XORing with \(m_1\) gives \(m_2\). Ensure the IV is unique under the key.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

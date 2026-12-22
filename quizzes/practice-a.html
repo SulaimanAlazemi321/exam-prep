@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 3 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="practice-a" aria-labelledby="practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="practice-a-title" tabindex="-1">Quiz 3 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(r\xleftarrow{R}\{0,1\}^8\). Let \(A\) be the event that the two least significant bits of \(r\) are \(01\). What is \(\Pr[A]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q1"> <span>\(\frac{1}{256}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q1"> <span>\(\frac18\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q1" data-correct> <span>\(\frac14\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q1"> <span>\(\frac12\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Fixing two bits leaves six free. There are \(2^6\) strings in \(A\) out of \(2^8\) equally likely strings.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(A_1,\ldots,A_n\) be bad events for a randomized algorithm. Suppose each satisfies \(\Pr[A_i]\le\varepsilon\). Consider the following statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="practice-a-q2" data-correct> <span>\(\Pr[\bigcup_{i=1}^n A_i]\le n\varepsilon\).</span></label>
+            <label class="choice"><input type="checkbox" name="practice-a-q2" data-correct> <span>The bound can be used even if two bad events overlap.</span></label>
+            <label class="choice"><input type="checkbox" name="practice-a-q2"> <span>The probability of at least one bad event is always exactly \(n\varepsilon\).</span></label>
+            <label class="choice"><input type="checkbox" name="practice-a-q2" data-correct> <span>If the events are mutually exclusive, the probability of their union equals \(\sum_{i=1}^n\Pr[A_i]\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The Union Bound works for any events. For mutually exclusive events, their probabilities add exactly, and that sum can still be less than \(n\varepsilon\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>For two independent events \(A\) and \(B\) with \(\Pr[B]>0\), we have \(\Pr[A\mid B]=\Pr[A]\).</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q3"> <span>False</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q3" data-correct> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> By independence, \(\Pr[A\cap B]=\Pr[A]\Pr[B]\). Dividing by \(\Pr[B]\) gives the result.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A king is drawn from a standard 52-card deck and kept out of the deck. A second card is drawn uniformly from the remaining cards. Given that the first card was a king, what is the probability that the second is also a king?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q4"> <span>\(\frac4{52}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q4"> <span>\(\frac3{52}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q4" data-correct> <span>\(\frac3{51}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q4"> <span>\(\frac4{51}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are three kings left among the 51 remaining cards.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Flip two independent fair coins. Let \(X\) be the number of heads. What is \(\Pr[X=1]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q5" data-correct> <span>\(\frac12\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q5"> <span>\(\frac14\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q5"> <span>\(\frac13\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q5"> <span>\(\frac34\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both \(HT\) and \(TH\) give one head. Each has probability \(1/4\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(Y\in\{0,1\}^4\) have an arbitrary distribution. Let \(X\) be independent of \(Y\) and uniform over \(\{0,1\}^4\). Define \(Z:=Y\oplus X\). What is \(\Pr[Z=1011]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q6"> <span>\(\frac14\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q6"> <span>\(\frac18\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q6"> <span>\(\frac12\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q6" data-correct> <span>\(\frac1{16}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For any fixed \(Y=y\), exactly one of the 16 equally likely values of \(X\) produces \(1011\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(Y\) be a uniform bit and define \(X:=1-Y\). Both bits are uniform. Which statement about \(Z:=Y\oplus X\) is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q7"> <span>\(Z\) is uniform.</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q7" data-correct> <span>\(\Pr[Z=1]=1\).</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q7"> <span>\(\Pr[Z=0]=1\).</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q7"> <span>\(\Pr[Z=1]=1/4\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two bits always differ, so the XOR always gives \(1\). Their marginal uniformity does not give independence.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A smart card contains a secret bit \(K\) with \(\Pr[K=1]=0.4\). A high-power reading \(H\) has probability \(0.75\) when \(K=1\) and \(0.25\) when \(K=0\). A high reading is observed. What is \(\Pr[K=1\mid H]\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q8"> <span>\(\frac25\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q8"> <span>\(\frac34\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q8" data-correct> <span>\(\frac23\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q8"> <span>\(\frac9{20}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The total probability of \(H\) is \(0.75(0.4)+0.25(0.6)=0.45\). Bayes’ rule gives \(0.30/0.45=2/3\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Four values are drawn independently and uniformly from a set of size \(N\ge 4\). What is the probability that all four values are distinct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q9"> <span>\(1-(1-1/N)(1-2/N)(1-3/N)\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q9" data-correct> <span>\((1-1/N)(1-2/N)(1-3/N)\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q9"> <span>\((1-1/N)^3\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q9"> <span>\(1-6/N\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> After the first draw, the next three draws must avoid one, two, and three previously seen values, respectively.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A hash function is modelled as producing independent uniform 80-bit outputs on distinct inputs. On what order of distinct inputs does the probability of at least one collision become substantial?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="practice-a-q10"> <span>\(2^{80}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q10"> <span>\(2^{20}\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q10"> <span>\(80\)</span></label>
+            <label class="choice"><input type="radio" name="practice-a-q10" data-correct> <span>\(2^{40}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The birthday scale is \(\sqrt{N}\). Here \(N=2^{80}\), so the scale is \(2^{40}\).</p>
+          </div>
+        </fieldset>
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

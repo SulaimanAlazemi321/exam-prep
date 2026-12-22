@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 11 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-11-practice-b" aria-labelledby="lecture-11-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-11-practice-b-title" tabindex="-1">Quiz 11 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A public-hash challenge supplies a target digest \(d\) but no input message. What task asks for any message \(m\) such that \(H(m)=d\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q1"> <span>Collision finding.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q1"> <span>Second-preimage finding.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q1" data-correct> <span>Preimage finding.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q1"> <span>Hash compression.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The challenge fixes a digest rather than an input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A new message in a hash-then-MAC forgery hashes to a value never passed to the tagging oracle. What would its accepted tag demonstrate?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q2"> <span>A guaranteed collision in the hash.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q2" data-correct> <span>A forgery on a fresh input to the underlying MAC.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q2"> <span>That the hash is not compressing.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q2"> <span>That the normalized HMAC key was too short.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The accepted tag authenticates a digest the short-message oracle never signed.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which formula gives the generic collision scale for an ideal compression function with \(n\) output bits?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q3"> <span>\(2^{2n}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q3"> <span>\(2^n\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q3"> <span>\(n/2\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q3" data-correct> <span>\(2^{n/2}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Collision search compares pairs of outputs, giving a quadratic birthday effect.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why does Merkle–Damgård use an unambiguous length-padding rule in the collision-resistance argument?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q4"> <span>It makes all message lengths equal.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q4" data-correct> <span>It distinguishes the padded encodings of distinct messages and supports the backward comparison of chains.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q4"> <span>It replaces the compression function.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q4"> <span>It makes the initial state secret.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The fixed IV and encoded length prevent differently delimited messages from being treated as the same padded input.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which verifier practice addresses tag-comparison timing leakage?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q5"> <span>Exit at the first unequal byte.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q5"> <span>Let callers supply their own comparison callback.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q5" data-correct> <span>Use a standard constant-time comparison for the expected tag length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q5"> <span>Send matching-prefix lengths as diagnostics.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A comparison time that depends on secret contents can leak information. Use the platform’s standard comparator.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Roughly how many independent samples reach the birthday scale for a 192-bit ideal hash output?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q6"> <span>\(2^{48}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q6"> <span>\(2^{192}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q6" data-correct> <span>\(2^{96}\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q6"> <span>\(192!\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The birthday scale is the square root of \(2^{192}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement can hold for a compressing collision-resistant hash?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q7"> <span>It is mathematically injective on an arbitrarily large domain.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q7" data-correct> <span>Collisions exist, and finding one can still be computationally hard.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q7"> <span>The digest proves who authored the input without an authenticated reference.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q7"> <span>All digest values have the same number of preimages.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Existence follows from compression on a larger domain; resistance concerns computational difficulty.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about HMAC and hash-then-MAC are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-b-q8" data-correct> <span>HMAC uses two different masks on a normalized key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-b-q8" data-correct> <span>Hash-then-MAC authenticates a digest with a separate short-message MAC.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-b-q8" data-correct> <span>Collision resistance matters for the hash-then-MAC proof.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-11-practice-b-q8"> <span>HMAC is equivalent to publishing \(H(k\parallel m)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> HMAC nests a keyed outer hash around the inner digest. Hash-then-MAC has a different construction and reduction.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each construction term with its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Unambiguously encodes message length in the padded input.</li>
+            <li>Starting value for the iterative hash.</li>
+            <li>Wraps the inner digest under the outer key mask.</li>
+            <li>Processes the current state and one message block.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-11-practice-b-q9-1">Fixed IV</label>
+              <select id="lecture-11-practice-b-q9-1" name="lecture-11-practice-b-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-b-q9-2">Compression function</label>
+              <select id="lecture-11-practice-b-q9-2" name="lecture-11-practice-b-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-b-q9-3">Length strengthening</label>
+              <select id="lecture-11-practice-b-q9-3" name="lecture-11-practice-b-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-11-practice-b-q9-4">HMAC outer hash</label>
+              <select id="lecture-11-practice-b-q9-4" name="lecture-11-practice-b-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> These roles distinguish the iteration state, per-block operation, encoding, and keyed final layer.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is a short hash digest useful when comparing large objects?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q10"> <span>It always uniquely identifies the object mathematically.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q10" data-correct> <span>It gives a compact fingerprint whose collisions should be difficult to find.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q10"> <span>It contains enough information to recover the original bytes.</span></label>
+            <label class="choice"><input type="radio" name="lecture-11-practice-b-q10"> <span>It prevents modification even if both the digest and object can be replaced.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Digests make comparisons compact. Integrity uses an authentic reference digest.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

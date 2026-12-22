@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 15 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-15-practice-b" aria-labelledby="lecture-15-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-15-practice-b-title" tabindex="-1">Quiz 15 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each trapdoor-permutation term to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Efficient inverse available to a trapdoor holder.</li>
+            <li>Generates the public description and secret trapdoor.</li>
+            <li>Inverting an independently sampled public output is assumed hard without the trapdoor.</li>
+            <li>Efficient public bijection on the domain.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-15-practice-b-q1-1">\(G\)</label>
+              <select id="lecture-15-practice-b-q1-1" name="lecture-15-practice-b-q1-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q1-2">\(F(pk,\cdot)\)</label>
+              <select id="lecture-15-practice-b-q1-2" name="lecture-15-practice-b-q1-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q1-3">\(F^{-1}(sk,\cdot)\)</label>
+              <select id="lecture-15-practice-b-q1-3" name="lecture-15-practice-b-q1-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q1-4">One-wayness</label>
+              <select id="lecture-15-practice-b-q1-4" name="lecture-15-practice-b-q1-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Syntax, correctness and security specify different properties.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why can an adversary sample honest encryptions of a chosen message in public-key IND-CPA?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q2"> <span>The game discloses the private exponent.</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q2"> <span>The challenge bit is public.</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q2" data-correct> <span>Encryption is an efficient public algorithm and the adversary receives \(pk\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q2"> <span>The ciphertext always carries the secret key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The recipient's secret is not needed for encryption.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Correctness of public-key encryption concerns the result of decrypting honestly generated ciphertexts under the corresponding secret key.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q3" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q3"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correctness is the recovery property for keys generated together.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements hold for toy RSA key generation with supplied distinct odd primes?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q4" data-correct> <span>\(\varphi(pq)=(p-1)(q-1)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q4" data-correct> <span>\(\varphi(pq)\) is even.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q4"> <span>Every even public exponent is invertible modulo \(\varphi(pq)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q4" data-correct> <span>Any exponents satisfying \(ed\equiv1\pmod{\varphi(pq)}\) are both odd.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An even exponent cannot be coprime to an even totient.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Given \(p=11\) and \(q=29\), compute \(\varphi(pq)\).</p>
+          <label for="lecture-15-practice-b-q5">Answer (number)</label>
+          <input id="lecture-15-practice-b-q5" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-15-practice-b-q5" data-answer="280">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 280</p>
+            <p><strong>Feedback.</strong> \((11-1)(29-1)=280\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>For a toy key generation calculation, use \(p=7\), \(q=11\) and \(e=7\). Find the least nonnegative inverse \(d\) of \(e\) modulo \(\varphi(pq)\).</p>
+          <label for="lecture-15-practice-b-q6">Answer (number)</label>
+          <input id="lecture-15-practice-b-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-15-practice-b-q6" data-answer="43">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 43</p>
+            <p><strong>Feedback.</strong> \(\varphi(pq)=60\) and \(7\cdot43=301=5\cdot60+1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A holder of the toy RSA secret exponent \(d=27\) decrypts an honestly generated ciphertext \(c=13\) modulo \(55\). Which expression is the authorized inverse operation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q7"> <span>\(13^3\bmod55\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q7" data-correct> <span>\(13^{27}\bmod55\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q7"> <span>\(27^{13}\bmod55\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q7"> <span>\(13\cdot27\bmod55\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The receiver applies the private exponent, giving \(7\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which design observations are correct for public-key encryption?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q8" data-correct> <span>Public-key encryption supports senders without a shared secret installed in advance.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q8" data-correct> <span>Textbook RSA permutation evaluation is deterministic.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q8" data-correct> <span>The receiver needs an authentic copy of the correct public key to bind encryption to an intended recipient.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-15-practice-b-q8"> <span>A one-way permutation alone proves IND-CPA for direct encryption of arbitrary chosen messages.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Public encryption, key authenticity and ciphertext indistinguishability are separate concerns.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match the hybrid ciphertext values to their descriptions.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Symmetric key established by the KEM.</li>
+            <li>Public input used to run encapsulation.</li>
+            <li>Payload ciphertext produced under \(K\).</li>
+            <li>Encapsulation transmitted to the recipient.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-15-practice-b-q9-1">\(pk\)</label>
+              <select id="lecture-15-practice-b-q9-1" name="lecture-15-practice-b-q9-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q9-2">\(y\)</label>
+              <select id="lecture-15-practice-b-q9-2" name="lecture-15-practice-b-q9-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q9-3">\(K\)</label>
+              <select id="lecture-15-practice-b-q9-3" name="lecture-15-practice-b-q9-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-15-practice-b-q9-4">\(c\)</label>
+              <select id="lecture-15-practice-b-q9-4" name="lecture-15-practice-b-q9-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The transmitted pair is \((y,c)\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the KEM challenge meant to hide from a PPT distinguisher?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q10"> <span>Which of two messages was fed to encapsulation.</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q10" data-correct> <span>Whether the supplied candidate key is tied to the encapsulation or sampled independently.</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q10"> <span>The public key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-15-practice-b-q10"> <span>Whether the key-space definition is public.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Encapsulation operates on the recipient key, not on user-selected plaintexts.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

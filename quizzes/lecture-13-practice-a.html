@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 13 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-13-practice-a" aria-labelledby="lecture-13-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-13-practice-a-title" tabindex="-1">Quiz 13 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Compute \((-53)\bmod14\) as a least nonnegative residue.</p>
+          <label for="lecture-13-practice-a-q1">Answer (number)</label>
+          <input id="lecture-13-practice-a-q1" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-a-q1" data-answer="3">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 3</p>
+            <p><strong>Feedback.</strong> \(-53=(-4)\cdot14+3\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 2</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Order the Euclidean division steps for \(\gcd(161,119)\).</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>\(42=1\cdot35+7\)</li>
+            <li>\(161=1\cdot119+42\)</li>
+            <li>\(35=5\cdot7+0\)</li>
+            <li>\(119=2\cdot42+35\)</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-practice-a-q2-1">Step 1</label>
+              <select id="lecture-13-practice-a-q2-1" name="lecture-13-practice-a-q2-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q2-2">Step 2</label>
+              <select id="lecture-13-practice-a-q2-2" name="lecture-13-practice-a-q2-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q2-3">Step 3</label>
+              <select id="lecture-13-practice-a-q2-3" name="lecture-13-practice-a-q2-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q2-4">Step 4</label>
+              <select id="lecture-13-practice-a-q2-4" name="lecture-13-practice-a-q2-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The last nonzero remainder is \(7\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Find the inverse of \(8\) modulo \(19\) as an integer from 0 to 18.</p>
+          <label for="lecture-13-practice-a-q3">Answer (number)</label>
+          <input id="lecture-13-practice-a-q3" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-a-q3" data-answer="12">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 12</p>
+            <p><strong>Feedback.</strong> \(8\cdot12=96=5\cdot19+1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>An integer with \(\gcd(a,18)=3\) is invertible in \(\mathbb Z_{18}\).</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q4"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q4" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A unit exists only if the gcd with the modulus is one.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each example with its most specific description.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Field.</li>
+            <li>Abelian group under addition.</li>
+            <li>Group of nonzero multiplicative units.</li>
+            <li>Ring that is not a field.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-13-practice-a-q5-1">\((\mathbb Z,+)\)</label>
+              <select id="lecture-13-practice-a-q5-1" name="lecture-13-practice-a-q5-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q5-2">\((\mathbb Z,+,\cdot)\)</label>
+              <select id="lecture-13-practice-a-q5-2" name="lecture-13-practice-a-q5-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q5-3">\(\mathbb Z_7\) with addition and multiplication</label>
+              <select id="lecture-13-practice-a-q5-3" name="lecture-13-practice-a-q5-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-13-practice-a-q5-4">\(\mathbb Z_7^*\) with multiplication</label>
+              <select id="lecture-13-practice-a-q5-4" name="lecture-13-practice-a-q5-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The operations matter: the full residue field has two, while the unit group uses multiplication alone.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Given \(77=7\cdot11\), compute \(\varphi(77)\).</p>
+          <label for="lecture-13-practice-a-q6">Answer (number)</label>
+          <input id="lecture-13-practice-a-q6" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-13-practice-a-q6" data-answer="60">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 60</p>
+            <p><strong>Feedback.</strong> For a product of the two supplied distinct primes the totient is \((7-1)(11-1)=60\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(p=11\) be prime. What is \(3^{21}\bmod11\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q7" data-correct> <span>\(3\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q7"> <span>\(1\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q7"> <span>\(9\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q7"> <span>\(10\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> \(3^{10}\equiv1\pmod{11}\) and \(21=2\cdot10+1\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which residue modulo \(35\) satisfies \(x\equiv4\pmod5\) and \(x\equiv2\pmod7\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q8"> <span>\(2\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q8" data-correct> <span>\(9\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q8"> <span>\(19\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-13-practice-a-q8"> <span>\(24\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Nine has remainders four and two, and CRT gives a unique residue class modulo 35.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G=\langle g\rangle\) have order \(15\). Which statements are true?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q9" data-correct> <span>\(g\) has order \(15\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q9" data-correct> <span>\(g^2\) is a generator.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q9"> <span>\(g^5\) is a generator.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q9" data-correct> <span>\(g^{15}=e\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The order of \(g^k\) is \(15/\gcd(k,15)\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which comparisons between an operation and its inverse problem are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q10" data-correct> <span>Computing \(g^x\) from a given \(g\) and \(x\) is forward exponentiation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q10" data-correct> <span>A DLOG instance supplies the group element \(g^x\) rather than the exponent.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q10"> <span>The factoring assumption asserts that forming a product from its two supplied factors is hard.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-13-practice-a-q10" data-correct> <span>Computational assumptions specify the inputs and computational resources of the model.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The assumptions concern recovering hidden inputs, not computing the forward operation.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

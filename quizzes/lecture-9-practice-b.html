@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 9 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-9-practice-b" aria-labelledby="lecture-9-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-9-practice-b-title" tabindex="-1">Quiz 9 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which mode can produce the mask for block 100 directly when given the key and the relevant counter input?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q1"> <span>CBC.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q1"> <span>OFB.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q1"> <span>ECB.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q1" data-correct> <span>CTR.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CTR evaluates a block cipher at independently addressable counter inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>An application stores a public nonce alongside its CTR ciphertext. Which situations can cause a full counter-input repeat under the same key?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q2" data-correct> <span>A counter wraps while its nonce stays unchanged.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q2" data-correct> <span>Two workers use overlapping counter ranges under the same nonce.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q2"> <span>The nonce is visible to the receiver.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q2"> <span>Two messages use different nonce fields in a fixed nonce/counter encoding and both start at zero.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Wrap and overlapping ranges can duplicate the complete input. Public, distinct nonces separate the two messages.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the direct argument to \(E_k\) when CBC encrypts block \(m[i]\), for \(i&gt;0\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q3"> <span>\(m[i]\oplus m[i-1]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q3" data-correct> <span>\(m[i]\oplus c[i-1]\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q3"> <span>\(c[i-1]\) only.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q3"> <span>\(m[i]\parallel c[i-1]\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CBC combines the current plaintext block with the previous ciphertext block by XOR before encryption.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why does fixing an AES key and using a mode still leave the AES block size at 128 bits?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q4" data-correct> <span>The mode calls AES as a fixed-size primitive and handles larger messages outside it.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q4"> <span>The mode internally gives AES a new block size.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q4"> <span>The key length always equals the entire message length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q4"> <span>The IV changes the AES input domain.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mode builds on repeated fixed-domain AES calls.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are properties or requirements of random-IV CBC?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q5" data-correct> <span>An unpredictable IV is important for the stated confidentiality guarantee.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q5" data-correct> <span>The IV serves as the preceding ciphertext value for the first block.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q5" data-correct> <span>Later block decryption can run once the relevant ciphertext blocks are available.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q5"> <span>Padding is an authentication tag.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The IV starts the chain. CBC decryption is local, and padding only encodes the message length boundary.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How is \(m_i\) recovered in OFB after obtaining pad \(y_i\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q6"> <span>\(D_k(c_i)\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q6"> <span>\(E_k(c_i)\oplus y_i\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q6" data-correct> <span>\(c_i\oplus y_i\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q6"> <span>\(c_i\oplus y_{i-1}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both directions XOR with the same pad block.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which facts about access and preprocessing are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q7" data-correct> <span>CTR can compute different pads in parallel.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q7" data-correct> <span>OFB pads can be generated before the plaintext arrives.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q7" data-correct> <span>CTR can compute a pad without reading prior ciphertext.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q7"> <span>OFB obtains each pad from a distinct counter by definition.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> OFB is an iterated chain, whereas CTR derives blocks from counter inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which service behavior is least appropriate for legacy unauthenticated CBC?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q8" data-correct> <span>Returning distinct observable results for invalid padding and other failures.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q8"> <span>Replacing the protocol with authenticated encryption.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q8"> <span>Authenticating the ciphertext before unpacking padded data.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q8"> <span>Reviewing whether failure timing leaks information.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Distinguishable padding failures can disclose information about decryption.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which comparisons are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q9" data-correct> <span>Identical plaintext blocks at different positions produce identical ECB outputs under the same key.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q9" data-correct> <span>CBC ciphertext blocks depend on earlier ciphertext blocks during encryption.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q9" data-correct> <span>OFB and CTR separate pad generation from the plaintext XOR.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-9-practice-b-q9"> <span>CTR provides authenticity because it uses a nonce.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> None of these confidentiality-only modes authenticates a modified ciphertext by itself.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a 128-bit block cipher under one fixed key, when can two distinct ECB plaintext blocks have equal ciphertext blocks?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q10"> <span>After around \(2^{64}\) chosen distinct blocks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q10"> <span>Only if the key is public.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q10" data-correct> <span>Never, because the fixed-key mapping is a permutation.</span></label>
+            <label class="choice"><input type="radio" name="lecture-9-practice-b-q10"> <span>Always, if they occupy the same position in two messages.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Birthday collisions for independently sampled plaintext arise from repeated inputs. The permutation cannot collide on two distinct inputs.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

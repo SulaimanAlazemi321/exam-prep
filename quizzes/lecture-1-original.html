@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 1 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-1-original" aria-labelledby="lecture-1-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-1-original-title" tabindex="-1">Quiz 1 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>A Vigenère cipher over the 26-letter alphabet uses a key of exactly three letters. How many possible keys are there?</p>
+          <label for="lecture-1-original-q1">Answer (number)</label>
+          <input id="lecture-1-original-q1" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-1-original-q1" data-answer="17576">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 17576</p>
+            <p><strong>Feedback.</strong> There are \(26^3=17{,}576\) ordered strings of length three.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A start-up says its new cipher is secure because its team unsuccessfully tried to break it for six months. According to the rigorous-science view, what is missing?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q2"> <span>Double the key length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q2"> <span>Test it on more messages.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q2"> <span>Keep the design secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q2" data-correct> <span>A precisely specified threat model and an argument that a break under that model would solve a known hard problem.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Empirical testing cannot replace a security definition and proof under stated assumptions.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which is NOT a main goal of cryptography in the lecture's taxonomy?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q3"> <span>Integrity.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q3"> <span>Authenticity.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q3" data-correct> <span>Availability.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q3"> <span>Confidentiality.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Availability is a broader systems-security goal, while the other three are addressed by cryptographic primitives.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · Adapted · 1 point</p>
+          <p>Which statements correctly describe the key representations of the lecture's historical ciphers?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-1-original-q4" data-correct> <span>A shift cipher uses one alphabet offset.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-original-q4" data-correct> <span>A Vigenère key is an ordered sequence of offsets.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-original-q4" data-correct> <span>A simple substitution key is an entire alphabet permutation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-1-original-q4"> <span>A Vigenère key always has exactly one offset.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> These schemes differ in both the extent of their keys and how the mapping changes with position.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The simple substitution cipher has about \(26!\approx2^{88}\) keys. Which statement best explains why this large key space does not establish security?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q5"> <span>Frequency analysis is just exhaustive key search.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q5" data-correct> <span>The cipher preserves plaintext letter statistics under relabeling.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q5"> <span>The key must have been reused across messages.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q5"> <span>\(26!\) is small enough to search exhaustively.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Key-space size alone says nothing about what patterns the ciphertext preserves.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which design choice is consistent with Kerckhoffs' principle?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q6" data-correct> <span>Publish the full cipher design; keep only the key secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q6"> <span>Keep both design and key secret for maximum security.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q6"> <span>Publish the key but keep the design secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q6"> <span>Keep the design secret so an attacker does not know what to attack.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Security should survive public knowledge of the method.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Using the supplied shift key \(11\), what is the encryption of KEY under the toy shift cipher?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q7"> <span>\(ZTN\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q7" data-correct> <span>\(\text{VPJ}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q7"> <span>\(\text{NH B}\) with spaces ignored.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q7"> <span>\(\text{FZT}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The given offset maps K to V, E to P, and Y to J.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · Adapted · 1 point</p>
+          <p>Which letter positions in the toy string ATTACK must still match after any one-to-one monoalphabetic substitution?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q8"> <span>Only 1 and 2.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q8" data-correct> <span>Positions 1 and 4, and positions 2 and 3.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q8"> <span>Positions 1 and 3, and positions 4 and 6.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q8"> <span>No two positions can match.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A substitution preserves the equality pattern among positions.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Assertion: A Vigenère-style key that is uniformly random and at least as long as a single message avoids the key-periodicity issue discussed in the lecture. Reason: Each key position is used at most once within that message. Which evaluation is correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q9" data-correct> <span>Both are true, and the reason explains the assertion.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q9"> <span>Both are true, but the reason does not explain the assertion.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q9"> <span>The assertion is true and the reason false.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q9"> <span>The assertion is false and the reason true.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q9"> <span>Both are false.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An independent full-length pad has no repeating key period within the message. A fresh pad is required for each message.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How many monoalphabetic permutation ciphers are there over \(n\) symbols?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q10"> <span>\(2^n\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q10" data-correct> <span>\(n!\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q10"> <span>\(2^{26}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q10"> <span>\(26^n\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A bijection is formed by assigning distinct outputs to the \(n\) inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Fill in the Blank · Adapted · 1 point</p>
+          <p>With the supplied shift key \(5\), decrypt the toy text: ymfspkzqqd n mfaj xyzinji ktw rd hwduytlwfumd jcfr. Enter the resulting sentence.</p>
+          <label for="lecture-1-original-q11">Answer</label>
+          <input id="lecture-1-original-q11" class="form-control" type="text" name="lecture-1-original-q11" spellcheck="false" data-answer="thankfully i have studied for my cryptography exam">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> thankfully i have studied for my cryptography exam</p>
+            <p><strong>Feedback.</strong> Subtract five from each ciphertext letter using the given key.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which is not a characteristic of polyalphabetic ciphers?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-1-original-q12"> <span>Using multiple cipher alphabets rather than one.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q12"> <span>Using successive alphabets in turn.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q12"> <span>Using a key to select the substitution at a position.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q12"> <span>They can flatten aggregate letter frequencies.</span></label>
+            <label class="choice"><input type="radio" name="lecture-1-original-q12" data-correct> <span>The ciphertext is automatically independent of the message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Multiple alphabets alone do not establish perfect secrecy.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

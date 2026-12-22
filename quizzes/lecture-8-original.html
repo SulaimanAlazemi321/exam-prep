@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 8 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-8-original" aria-labelledby="lecture-8-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-8-original-title" tabindex="-1">Quiz 8 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Let \(X\) contain 8 elements. An adversary \(\mathcal A\) queries two distinct inputs \(x_0\ne x_1\). If \(f:X\to X\) is chosen uniformly from all functions \(X\to X\), what is the probability that \(f(x_0)=f(x_1)\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-original-q1"> <span>\(0\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q1"> <span>\(1/4\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q1" data-correct> <span>\(1/8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q1"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two output values are independent and uniform. Fixing one, the other equals it with probability \(1/8\). A random permutation would give probability zero.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>Let \(X\) be a set with \(|X|=5\). How many different permutations from \(X\) to \(X\) exist?</p>
+          <label for="lecture-8-original-q2">Answer (number)</label>
+          <input id="lecture-8-original-q2" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-8-original-q2" data-answer="120">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 120</p>
+            <p><strong>Feedback.</strong> A permutation is a bijection, so the count is \(5!=5\cdot4\cdot3\cdot2\cdot1=120\). The count of all functions is \(|X|^{|X|}\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q3" data-correct> <span>Feistel networks provide a general way of constructing invertible functions from round functions that need not themselves be invertible.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q3"> <span>AES is itself a Feistel network.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q3" data-correct> <span>DES is based on a Feistel network.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q3" data-correct> <span>AES is based on a substitution-permutation network.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A Feistel inverse re-evaluates each round function forwards. A substitution-permutation network applies individually invertible layers to the state.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(E:K\times X\to X\) be a pseudorandom permutation. Which properties are required? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q4" data-correct> <span>For every fixed \(k\), the function \(E(k,\cdot)\) is one-to-one.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q4" data-correct> <span>There is an efficient deterministic algorithm to evaluate \(E(k,x)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q4"> <span>For every fixed \(k\), \(E(k,\cdot)\) may map several inputs to the same output.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q4" data-correct> <span>There is an efficient inversion algorithm \(D(k,y)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> These are requirements on the family’s syntax. Security additionally requires indistinguishability from a uniform random permutation.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Recall that a block cipher is an efficiently computable keyed function \(E:K\times X\to X\). For every fixed key \(k\in K\), what property must the function \(E(k,\cdot):X\to X\) satisfy?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-original-q5" data-correct> <span>\(E(k,\cdot)\) maps \(X\) to itself and is invertible.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q5"> <span>\(E(k,\cdot)\) may map two different plaintext blocks to the same ciphertext block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q5"> <span>The ciphertext block must be longer than the plaintext block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q5"> <span>Encryption must choose fresh randomness for every block.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The primitive itself is deterministic, length-preserving and invertible for each fixed key. Randomness can enter through a mode of operation.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following characteristics describe the Rijndael cipher, chosen as the basis for AES?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q6" data-correct> <span>Supports key sizes of 128, 192, and 256 bits.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q6" data-correct> <span>Operates on 128-bit blocks of data.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q6"> <span>Uses a Feistel structure.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q6" data-correct> <span>Designed for speed and simplicity on various hardware platforms.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Standardized AES fixes the block at 128 bits, with 10, 12 or 14 rounds for the respective key sizes. Rijndael also allowed other block sizes. AES is an SPN.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the DES encryption scheme with key size of 56 bits. Given one pair \((m,c)\) with \(c=\mathrm{DES}(k,m)\), what is the probability that the key \(k\) is unique, i.e., that no other key \(k'\ne k\) with \(c=\mathrm{DES}(k',m)\) exists?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-original-q7" data-correct> <span>\(1-\frac{1}{256}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q7"> <span>\(1-\frac{1}{2^{56}}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q7"> <span>\(1-\frac{1}{2^{64}}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q7"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Under the ideal-cipher assumption, the union bound on a spurious key is \((2^{56}-1)2^{-64}&lt;1/256\). The marked option is a lower bound and a close approximation rather than an exact probability.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Feistel vs SPN: select ALL true statements.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q8" data-correct> <span>Feistel decryption mirrors encryption with subkeys reversed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q8" data-correct> <span>SPN requires invertible S-box layers.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q8" data-correct> <span>Feistel allows non-invertible round functions.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-8-original-q8"> <span>SPN cannot achieve diffusion.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Feistel uses the round functions forwards in reverse order when decrypting. SPNs invert their layers, and permutation or linear layers supply diffusion.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Any Feistel round function yields an invertible overall permutation.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-original-q9"> <span>False</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q9" data-correct> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The inverse recomputes the round function using the half preserved by the swap and cancels it with XOR. Invertibility alone does not guarantee security.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Every secure PRP is also a secure PRF over the same domain (assuming the domain is large, e.g. 128-bit blocks).</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-8-original-q10"> <span>False</span></label>
+            <label class="choice"><input type="radio" name="lecture-8-original-q10" data-correct> <span>True</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> For the forward-query game, the switching lemma bounds the extra advantage by \(q(q-1)/(2|X|)\) for \(q\) queries. For 128-bit blocks the bound stays small when \(q\) is well below \(2^{64}\).</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

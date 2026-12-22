@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 5 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-5-practice-a" aria-labelledby="lecture-5-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-5-practice-a-title" tabindex="-1">Quiz 5 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select ALL properties a secure PRG with seed length \(\lambda\) and output length \(\ell(\lambda)&gt;\lambda\) should have.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q1" data-correct> <span>Deterministic evaluation on a fixed seed.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q1"> <span>Exact uniformity over all \(2^{\ell(\lambda)}\) outputs.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q1" data-correct> <span>Polynomial-time evaluation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q1" data-correct> <span>Negligible distinguishing advantage for every PPT distinguisher.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A PRG is deterministic, efficient, and computationally pseudorandom. Because it stretches, its range is too small for exact output uniformity.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G:\{0,1\}^n\to\{0,1\}^{\ell(n)}\) be a secure PRG with \(\ell(n)&gt;n\). Let \(\operatorname{rev}\) reverse a string. Select all constructions guaranteed to be secure PRGs.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q2" data-correct> <span>\(G'(k):=G(\operatorname{rev}(k))\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q2"> <span>\(G'(k):=G(k)\parallel1\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q2" data-correct> <span>\(G'(k):=\operatorname{rev}(G(k))\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q2"> <span>\(G'(k):=G(k)\parallel G(k)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Reversal is an efficient bijection of either space. A fixed bit or two duplicate halves can be detected efficiently.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A function is negligible if it eventually falls below \(1/p(n)\) for every positive polynomial \(p\). Which functions are negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q3" data-correct> <span>\(f(n)=2^{-n^{1/3}}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q3"> <span>\(f(n)=1/n^{12}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q3" data-correct> <span>\(f(n)=2^{-(\log_2 n)^3}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q3"> <span>\(f(n)=2^{-5\log_2 n}\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The first and third exponents grow faster than any constant multiple of \(\log_2 n\). The others are fixed inverse powers of \(n\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(\nu\) be a nonnegative negligible function of \(\lambda\). Which expressions are guaranteed to be negligible?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q4" data-correct> <span>\(\lambda^3\nu(\lambda)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q4" data-correct> <span>\(\nu(\lambda)+2^{-\lambda}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q4"> <span>\(\nu(\lambda)+1/\lambda^9\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q4" data-correct> <span>\(7\nu(\lambda)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Polynomial scaling and addition preserve negligibility. Adding \(1/\lambda^9\) gives a function at least as large as that non-negligible term.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement best describes the security goal of an expanding PRG?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q5"> <span>Every possible output appears for at least one seed.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q5"> <span>The generator outputs a different string each time it is given the same seed.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q5" data-correct> <span>A uniform seed induces a distribution that PPT tests distinguish from uniform with at most negligible advantage.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q5"> <span>A generator passes the definition if its output has balanced bit counts.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Security quantifies over every PPT test. Exact uniformity and full support are impossible for an expanding deterministic generator.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Every nonnegative function \(f(\lambda)\) satisfying \(f(\lambda)\le 2^{-\lambda}\) for all sufficiently large \(\lambda\) is negligible.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q6" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q6"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The upper bound is negligible, so \(f\) eventually falls below every inverse polynomial as well.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(K\) be a uniform seed and \(u\) a uniform string of the output length. A PPT distinguisher has \(\Pr[D(G(K))=1]=0.43\) and \(\Pr[D(u)=1]=0.50\). Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q7" data-correct> <span>The distinguishing advantage is \(0.07\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q7"> <span>The distinguishing advantage is negative.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q7" data-correct> <span>If this gap holds for all sufficiently large \(\lambda\), it violates the PRG definition.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q7"> <span>The relevant gap is \(0.43\) because that is the real-world acceptance probability.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The advantage is the absolute difference \(|0.43-0.50|=0.07\). A fixed positive gap is non-negligible.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the one-ciphertext \(\mathrm{IND}_A(\lambda)\) experiment, the challenger encrypts \(m_b\) for a uniform bit \(b\). Suppose an efficient adversary guesses \(b\) with probability \(1/2+1/\lambda^8\) for all sufficiently large \(\lambda\). What does this imply?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q8"> <span>The scheme is IND-secure because the advantage tends to zero.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q8"> <span>The scheme is IND-secure because the exponent is larger than four.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q8" data-correct> <span>The scheme fails IND security because \(1/\lambda^8\) is not negligible.</span></label>
+            <label class="choice"><input type="radio" name="lecture-5-practice-a-q8"> <span>The result matters only when the adversary guesses with probability one.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Compare \(1/\lambda^8\) with \(1/\lambda^9\). The advantage does not eventually drop below every inverse polynomial.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G\) be a secure PRG with \(\ell=2\lambda\). Consider \(\mathrm{Enc}(K,m)=G(K)\oplus m\) for \(\ell\)-bit messages. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q9" data-correct> <span>If the pad is replaced by a uniform \(\ell\)-bit string in the one-ciphertext game, the adversary’s success probability is \(1/2\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q9" data-correct> <span>\(\Pr[u\in\operatorname{Range}(G)]\le2^{-\lambda}\) for a uniform \(u\in\{0,1\}^{2\lambda}\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q9"> <span>The scheme meets Shannon’s key-space bound for perfect secrecy.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q9" data-correct> <span>A PPT adversary that wins the real game with non-negligible advantage would yield a PPT PRG distinguisher.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q9"> <span>An efficient membership test for the range follows from the range-size bound alone.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The uniform-pad game is OTP. The generator has at most \(2^\lambda\) outputs, and a gap between the real and uniform-pad games transfers to a distinguisher.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(G\) be a secure PRG and \(v\) a public, efficiently computable fixed mask of the output length. Select all constructions guaranteed to preserve security.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q10" data-correct> <span>\(G'(k):=G(k)\oplus v\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q10"> <span>\(G'(k):=G(k)\oplus G(k)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q10" data-correct> <span>\(G'(k):=G(k)\oplus G(0^n)\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-5-practice-a-q10"> <span>\(G'(k):=0\parallel G(k)\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both fixed masks can be computed and inverted efficiently. XORing an output with itself makes it constant, and prepending zero fixes a bit.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 12 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-12-practice-b" aria-labelledby="lecture-12-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-12-practice-b-title" tabindex="-1">Quiz 12 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which requirements distinguish AE from encryption alone?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q1" data-correct> <span>IND-CPA confidentiality.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q1" data-correct> <span>Ciphertext integrity.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q1"> <span>Recovery of plaintext from every input.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q1"> <span>Detection of every replay by the primitive alone.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> AE combines confidentiality and ciphertext integrity. Replays need protocol-level handling.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>In the CCA proof, which statements correctly describe replacing a decryption oracle by a table of recorded messages and a default rejection?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q2" data-correct> <span>It preserves permitted answers on ciphertexts already returned by the encryption oracle.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q2" data-correct> <span>Without a fresh accepted query, the adversary sees the same responses.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q2" data-correct> <span>The integrity argument concerns fresh ciphertexts rather than fresh plaintexts.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q2"> <span>The table should include and return the unknown challenge plaintext.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The challenge remains excluded and the only relevant discrepancy is accepting a fresh ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Suppose a ciphertext has never been returned by the encryption oracle. Which statements are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q3" data-correct> <span>Acceptance would count as a ciphertext-integrity win.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q3" data-correct> <span>The recovered plaintext may equal one encrypted earlier.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q3"> <span>A fresh ciphertext automatically wins even if rejected.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q3"> <span>An exact replay has the same freshness status.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A win requires both freshness and acceptance, regardless of plaintext history.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which extra interface distinguishes the IND-CCA game from IND-CPA?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q4"> <span>A challenge generator.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q4"> <span>A second public encryption key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q4" data-correct> <span>A decryption oracle subject to the challenge restriction.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q4"> <span>A key recovery oracle.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both games offer encryption access. The CCA game additionally models permitted decryption queries.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Strongly unforgeable authentication still matters when a new valid tag for an already authenticated ciphertext would change the transmitted pair.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q5" data-correct> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q5"> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The pair can be fresh even if the encrypted component has appeared before.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A decryptor reports padding and tag failures differently. Which redesign most directly protects against ciphertext-driven padding leakage?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q6"> <span>Allow unauthenticated decryption and rename both errors.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q6" data-correct> <span>Use authenticated encryption with verification before plaintext or padding is processed by the application.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q6"> <span>Make the ciphertext public but keep the errors.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q6"> <span>Decrypt each message twice.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Reject unauthenticated data without exposing the plaintext or padding-dependent behavior.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match the label to the property's scope.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Fresh accepted ciphertexts are hard to create.</li>
+            <li>Confidentiality with chosen-plaintext encryption queries.</li>
+            <li>Authenticated encryption with authenticated associated data.</li>
+            <li>Confidentiality with permitted chosen-ciphertext decryption queries.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-12-practice-b-q7-1">IND-CPA</label>
+              <select id="lecture-12-practice-b-q7-1" name="lecture-12-practice-b-q7-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q7-2">IND-CCA</label>
+              <select id="lecture-12-practice-b-q7-2" name="lecture-12-practice-b-q7-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q7-3">Ciphertext integrity</label>
+              <select id="lecture-12-practice-b-q7-3" name="lecture-12-practice-b-q7-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q7-4">AEAD</label>
+              <select id="lecture-12-practice-b-q7-4" name="lecture-12-practice-b-q7-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The two IND notions govern confidentiality, while integrity and associated-data handling address additional requirements.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 8</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Order these receiver-side AEAD steps.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Check whether the authenticated-decryption call accepted or rejected.</li>
+            <li>Identify the expected nonce, associated data, ciphertext and tag.</li>
+            <li>Release plaintext only in the accepted case.</li>
+            <li>Pass those inputs to authenticated decryption.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-12-practice-b-q8-1">Step 1</label>
+              <select id="lecture-12-practice-b-q8-1" name="lecture-12-practice-b-q8-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q8-2">Step 2</label>
+              <select id="lecture-12-practice-b-q8-2" name="lecture-12-practice-b-q8-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q8-3">Step 3</label>
+              <select id="lecture-12-practice-b-q8-3" name="lecture-12-practice-b-q8-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-12-practice-b-q8-4">Step 4</label>
+              <select id="lecture-12-practice-b-q8-4" name="lecture-12-practice-b-q8-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> The application must never release unauthenticated plaintext.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is a MAC on the plaintext sent alongside its encryption insufficient for a generic AE theorem?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q9"> <span>Every MAC is deterministic by definition.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q9"> <span>The plaintext tag cannot be verified with a key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q9" data-correct> <span>Unforgeability of the MAC does not by itself ensure that the tag hides information about the plaintext.</span></label>
+            <label class="choice"><input type="radio" name="lecture-12-practice-b-q9"> <span>Independent encryption randomness prevents all active attacks automatically.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The tag is publicly visible in Encrypt-and-MAC and has no generic confidentiality guarantee.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly compare associated data with plaintext in AEAD?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q10" data-correct> <span>Associated data can remain visible.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q10" data-correct> <span>Both inputs are covered by authentication.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q10" data-correct> <span>The receiver needs the expected associated data to verify the record.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-12-practice-b-q10"> <span>Associated data is ignored during verification.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The purpose of associated data is to bind visible context to the protected ciphertext.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

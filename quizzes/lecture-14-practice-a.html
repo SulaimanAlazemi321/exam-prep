@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 14 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-14-practice-a" aria-labelledby="lecture-14-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-14-practice-a-title" tabindex="-1">Quiz 14 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In basic Diffie–Hellman Alice’s private exponent is \(a\). What does she transmit?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q1"> <span>\(a\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q1"> <span>\(g^{ab}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q1" data-correct> <span>\(g^a\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q1"> <span>A derived symmetric key.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The public share is the generator raised to Alice’s exponent.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a toy group with generator \(2\) modulo \(11\), Alice uses \(a=3\) and Bob uses \(b=4\). Which element do they both compute?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q2"> <span>\(8\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q2"> <span>\(5\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q2" data-correct> <span>\(4\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q2"> <span>\(1\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both compute \(2^{12}\bmod11\). Since \(2^{10}\equiv1\pmod{11}\), this equals \(4\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>If \(g\) has order \(13\), what equals \(g^{41}\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q3" data-correct> <span>\(g^2\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q3"> <span>\(g^3\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q3"> <span>\(g^{10}\)</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q3"> <span>\(1_G\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> \(41=3\cdot13+2\) and \(g^{13}=1_G\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each Diffie–Hellman value to its role.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>The shared group element computed by Alice.</li>
+            <li>Alice’s private exponent.</li>
+            <li>Derived symmetric key material.</li>
+            <li>Alice’s public share.</li>
+          </ol>
+          <p>Items to match</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-practice-a-q4-1">\(a\)</label>
+              <select id="lecture-14-practice-a-q4-1" name="lecture-14-practice-a-q4-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q4-2">\(g^a\)</label>
+              <select id="lecture-14-practice-a-q4-2" name="lecture-14-practice-a-q4-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q4-3">\((g^b)^a\)</label>
+              <select id="lecture-14-practice-a-q4-3" name="lecture-14-practice-a-q4-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q4-4">\(\mathrm{KDF}(\mathrm{shared})\)</label>
+              <select id="lecture-14-practice-a-q4-4" name="lecture-14-practice-a-q4-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct matches.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Private exponents remain local. Raw shared group elements feed a suitable KDF.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements follow from the lecture’s passive Diffie–Hellman theorem under DDH?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q5" data-correct> <span>The transcript and real key are computationally indistinguishable from the transcript and an independent uniform group element.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q5" data-correct> <span>The guarantee is scoped to passive observation.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q5"> <span>Authentication of the participants follows automatically.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q5"> <span>The raw group encoding is necessarily a uniform bit string.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The theorem gives passive indistinguishability in the group. Authentication and key derivation require separate protocol treatment.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which facts describe the passive key-exchange experiment?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q6" data-correct> <span>It samples a challenge bit independently.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q6" data-correct> <span>One branch provides the real key and the other an independently sampled candidate.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q6" data-correct> <span>The challenger supplies the public transcript.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q6"> <span>It reveals both secret exponents.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The adversary receives public traffic and a candidate key, then guesses the challenger’s branch.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let \(p=23\) and \(q=11\) be primes with \(p=2q+1\). Which are true of the quadratic-residue subgroup modulo \(p\)?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q7" data-correct> <span>It has order \(11\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q7" data-correct> <span>The residue \(4\) is a member and generates it.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q7"> <span>The whole multiplicative group also has order \(11\).</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-14-practice-a-q7" data-correct> <span>\(p\) is a safe prime.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The square subgroup has half the full group's order. The nonidentity square \(4\) generates the prime-order subgroup.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Numeric · 1 point</p>
+          <p>If the Merkle-puzzle parameter is \(n=2^{14}\), give the exponent of two in the idealized quadratic cost \(n^2\).</p>
+          <label for="lecture-14-practice-a-q8">Answer (number)</label>
+          <input id="lecture-14-practice-a-q8" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="lecture-14-practice-a-q8" data-answer="28">
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 28</p>
+            <p><strong>Feedback.</strong> Squaring a power of two doubles its exponent.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>A secure passive-exchange experiment already proves that both participants know the authenticated identity of the peer.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q9"> <span>True</span></label>
+            <label class="choice"><input type="radio" name="lecture-14-practice-a-q9" data-correct> <span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Identity binding requires authentication beyond passive key indistinguishability.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 10</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Arrange the following steps for an honest Diffie–Hellman exchange with key derivation.</p>
+          <p>Answer choices</p>
+          <ol type="A">
+            <li>Each participant computes the group secret from the other share and its own exponent.</li>
+            <li>Each participant selects a fresh private exponent.</li>
+            <li>The parties derive symmetric key material using the protocol’s KDF.</li>
+            <li>The participants transmit their respective public group elements.</li>
+          </ol>
+          <p>Choose each letter once, in order.</p>
+          <ol class="matching-prompts">
+            <li><label for="lecture-14-practice-a-q10-1">Step 1</label>
+              <select id="lecture-14-practice-a-q10-1" name="lecture-14-practice-a-q10-1" class="form-control input-sm" data-answer="B">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q10-2">Step 2</label>
+              <select id="lecture-14-practice-a-q10-2" name="lecture-14-practice-a-q10-2" class="form-control input-sm" data-answer="D">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q10-3">Step 3</label>
+              <select id="lecture-14-practice-a-q10-3" name="lecture-14-practice-a-q10-3" class="form-control input-sm" data-answer="A">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+            <li><label for="lecture-14-practice-a-q10-4">Step 4</label>
+              <select id="lecture-14-practice-a-q10-4" name="lecture-14-practice-a-q10-4" class="form-control input-sm" data-answer="C">
+                <option value="">Choose</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+              </select>
+            </li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct order.</strong> 1 → B, 2 → D, 3 → A, 4 → C</p>
+            <p><strong>Feedback.</strong> Compute the exchanged shares before deriving the common secret and then the symmetric key.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

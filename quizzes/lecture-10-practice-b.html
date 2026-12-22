@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 10 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="lecture-10-practice-b" aria-labelledby="lecture-10-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#cryptography/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="lecture-10-practice-b-title" tabindex="-1">Quiz 10 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which primitive checks that a message is authentic using a shared secret?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q1"> <span>A raw checksum.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q1" data-correct> <span>A message authentication code.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q1"> <span>A lossless compressor.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q1"> <span>A public block size.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Only holders of the shared key should be able to produce valid tags for fresh messages.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A PRF-based MAC uses \(F:K\times X\to Y\). Which set is the tag space?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q2"> <span>\(K\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q2"> <span>\(X\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q2" data-correct> <span>\(Y\).</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q2"> <span>\(K\times X\).</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The tag is an output of \(F\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What counts as a win in ordinary EUF–CMA?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q3"> <span>A valid tag for an earlier queried message.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q3" data-correct> <span>A valid tag for a message never submitted to the tagging oracle.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q3"> <span>A correct prediction of the message length.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q3"> <span>A rejected tag for a fresh message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Existential unforgeability in the ordinary game uses freshness of the message, rather than only freshness of the pair.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What extra case can strong unforgeability rule out?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q4"> <span>Reading encrypted data with no key.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q4" data-correct> <span>Creating a new valid tag for a previously queried message when that pair is fresh.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q4"> <span>Requesting an honest tag once.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q4"> <span>Receiving the same valid pair twice.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Strong unforgeability tests freshness at the pair level.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the role of the independent final keyed operation in the lecture’s ECBC construction?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q5"> <span>It hides the original plaintext length in every context.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q5"> <span>It replaces the need to process any message block.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q5" data-correct> <span>It separates the published tag from the raw final chaining value.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q5"> <span>It lets all CBC blocks be processed in parallel.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The chain is still sequential. Finalization changes which keyed value is exposed as the tag.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which claims about PMAC and ECBC are correct?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-b-q6" data-correct> <span>The schematic PMAC can evaluate different offset blocks in parallel.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-b-q6" data-correct> <span>ECBC applies sequential CBC chaining.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-b-q6"> <span>PMAC must evaluate every position with the identical offset.</span></label>
+            <label class="choice"><input type="checkbox" name="lecture-10-practice-b-q6" data-correct> <span>PMAC uses offsets that depend on position.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Distinct offsets are part of the parallel construction, while CBC explicitly depends on preceding outputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A proposed preprocessing step XORs all message blocks before feeding one block to a MAC. Which information can it lose?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q7"> <span>The total key size.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q7" data-correct> <span>The order of the blocks.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q7"> <span>The existence of a tag space.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q7"> <span>The ability of the verifier to evaluate a PRF.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> XOR is commutative. An outer MAC cannot restore ordering information lost by preprocessing.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the schematic ECBC bound, what happens to \(\sigma^2/2^n\) if the total number of processed blocks \(\sigma\) doubles and block size stays fixed?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q8"> <span>It halves.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q8"> <span>It doubles.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q8" data-correct> <span>It quadruples.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q8"> <span>It stays unchanged.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Squaring \(2\sigma\) gives \(4\sigma^2\).</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which padding property is essential when a MAC authenticates a padded representation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q9"> <span>Padding must always consist of zeros.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q9" data-correct> <span>Different messages must have different padded encodings.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q9"> <span>Padding must be secret.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q9"> <span>Padding must increase bandwidth by exactly one block for every message.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An injective encoding lets the authenticator distinguish original inputs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What distinguishes MAC correctness from MAC security?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q10"> <span>Correctness requires all tags to be accepted.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q10" data-correct> <span>Correctness requires honest tags to verify; security limits producing valid new tags.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q10"> <span>Security requires honest tags to be rejected outside the oracle.</span></label>
+            <label class="choice"><input type="radio" name="lecture-10-practice-b-q10"> <span>They refer to the same verification probability on the same distribution.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correctness considers honestly generated data, whereas security considers adversarially produced candidate forgeries.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
