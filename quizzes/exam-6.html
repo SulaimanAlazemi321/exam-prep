@@ -1,0 +1,262 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exam 6 | Exam Prep</title><style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#20242a;background:#f5f6f8;line-height:1.55;--blue:#2459a6;--border:#d9dce2}
+*{box-sizing:border-box}body{margin:0}.container{max-width:920px;margin:auto;padding:28px 24px 55px}.quiz-panel{background:white;border:1px solid var(--border);border-radius:12px;padding:28px 36px}.quiz-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:12px}h2{font-size:30px;line-height:1.15;margin:10px 0 0}.quiz-meta{color:#525965;margin-top:7px}.quiz-status{display:flex;align-items:center;gap:14px;color:#525965;font-size:14px;margin:0 0 20px}.quiz-status progress{flex:1;height:8px;accent-color:var(--blue)}fieldset{min-width:0;margin:28px 0;padding:18px 0 24px;border:0;border-bottom:1px solid var(--border)}legend{font-weight:700;font-size:21px;padding:0}.question-type{color:#5d6470;font-size:13px;margin:0 0 14px}.stem{font-size:16px;margin:0 0 13px}.stem p,.stem ol,.stem ul{margin:12px 0}.equation{text-align:center;font-family:Georgia,serif;font-size:18px}.overarrow{display:inline-block;position:relative}.overarrow sup{position:absolute;top:-.75em;left:.15em;font-size:70%}.choices{display:grid;gap:7px}.choice{padding:10px 12px;border:1px solid var(--border);border-radius:7px;display:flex;gap:10px;align-items:baseline;cursor:pointer}.choice:hover{background:#f1f5fb}.choice:has(input:checked){background:#edf3fe;border-color:#7da2d7}.choice input{flex-shrink:0;accent-color:var(--blue);margin:0;transform:translateY(1px)}.form-control{font:inherit;padding:8px;border:1px solid #aeb6c2;border-radius:6px;background:white;color:inherit}.numeric-answer{display:block;width:220px;margin-top:8px}.matching-prompts li{padding:5px}.matching-prompts li label{display:inline-block;min-width:210px;margin-right:12px}.matching-prompts select{min-width:110px}.answer-bank li{padding:4px 0}.quiz-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{font:inherit;cursor:pointer;padding:9px 17px;border:1px solid #bcc3ce;border-radius:7px;background:white;color:#20242a}.btn-primary{background:var(--blue);color:white;border-color:var(--blue);font-weight:600}.btn-sm{font-size:14px;padding:6px 12px}.btn:disabled{opacity:.55;cursor:default}.quiz-result{padding:16px 18px;border:1px solid #93a9cf;background:#edf3fe;border-radius:8px;scroll-margin-top:20px}.question-feedback{margin-top:14px;border-radius:7px;padding:12px 16px;background:#f3f5f8;border:1px solid var(--border)}.question-feedback p{margin:5px 0}.question-score{font-weight:700}.source{font-size:12px;color:#646d7a}.choice.correct{border-color:#369158;background:#e9f7ed}.choice.incorrect{border-color:#bd5151;background:#feeeee}.right{outline:2px solid #369158}.wrong{outline:2px solid #bd5151}.question[data-score="1"] .question-score{color:#18713e}.question[data-score="0"] .question-score{color:#a32d2d}[hidden]{display:none!important}:focus-visible{outline:3px solid #2b68bc;outline-offset:2px}sup,sub{line-height:0}@media(max-width:600px){.container{padding:8px}.quiz-panel{padding:20px 16px}.matching-prompts li label{min-width:0;display:block}.choice{padding:10px}.quiz-status{gap:8px}}@media print{.quiz-toolbar,.quiz-actions,.quiz-status{display:none}.container,.quiz-panel{padding:0;border:0;background:white}.question{break-inside:avoid}}
+
+.cloze-select{display:inline-block;max-width:100%;width:auto;margin:4px 2px}.text-answer{display:block;width:100%;max-width:650px;margin-top:8px}.reconstructed{font-size:12px;color:#676c75;margin:0 0 10px}.source-note{font-size:13px;color:#525965}.stem div{line-height:2.8}</style><script defer src="../vendor/mathjax/tex-chtml-full.js"></script></head><body><main class="container standalone-quiz"><section class="quiz-panel" data-quiz="exam-6" aria-labelledby="exam-6-title"><div class="quiz-toolbar"><a class="back-link" href="../index.html#cryptography/exam">← All exams</a><button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button></div><h2 id="exam-6-title" tabindex="-1">Exam 6</h2><p class="quiz-meta">25 questions · 25 points</p><p class="source-note">Each question identifies its source quiz. Questions marked “Reconstructed” may differ from the original.</p><div class="quiz-status"><progress value="0" max="25" aria-label="Questions answered"></progress><span id="progress-text">0 / 25 answered</span></div><form autocomplete="off"><p class="quiz-result" role="status" tabindex="-1" hidden></p><!-- Original Quiz 14, Question 3 -->
+<fieldset class="question" data-type="single" data-source="14:3"><legend>Question 1</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let \(\mathbb G=\langle g\rangle\) be a <strong>cyclic group</strong> of order \(11\), with identity element \(1_{\mathbb G}\).<p>Which of the following expressions equals \(g^{29}\)?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q1" value="A"> <span>\(g^{10}\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q1" value="B"> <span>\(g^4\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q1" value="C"> <span>\(g^8\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q1" value="D" data-correct> <span>\(g^7\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(g^7\)</p><p><strong>Feedback.</strong> Reduce the exponent modulo the order of \(g\), giving \(29\equiv7\pmod{11}\).</p><p class="source">Original Quiz 14, Question 3</p></div></fieldset>
+<!-- Original Quiz 6, Question 6 -->
+<fieldset class="question" data-type="multiple" data-source="6:6"><legend>Question 2</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Let F and F′ be length-preserving pseudorandom functions (PRF). For each of the following, select all that are (secure) PRFs.</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q2" value="A"> <span>F<sub>k</sub>* (x) := F<sub>k</sub>(x)‖F<sub>k</sub>(x ⊕ 0<sup>n</sup>)</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q2" value="B" data-correct> <span>F<sub>k,k′</sub>* (x) := F<sub>k</sub>(x) ⊕ F′<sub>k′</sub>(x)</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q2" value="C" data-correct> <span>F<sub>k</sub>* (x) := F<sub>k</sub>(0‖x)‖F<sub>k</sub>(1‖x)</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q2" value="D"> <span>F<sub>k</sub>* (x) := F<sub>k</sub>(0‖x)‖F<sub>k</sub>(x‖1)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> F<sub>k,k′</sub>* (x) := F<sub>k</sub>(x) ⊕ F′<sub>k′</sub>(x); F<sub>k</sub>* (x) := F<sub>k</sub>(0‖x)‖F<sub>k</sub>(1‖x)</p><p><strong>Feedback.</strong> Look for inputs to the underlying PRF that coincide or repeat — a distinguisher can query those and spot the structure.</p><p class="source">Original Quiz 6, Question 6</p></div></fieldset>
+<!-- Original Quiz 15, Question 8 -->
+<fieldset class="question" data-type="multiple" data-source="15:8"><legend>Question 3</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Select ALL weaknesses of textbook RSA encryption:</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q3" value="A" data-correct> <span>Small messages with a small e can be recovered by taking an integer e-th root</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q3" value="B"> <span>CCA-secure by default</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q3" value="C" data-correct> <span>Malleable</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q3" value="D" data-correct> <span>Deterministic</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Small messages with a small e can be recovered by taking an integer e-th root; Malleable; Deterministic</p><p><strong>Feedback.</strong> No randomness, multiplicative structure, and for small m and e the ciphertext m^e may not even wrap around N.</p><p class="source">Original Quiz 15, Question 8</p></div></fieldset>
+<!-- Original Quiz 8, Question 8 -->
+<fieldset class="question" data-type="multiple" data-source="8:8"><legend>Question 4</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Feistel vs SPN: select ALL true statements.</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q4" value="A" data-correct> <span>Feistel decryption mirrors encryption with subkeys reversed</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q4" value="B" data-correct> <span>SPN requires invertible S-box layers</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q4" value="C" data-correct> <span>Feistel allows non-invertible round functions</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q4" value="D"> <span>SPN cannot achieve diffusion</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Feistel decryption mirrors encryption with subkeys reversed; SPN requires invertible S-box layers; Feistel allows non-invertible round functions</p><p><strong>Feedback.</strong> “SPN cannot achieve diffusion” is false: diffusion is exactly what the permutation and linear layers provide. In AES, ShiftRows and MixColumns spread each byte's influence across the state within two rounds. The three true statements are: Feistel allows non-invertible round functions, since inversion only evaluates forwards; SPN requires invertible S-box layers, since every layer is inverted on decryption; and Feistel decryption mirrors encryption with the subkeys reversed.</p><p class="source">Original Quiz 8, Question 8</p></div></fieldset>
+<!-- Original Quiz 16, Question 6 -->
+<fieldset class="question" data-type="matching" data-source="16:6"><legend>Question 5</legend><p class="question-type">Matching · 1 point</p><div class="stem">Let G = ⟨g⟩ be a cyclic group of prime order q, and let a, b, c ← ℤ_q be independently and uniformly sampled.<p>Match each expression or computational problem to its description.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>A triple whose third component is independently uniform in G.</li>
+<li>A real Diffie–Hellman triple.</li>
+<li>Computing gᵃᵇ from g, gᵃ, gᵇ.</li>
+<li>Distinguishing a real Diffie–Hellman triple from a triple with an independently uniform third component.</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-6-q5-1">(gᵃ,gᵇ,gᶜ)</label><select id="exam-6-q5-1" name="exam-6-q5-1" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-6-q5-2">(gᵃ,gᵇ,gᵃᵇ)</label><select id="exam-6-q5-2" name="exam-6-q5-2" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-6-q5-3">Computational Diffie–Hellman (CDH)</label><select id="exam-6-q5-3" name="exam-6-q5-3" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-6-q5-4">Decisional Diffie–Hellman (DDH)</label><select id="exam-6-q5-4" name="exam-6-q5-4" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → A · 2 → B · 3 → C · 4 → D</p><p><strong>Feedback.</strong> Distinguish the computational problem of finding g ab from the decisional problem of determining whether the third component is g ab or an independent uniform group element.</p><p class="source">Original Quiz 16, Question 6</p></div></fieldset>
+<!-- Original Quiz 18, Question 9 -->
+<fieldset class="question" data-type="multiple" data-source="18:9"><legend>Question 6</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Suppose the same secret nonce k is used to produce valid DSA signatures on two different messages with distinct hashes. Which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q6" value="A" data-correct> <span>An attacker can compute k = (h₁ - h₂)(s₁ - s₂)<sup>−1</sup> mod q from public information.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q6" value="B" data-correct> <span>Once k is known, the signing key follows as x = (s₁ k - h₁) r<sup>−1</sup> mod q.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q6" value="C"> <span>The attack requires the attacker to already know the signing key x.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q6" value="D"> <span>The same attack applies to RSA-PSS: reusing a PSS salt reveals the RSA private exponent.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q6" value="E" data-correct> <span>Both signatures have the same first component r.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> An attacker can compute k = (h₁ - h₂)(s₁ - s₂)<sup>−1</sup> mod q from public information.; Once k is known, the signing key follows as x = (s₁ k - h₁) r<sup>−1</sup> mod q.; Both signatures have the same first component r.</p><p><strong>Feedback.</strong> Write the two signing equations with the same k and subtract them; everything needed is public. Then think about whether the PSS salt is a secret at all.</p><p class="source">Original Quiz 18, Question 9</p></div></fieldset>
+<!-- Original Quiz 6, Question 4 -->
+<fieldset class="question" data-type="multiple" data-source="6:4"><legend>Question 7</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Let G : K → K² be a length-doubling secure PRG, where G(s) = (G₀(s), G₁(s)) for G₀, G₁ : K → K. Recall that the GGM construction defines a pseudorandom function F<sub>k</sub> : {0, 1}<sup>n</sup> → K with key k ∈ K on inputs x = x₀x₁…xₙ₋₁ ∈ {0, 1}<sup>n</sup> by:<p>F<sub>k</sub>(x) := G<sub>xₙ₋₁</sub>(⋯G<sub>x₁</sub>(G<sub>x₀</sub>(k))⋯)</p><p>Which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q7" value="A" data-correct> <span>Starting from k, one applies G once for each bit of x.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q7" value="B"> <span>The construction outputs all 2<sup>n</sup> leaves every time the PRF is evaluated.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q7" value="C" data-correct> <span>Evaluating the PRF on an n-bit input requires n evaluations of G.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q7" value="D" data-correct> <span>At each level, the next state is chosen according to the corresponding bit x i.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Starting from k, one applies G once for each bit of x.; Evaluating the PRF on an n-bit input requires n evaluations of G.; At each level, the next state is chosen according to the corresponding bit x i.</p><p><strong>Feedback.</strong> Not quite. The definition F k(x) = G x (⋯G x (G x (k))⋯) describes a walk down one root-to-leaf n−1 1 0 path of a depth-n binary tree: each input bit picks which half of the PRG output to keep, so a single evaluation costs n calls to G, not 2 n. The full tree of 2 n leaves is only the conceptual picture used in the security argument; it is never computed.</p><p class="source">Original Quiz 6, Question 4</p></div></fieldset>
+<!-- Original Quiz 15, Question 6 -->
+<fieldset class="question" data-type="numeric" data-source="15:6"><legend>Question 8</legend><p class="question-type">Numeric · 1 point</p><div class="stem">Consider <strong>textbook RSA</strong> with primes \(p=11\) and \(q=17\). The public exponent is \(e=7\), and the modulus is \(N=pq\). The private exponent \(d\) must satisfy \(ed\equiv1\pmod{\varphi(N)}\), where \(\varphi(N)=(p-1)(q-1)\).<p>Compute \(d\) as an integer in \(\{0,\ldots,\varphi(N)-1\}\).</p></div>
+<label for="exam-6-q8">Answer (number)</label><input class="form-control text-answer" type="number" step="any" id="exam-6-q8" name="exam-6-q8" data-answer="23">
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(23\)</p><p><strong>Feedback.</strong> \(\varphi(N)=160\), and \(7\cdot23=161\equiv 1\pmod{160}\).</p><p class="source">Original Quiz 15, Question 6</p></div></fieldset>
+<!-- Original Quiz 4, Question 9 -->
+<fieldset class="question" data-type="multiple" data-source="4:9"><legend>Question 9</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Suppose \(\mathcal M=\{m_0,m_1\}\), with \(\Pr[M=m_0]=0.4\) and \(\Pr[M=m_1]=0.6\). For some ciphertext \(c\), suppose \[\Pr[C=c\mid M=m_0]=0.5,\qquad\Pr[C=c\mid M=m_1]=0.2.\]<p>Which of the following statements are correct?</p><p><em>(Select all that apply.)</em></p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q9" value="A" data-correct> <span>\(\Pr[M=m_0\mid C=c]=0.625\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q9" value="B" data-correct> <span>\(\Pr[C=c]=0.32\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q9" value="C"> <span>Observing \(c\) does not change the probability that the message is \(m_0\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q9" value="D" data-correct> <span>This behaviour is not compatible with perfect secrecy.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q9" value="E"> <span>This behaviour is compatible with perfect secrecy.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> \(\Pr[M=m_0\mid C=c]=0.625\).<br>\(\Pr[C=c]=0.32\).<br>This behaviour is not compatible with perfect secrecy.</p><p><strong>Feedback.</strong> Total probability gives \(0.4\cdot0.5+0.6\cdot0.2=0.32\). Bayes’ rule gives the posterior \(0.625\), so the observation changes the prior.</p><p class="source">Original Quiz 4, Question 9</p></div></fieldset>
+<!-- Original Quiz 4, Question 6 -->
+<fieldset class="question" data-type="multiple" data-source="4:6"><legend>Question 10</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">For each of the following encryption schemes, select all that are perfectly secret.<p><em>(Select all that apply)</em></p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q10" value="A" data-correct> <span>The message space is \(\mathcal M=\{0,\ldots,6\}\). The algorithm \(\mathsf{KeyGen}\) chooses a uniformly random key \(k\) from \(\{0,\ldots,6\}\). Encryption is defined as \(\mathsf{Enc}(k,m):=(k+m)\bmod 7\), and decryption as \(\mathsf{Dec}(k,c):=(c-k)\bmod 7\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q10" value="B"> <span>The message space is \(\mathcal M=\{0,1\}^3\). The algorithm \(\mathsf{KeyGen}\) chooses \(k\) uniformly from \(\{000,001,010,011\}\). Encryption is defined as \(\mathsf{Enc}(k,m):=m\oplus k\), and decryption as \(\mathsf{Dec}(k,c):=c\oplus k\).</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> The message space is \(\mathcal M=\{0,\ldots,6\}\). The algorithm \(\mathsf{KeyGen}\) chooses a uniformly random key \(k\) from \(\{0,\ldots,6\}\). Encryption is defined as \(\mathsf{Enc}(k,m):=(k+m)\bmod 7\), and decryption as \(\mathsf{Dec}(k,c):=(c-k)\bmod 7\).</p><p><strong>Feedback.</strong> In the modular scheme, each message induces the same uniform distribution on ciphertexts. The restricted key set in the second scheme does not give the same ciphertext distribution for all messages.</p><p class="source">Original Quiz 4, Question 6</p></div></fieldset>
+<!-- Original Quiz 16, Question 3 -->
+<fieldset class="question" data-type="single" data-source="16:3"><legend>Question 11</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let \(G=\langle g\rangle\) be a cyclic group of prime order \(q\). In <strong>ElGamal encryption</strong>, the receiver has secret key \(\mathrm{sk}=a\) and public key \(h=g^a\). A ciphertext encrypting \(m\in G\) has the form \(c=(B,C)=(g^b,m\cdot h^b)\).<p>Which expression correctly recovers \(m\)?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q11" value="A" data-correct> <span>\(C\cdot(B^a)^{-1}\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q11" value="B"> <span>\(C\cdot B^a\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q11" value="C"> <span>\(C\cdot h^{-1}\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q11" value="D"> <span>\(C\cdot B^{-1}\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(C\cdot(B^a)^{-1}\)</p><p><strong>Feedback.</strong> The receiver computes \(B^a=h^b\) with the secret key and divides \(C\) by this factor.</p><p class="source">Original Quiz 16, Question 3</p></div></fieldset>
+<!-- Original Quiz 11, Question 7 -->
+<fieldset class="question" data-type="single" data-source="11:7"><legend>Question 12</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Suppose H : X → {0,1}ⁿ and |X| > 2ⁿ. Which statement must be true?</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q12" value="A"> <span>Finding a collision must be easy.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q12" value="B" data-correct> <span>There exist distinct messages x,y with H(x)=H(y).</span></label>
+<label class="choice"><input type="radio" name="exam-6-q12" value="C"> <span>Every digest has exactly one preimage.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q12" value="D"> <span>H must be injective.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> There exist distinct messages x,y with H(x)=H(y).</p><p><strong>Feedback.</strong> Correct. Since there are more possible inputs than -bit outputs, at least two distinct inputs must map to the same hash value.</p><p class="source">Original Quiz 11, Question 7</p></div></fieldset>
+<!-- Original Quiz 16, Question 5 -->
+<fieldset class="question" data-type="single" data-source="16:5"><legend>Question 13</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Let G = ⟨g⟩ be a cyclic group of prime order q, written multiplicatively. An ElGamal ciphertext encrypting a message m ∈ G under public key h = g<sup>a</sup> has the form (B, C) = (g<sup>b</sup>, m ⋅ h<sup>b</sup>).</p><p>Suppose an adversary A intercepts a ciphertext encrypting m = 4 in a subgroup of ℤ₂₃, and knows that α = 3 also belongs to this subgroup. The adversary replaces (B, C) with (B, 3C mod 23).</p><p>What message will the receiver obtain?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q13" value="A"> <span>4</span></label>
+<label class="choice"><input type="radio" name="exam-6-q13" value="B" data-correct> <span>12</span></label>
+<label class="choice"><input type="radio" name="exam-6-q13" value="C"> <span>7</span></label>
+<label class="choice"><input type="radio" name="exam-6-q13" value="D"> <span>16</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 12</p><p><strong>Feedback.</strong> Correct. Multiplying the second ciphertext component by 3 multiplies the decrypted message by 3.</p><p class="source">Original Quiz 16, Question 5</p></div></fieldset>
+<!-- Original Quiz 8, Question 10 -->
+<fieldset class="question" data-type="single" data-source="8:10"><legend>Question 14</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Every secure PRP is also a secure PRF over the same domain (assuming the domain is large, e.g. 128-bit blocks).</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q14" value="A"> <span>False</span></label>
+<label class="choice"><input type="radio" name="exam-6-q14" value="B" data-correct> <span>True</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> True</p><p><strong>Feedback.</strong> True. By the PRF/PRP switching lemma, an adversary making queries distinguishes a random permutation from a random function with advantage at most . For this stays negligible until approaches , so a secure PRP is also a secure PRF on such a domain.</p><p class="source">Original Quiz 8, Question 10</p></div></fieldset>
+<!-- Original Quiz 18, Question 1 -->
+<fieldset class="question" data-type="single" data-source="18:1"><legend>Question 15</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>RSA-PSS keeps ordinary RSA key generation and the RSA private/public exponentiation. Compared with textbook RSA signing, what does RSA-PSS change?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q15" value="A"> <span>The hash function is replaced by a message authentication code keyed with d.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q15" value="B" data-correct> <span>How the message is encoded: it is first turned into a structured encoded message EM (hash, salt, mask, trailer) and only then raised to the private exponent.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q15" value="C"> <span>The RSA modulus N is replaced by a prime-order subgroup of Z_p^*.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q15" value="D"> <span>The private exponent d is re-randomised for every signature.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> How the message is encoded: it is first turned into a structured encoded message EM (hash, salt, mask, trailer) and only then raised to the private exponent.</p><p><strong>Feedback.</strong> Correct. PSS (Probabilistic Signature Scheme) is RSA signing applied to the EMSA-PSS encoding of the message, not to a bare hash.</p><p class="source">Original Quiz 18, Question 1</p></div></fieldset>
+<!-- Original Quiz 11, Question 2 -->
+<fieldset class="question" data-type="single" data-source="11:2"><legend>Question 16</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let MAC be a secure MAC for messages in Y, and let H : X → Y be collision resistant. Define MAC′(K,m) = MAC(K,H(m)). An adversary queries messages m₁,…,m_q and later outputs a valid forgery (m*,t*). Suppose H(m*) ∉ {H(m₁),…,H(m_q)}.<p>What does this imply?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q16" value="A" data-correct> <span>(H(m*),t*) is a forgery against the underlying MAC on a fresh MAC input.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q16" value="B"> <span>The forgery gives no information about the security of the underlying MAC.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q16" value="C"> <span>The adversary has found a collision in H.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q16" value="D"> <span>The adversary has found a preimage of H.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> (H(m*),t*) is a forgery against the underlying MAC on a fresh MAC input.</p><p><strong>Feedback.</strong> The digest is a fresh input to MAC.</p><p class="source">Original Quiz 11, Question 2</p></div></fieldset>
+<!-- Original Quiz 1, Question 9 -->
+<fieldset class="question" data-type="single" data-source="1:9"><legend>Question 17</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Assertion: A Vigenère cipher whose key is a uniformly random string of letters at least as long as the message cannot be broken by the Kasiski-plus-chi-square attack from this lecture. Reason: With such a key, each key position is used for at most one ciphertext letter, so no substring has enough letters for frequency analysis, and repeated ciphertext fragments no longer arise from key periodicity.</p><p>Choose the option that correctly evaluates the assertion and the reason.</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q17" value="A" data-correct> <span>Both the assertion and the reason are true, and the reason correctly explains the assertion.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q17" value="B"> <span>Both the assertion and the reason are true, but the reason does not explain the assertion.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q17" value="C"> <span>The assertion is true but the reason is false.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q17" value="D"> <span>The assertion is false but the reason is true.</span></label>
+<label class="choice"><input type="radio" name="exam-6-q17" value="E"> <span>Both the assertion and the reason are false.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Both the assertion and the reason are true, and the reason correctly explains the assertion.</p><p><strong>Feedback.</strong> Both true, and the reason is exactly why: slide 48's reduction ('Vigenère is a shift cipher on substrings') collapses to substrings of length 1, and slide 46's repeats depended on periodicity.</p><p class="source">Original Quiz 1, Question 9</p></div></fieldset>
+<!-- Original Quiz 3, Question 2 -->
+<fieldset class="question" data-type="multiple" data-source="3:2"><legend>Question 18</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">The Union Bound is widely used in cryptography to reason about the overall failure probability of a scheme when multiple “bad events” might occur.<p>Consider the following statements. <em>(Select all that apply.)</em></p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-6-q18" value="A" data-correct> <span>The Union Bound gives an <em>upper bound</em> on the probability that at least one of several bad events occurs.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q18" value="B"> <span>The Union Bound holds only if the events \(A_i\) are independent.</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q18" value="C" data-correct> <span>If each of \(n\) events has probability at most \(\varepsilon\), then the probability that any of them occurs is at most \(n\varepsilon\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-6-q18" value="D" data-correct> <span>The Union Bound can overestimate the true probability, but never underestimate it.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> The Union Bound gives an <em>upper bound</em> on the probability that at least one of several bad events occurs.<br>If each of \(n\) events has probability at most \(\varepsilon\), then the probability that any of them occurs is at most \(n\varepsilon\).<br>The Union Bound can overestimate the true probability, but never underestimate it.</p><p><strong>Feedback.</strong> The upper bound is the sum of the individual probabilities, with no independence assumption.</p><p class="source">Original Quiz 3, Question 2</p></div></fieldset>
+<!-- Original Quiz 7, Question 8 -->
+<fieldset class="question" data-type="single" data-source="7:8"><legend>Question 19</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>One key security difference between Salsa20 and RC4 is that Salsa20:</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q19" value="A" data-correct> <span>Is ARX and designed to avoid early keystream biases</span></label>
+<label class="choice"><input type="radio" name="exam-6-q19" value="B"> <span>Requires per-byte key scheduling</span></label>
+<label class="choice"><input type="radio" name="exam-6-q19" value="C"> <span>Demands block chaining</span></label>
+<label class="choice"><input type="radio" name="exam-6-q19" value="D"> <span>Uses S-boxes with known biases</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Is ARX and designed to avoid early keystream biases</p><p><strong>Feedback.</strong> Salsa20 is an ARX design (add–rotate–XOR): each keystream block comes from a fixed core function applied to the key, nonce and a counter, and it was engineered to avoid the early- keystream biases that affect RC4.</p><p class="source">Original Quiz 7, Question 8</p></div></fieldset>
+<!-- Original Quiz 2, Question 4 -->
+<fieldset class="question" data-type="numeric" data-source="2:4"><legend>Question 20</legend><p class="question-type">Numeric · 1 point</p><div class="stem"><p>Early Enigmas used six plugboard cables, each swapping a pair of letters. How many distinct plugboard configurations are there? (Enter a whole number. Hint: count ordered pairs, then remove the orderings that give the same wiring.)</p></div>
+<label for="exam-6-q20">Answer (number)</label><input id="exam-6-q20" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-6-q20" data-answer="100391791500">
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 100391791500</p><p><strong>Feedback.</strong> 26! / (14! · 2⁶ · 6!).</p><p class="source">Original Quiz 2, Question 4</p></div></fieldset>
+<!-- Original Quiz 13, Question 5 -->
+<fieldset class="question" data-type="matching" data-source="13:5"><legend>Question 21</legend><p class="question-type">Matching · 1 point</p><div class="stem">Match each <strong>algebraic structure</strong> to the most accurate description.</div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>A group whose operation is commutative.</li>
+<li>A set with one associative operation, an identity, and inverses for all elements.</li>
+<li>A set with addition and multiplication, where addition forms an abelian group and multiplication is associative and distributive over addition.</li>
+<li>A commutative ring with identity in which every non-zero element has a multiplicative inverse.</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-6-q21-1">Group</label><select id="exam-6-q21-1" name="exam-6-q21-1" class="form-control input-sm" data-answer="B"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-6-q21-2">Abelian group</label><select id="exam-6-q21-2" name="exam-6-q21-2" class="form-control input-sm" data-answer="A"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-6-q21-3">Ring</label><select id="exam-6-q21-3" name="exam-6-q21-3" class="form-control input-sm" data-answer="C"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-6-q21-4">Field</label><select id="exam-6-q21-4" name="exam-6-q21-4" class="form-control input-sm" data-answer="D"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> B, A, C, D</p><p><strong>Feedback.</strong> A group has one operation. An abelian group adds commutativity. Rings have two operations. Every nonzero element of a field is invertible under multiplication.</p><p class="source">Original Quiz 13, Question 5</p></div></fieldset>
+<!-- Original Quiz 9, Question 6 -->
+<fieldset class="question" data-type="single" data-source="9:6"><legend>Question 22</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let \(y_1:=E(k,IV)\) be the first <strong>OFB</strong> pad block. How is the next pad block \(y_2\) generated?</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q22" value="A"> <span>\(y_2:=y_1\oplus m[1]\).</span></label>
+<label class="choice"><input type="radio" name="exam-6-q22" value="B"> <span>\(y_2:=E(k,m[1])\).</span></label>
+<label class="choice"><input type="radio" name="exam-6-q22" value="C"> <span>\(y_2:=E(k,c[1])\).</span></label>
+<label class="choice"><input type="radio" name="exam-6-q22" value="D" data-correct> <span>\(y_2:=E(k,y_1)\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(y_2:=E(k,y_1)\)</p><p><strong>Feedback.</strong> OFB feeds the previous block-cipher output into the next block-cipher call.</p><p class="source">Original Quiz 9, Question 6</p></div></fieldset>
+<!-- Original Quiz 10, Question 9 -->
+<fieldset class="question" data-type="single" data-source="10:9"><legend>Question 23</legend><p class="question-type">Multiple choice · 1 point</p><p class="reconstructed">Reconstructed from the original quiz</p><div class="stem">Suppose ordinary CBC-MAC is used under the same key for messages of different block lengths. An adversary obtains t₁ = MAC(K,m₁) and t₂ = MAC(K,m₂) for two one-block messages.<p>Which fresh two-block message has valid tag t₂?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q23" value="A" data-correct> <span>m₁ ∥ (m₂ ⊕ t₁)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q23" value="B"> <span>m₂ ∥ (m₁ ⊕ t₂)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q23" value="C"> <span>m₁ ∥ m₂</span></label>
+<label class="choice"><input type="radio" name="exam-6-q23" value="D"> <span>t₁ ∥ t₂</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> m₁ ∥ (m₂ ⊕ t₁)</p><p><strong>Feedback.</strong> The next PRF input is t₁ ⊕ (m₂ ⊕ t₁) = m₂.</p><p class="source">The setup matches the PDF. The exam replaces two distractors.</p><p class="source">Original Quiz 10, Question 9</p></div></fieldset>
+<!-- Original Quiz 3, Question 9 -->
+<fieldset class="question" data-type="single" data-source="3:9"><legend>Question 24</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let \(r_1,r_2,r_3\in U\) be independent uniformly distributed random variables, where \(|U|=N\geq 3\).<p>What is the probability that <strong>at least two</strong> of \(r_1,r_2,r_3\) are equal?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q24" value="A"> <span>\(1-1/N^3\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q24" value="B" data-correct> <span>\(1-(1-1/N)(1-2/N)\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q24" value="C"> <span>\(3/N\)</span></label>
+<label class="choice"><input type="radio" name="exam-6-q24" value="D"> <span>\((1-1/N)(1-2/N)\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(1-(1-1/N)(1-2/N)\)</p><p><strong>Feedback.</strong> All three are distinct with probability \((1-1/N)(1-2/N)\). Take the complement.</p><p class="source">Original Quiz 3, Question 9</p></div></fieldset>
+<!-- Original Quiz 13, Question 4 -->
+<fieldset class="question" data-type="truefalse" data-source="13:4"><legend>Question 25</legend><p class="question-type">True or False · 1 point</p><div class="stem">An element \(a\in\mathbb Z_N\) has a multiplicative inverse modulo \(N\) if and only if \(\gcd(a,N)=1\).</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-6-q25" value="A" data-correct> <span>True</span></label>
+<label class="choice"><input type="radio" name="exam-6-q25" value="B"> <span>False</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> True</p><p><strong>Feedback.</strong> Bézout’s identity gives an inverse exactly when \(a\) and \(N\) are coprime.</p><p class="source">Original Quiz 13, Question 4</p></div></fieldset><div class="quiz-actions"><button type="submit" class="btn btn-primary">Submit exam</button><button type="reset" class="btn btn-default" hidden>Try again</button></div></form></section></main><script>
+const form=document.querySelector('form'), questions=[...form.querySelectorAll('.question')], result=form.querySelector('.quiz-result'), submit=form.querySelector('[type=submit]'), reset=form.querySelector('[type=reset]'), prog=document.querySelector('progress'), progText=document.querySelector('#progress-text');
+function answered(q){let controls=[...q.querySelectorAll('input, select')];return ['single','multiple','truefalse'].includes(q.dataset.type)?controls.some(x=>x.checked):controls.every(x=>x.value.trim()!=='')}
+function update(){let a=questions.filter(answered).length;prog.value=a;progText.textContent=a+' / '+questions.length+' answered'}
+form.addEventListener('input',update);form.addEventListener('change',update);
+form.addEventListener('submit',e=>{e.preventDefault();if(submit.disabled)return;let total=0;for(const q of questions){let controls=[...q.querySelectorAll('input, select')], type=q.dataset.type,s=0;
+if(['single','multiple','truefalse'].includes(type)){let correct=controls.filter(x=>x.hasAttribute('data-correct'));let good=correct.filter(x=>x.checked).length,bad=controls.filter(x=>x.checked&&!x.hasAttribute('data-correct')).length;s=Math.max(0,(good-bad)/correct.length);for(const c of controls){if(c.hasAttribute('data-correct'))c.closest('label').classList.add('correct');else if(c.checked)c.closest('label').classList.add('incorrect')}}
+else if(type==='text'){let c=controls[0];const norm=x=>x.trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!]+$/,'');s=Number(norm(c.value)===norm(c.dataset.answer));c.classList.add(s?'right':'wrong')}
+else if(type==='numeric'){let c=controls[0];s=c.value.trim()!==''&&Number(c.value)===Number(c.dataset.answer)?1:0;c.classList.add(s?'right':'wrong')}
+else{let good=controls.filter(c=>c.value===c.dataset.answer).length;s=type==='ordering'?Number(good===controls.length):good/controls.length;for(const c of controls)c.classList.add(c.value===c.dataset.answer?'right':'wrong')}
+total+=s;q.dataset.score=String(s);q.querySelector('.question-score').textContent=(s===1?'Correct':s===0?'Incorrect':'Partially correct')+' — '+Number(s.toFixed(3))+' / 1 point';q.querySelector('.question-feedback').hidden=false;for(const c of controls)c.disabled=true}
+result.textContent='Score: '+Number(total.toFixed(3))+' / 25 points ('+Number((total/25*100).toFixed(2))+'%)';result.hidden=false;submit.disabled=true;reset.hidden=false;result.focus();result.scrollIntoView({behavior:'smooth',block:'start'})});
+form.addEventListener('reset',()=>{for(const q of questions){delete q.dataset.score;q.querySelector('.question-feedback').hidden=true;for(const c of q.querySelectorAll('input, select')){c.disabled=false;c.classList.remove('right','wrong')}for(const label of q.querySelectorAll('.choice'))label.classList.remove('correct','incorrect')}result.hidden=true;submit.disabled=false;reset.hidden=true;setTimeout(update,0);window.scrollTo({top:0,behavior:'smooth'})});
+const fs=document.querySelector('.quiz-fullscreen');fs.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){fs.textContent='Full screen unavailable'}});document.addEventListener('fullscreenchange',()=>{fs.textContent=document.fullscreenElement?'Exit full screen':'Full screen'});update();
+</script></body></html>

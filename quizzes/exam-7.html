@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exam 7 | Exam Prep</title><style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#20242a;background:#f5f6f8;line-height:1.55;--blue:#2459a6;--border:#d9dce2}
+*{box-sizing:border-box}body{margin:0}.container{max-width:920px;margin:auto;padding:28px 24px 55px}.quiz-panel{background:white;border:1px solid var(--border);border-radius:12px;padding:28px 36px}.quiz-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:12px}h2{font-size:30px;line-height:1.15;margin:10px 0 0}.quiz-meta{color:#525965;margin-top:7px}.quiz-status{display:flex;align-items:center;gap:14px;color:#525965;font-size:14px;margin:0 0 20px}.quiz-status progress{flex:1;height:8px;accent-color:var(--blue)}fieldset{min-width:0;margin:28px 0;padding:18px 0 24px;border:0;border-bottom:1px solid var(--border)}legend{font-weight:700;font-size:21px;padding:0}.question-type{color:#5d6470;font-size:13px;margin:0 0 14px}.stem{font-size:16px;margin:0 0 13px}.stem p,.stem ol,.stem ul{margin:12px 0}.equation{text-align:center;font-family:Georgia,serif;font-size:18px}.overarrow{display:inline-block;position:relative}.overarrow sup{position:absolute;top:-.75em;left:.15em;font-size:70%}.choices{display:grid;gap:7px}.choice{padding:10px 12px;border:1px solid var(--border);border-radius:7px;display:flex;gap:10px;align-items:baseline;cursor:pointer}.choice:hover{background:#f1f5fb}.choice:has(input:checked){background:#edf3fe;border-color:#7da2d7}.choice input{flex-shrink:0;accent-color:var(--blue);margin:0;transform:translateY(1px)}.form-control{font:inherit;padding:8px;border:1px solid #aeb6c2;border-radius:6px;background:white;color:inherit}.numeric-answer{display:block;width:220px;margin-top:8px}.matching-prompts li{padding:5px}.matching-prompts li label{display:inline-block;min-width:210px;margin-right:12px}.matching-prompts select{min-width:110px}.answer-bank li{padding:4px 0}.quiz-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{font:inherit;cursor:pointer;padding:9px 17px;border:1px solid #bcc3ce;border-radius:7px;background:white;color:#20242a}.btn-primary{background:var(--blue);color:white;border-color:var(--blue);font-weight:600}.btn-sm{font-size:14px;padding:6px 12px}.btn:disabled{opacity:.55;cursor:default}.quiz-result{padding:16px 18px;border:1px solid #93a9cf;background:#edf3fe;border-radius:8px;scroll-margin-top:20px}.question-feedback{margin-top:14px;border-radius:7px;padding:12px 16px;background:#f3f5f8;border:1px solid var(--border)}.question-feedback p{margin:5px 0}.question-score{font-weight:700}.source{font-size:12px;color:#646d7a}.choice.correct{border-color:#369158;background:#e9f7ed}.choice.incorrect{border-color:#bd5151;background:#feeeee}.right{outline:2px solid #369158}.wrong{outline:2px solid #bd5151}.question[data-score="1"] .question-score{color:#18713e}.question[data-score="0"] .question-score{color:#a32d2d}[hidden]{display:none!important}:focus-visible{outline:3px solid #2b68bc;outline-offset:2px}sup,sub{line-height:0}@media(max-width:600px){.container{padding:8px}.quiz-panel{padding:20px 16px}.matching-prompts li label{min-width:0;display:block}.choice{padding:10px}.quiz-status{gap:8px}}@media print{.quiz-toolbar,.quiz-actions,.quiz-status{display:none}.container,.quiz-panel{padding:0;border:0;background:white}.question{break-inside:avoid}}
+
+.cloze-select{display:inline-block;max-width:100%;width:auto;margin:4px 2px}.text-answer{display:block;width:100%;max-width:650px;margin-top:8px}.reconstructed{font-size:12px;color:#676c75;margin:0 0 10px}.source-note{font-size:13px;color:#525965}.stem div{line-height:2.8}</style><script defer src="../vendor/mathjax/tex-chtml-full.js"></script></head><body><main class="container standalone-quiz"><section class="quiz-panel" data-quiz="exam-7" aria-labelledby="exam-7-title"><div class="quiz-toolbar"><a class="back-link" href="../index.html#cryptography/exam">← All exams</a><button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button></div><h2 id="exam-7-title" tabindex="-1">Exam 7</h2><p class="quiz-meta">25 questions · 25 points</p><p class="source-note">Each question identifies its source quiz. Questions marked “Reconstructed” may differ from the original.</p><div class="quiz-status"><progress value="0" max="25" aria-label="Questions answered"></progress><span id="progress-text">0 / 25 answered</span></div><form autocomplete="off"><p class="quiz-result" role="status" tabindex="-1" hidden></p><!-- Original Quiz 8, Question 3 -->
+<fieldset class="question" data-type="multiple" data-source="8:3"><legend>Question 1</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-7-q1" value="A" data-correct> <span>Feistel networks provide a general way of constructing invertible functions from round functions that need not themselves be invertible.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q1" value="B"> <span>AES is itself a Feistel network.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q1" value="C" data-correct> <span>DES is based on a Feistel network.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q1" value="D" data-correct> <span>AES is based on a substitution-permutation network.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Feistel networks provide a general way of constructing invertible functions from round functions that need not themselves be invertible.; DES is based on a Feistel network.; AES is based on a substitution-permutation network.</p><p><strong>Feedback.</strong> “AES is itself a Feistel network” is false. AES is a substitution–permutation network: every round transforms the entire state through layers that are each individually invertible, rather than splitting the block into halves and using the Feistel swap. The three correct statements are that DES is a Feistel network, that AES is a substitution– permutation network, and that Feistel builds invertible constructions from arbitrary round functions, since inversion only evaluates forwards.</p><p class="source">Original Quiz 8, Question 3</p></div></fieldset>
+<!-- Original Quiz 14, Question 8 -->
+<fieldset class="question" data-type="numeric" data-source="14:8"><legend>Question 2</legend><p class="question-type">Numeric · 1 point</p><div class="stem">Consider the Merkle puzzles key-exchange protocol, in which Alice generates n puzzles and sends them to Bob. Bob randomly selects and solves one puzzle, obtaining a shared secret key.<p>For this question, assume the following computational costs:</p><p>Alice generates n puzzles, requiring O(n) work. Bob solves one puzzle, requiring O(n) work. An eavesdropper attempting to recover the shared key requires O(n²) work.</p><p>Suppose n = 2¹⁸.</p><p>If the eavesdropper's work scales as 2ˣ, what is the exponent x? Give your answer as an integer.</p></div>
+<label for="exam-7-q2">Answer (number)</label><input id="exam-7-q2" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-7-q2" data-answer="36">
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 36</p><p><strong>Feedback.</strong> (2¹⁸)² = 2³⁶.</p><p class="source">Original Quiz 14, Question 8</p></div></fieldset>
+<!-- Original Quiz 10, Question 5 -->
+<fieldset class="question" data-type="single" data-source="10:5"><legend>Question 3</legend><p class="question-type">Multiple choice · 1 point</p><p class="reconstructed">Reconstructed from the original quiz</p><div class="stem">Suppose CBC-MAC is used directly as a MAC. The adversary queries a one-block message m and receives t.<p>Which fresh two-block message has the same tag t?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q3" value="A" data-correct> <span>m ∥ (m ⊕ t)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q3" value="B"> <span>m ∥ m</span></label>
+<label class="choice"><input type="radio" name="exam-7-q3" value="C"> <span>m ∥ t</span></label>
+<label class="choice"><input type="radio" name="exam-7-q3" value="D"> <span>t ∥ m</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> m ∥ (m ⊕ t)</p><p><strong>Feedback.</strong> The second CBC-MAC input is t ⊕ (m ⊕ t) = m, yielding t again.</p><p class="source">The exam shortens the setup and changes one distractor.</p><p class="source">Original Quiz 10, Question 5</p></div></fieldset>
+<!-- Original Quiz 6, Question 3 -->
+<fieldset class="question" data-type="single" data-source="6:3"><legend>Question 4</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let F : {0, 1}<sup>λ</sup> × {0, 1}<sup>n</sup> → {0, 1}<sup>ℓ</sup> be a secure PRF, and let m ∈ {0, 1}<sup>n</sup> be a fixed public string.<p>Define F<sub>k</sub><sup>m</sup> : {0, 1}<sup>n</sup> → {0, 1}<sup>ℓ</sup> by F<sub>k</sub><sup>m</sup>(x) := F<sub>k</sub>(x) ⊕ F<sub>k</sub>(m).</p><p>Which statement is correct?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q4" value="A"> <span>F<sup>m</sup> is a secure PRF because it is the XOR of two pseudorandom values.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q4" value="B" data-correct> <span>F<sup>m</sup> is not a secure PRF because F<sub>k</sub><sup>m</sup>(m) = 0<sup>ℓ</sup> for every key k.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q4" value="C"> <span>F<sup>m</sup> is secure only when m is chosen uniformly.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q4" value="D"> <span>F<sup>m</sup> is not well-defined because F<sub>k</sub>(x) and F<sub>k</sub>(m) use the same key.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> F<sup>m</sup> is not a secure PRF because F<sub>k</sub><sup>m</sup>(m) = 0<sup>ℓ</sup> for every key k.</p><p><strong>Feedback.</strong> Not quite. To break a candidate PRF, look for an input on which it behaves predictably rather than checking whether individual outputs look random. The query x = m gives m F k (m) = F k(m) ⊕ F k(m) = 0 ℓ for every key, while a random function returns 0 ℓ with probability only 2 − ℓ, so one query suffices. The function is perfectly well defined, and since m is public the attack works however m was chosen.</p><p class="source">Original Quiz 6, Question 3</p></div></fieldset>
+<!-- Original Quiz 12, Question 7 -->
+<fieldset class="question" data-type="matching" data-source="12:7"><legend>Question 5</legend><p class="question-type">Matching · 1 point</p><div class="stem">Match each construction to its corresponding description. Assume independent encryption and MAC keys K_E, K_M.</div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>Encrypt the message, then authenticate the ciphertext.</li>
+<li>Encrypt the concatenation of the message and its MAC tag.</li>
+<li>Transmit an encryption of the message together with a MAC of the plaintext.</li>
+<li>Encrypt the concatenation of the message and its public hash.</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-7-q5-1">Hash-then-Encrypt</label><select id="exam-7-q5-1" name="exam-7-q5-1" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q5-2">MAC-and-Encrypt</label><select id="exam-7-q5-2" name="exam-7-q5-2" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q5-3">Encrypt-then-MAC</label><select id="exam-7-q5-3" name="exam-7-q5-3" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q5-4">MAC-then-Encrypt</label><select id="exam-7-q5-4" name="exam-7-q5-4" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → D · 2 → C · 3 → A · 4 → B</p><p><strong>Feedback.</strong> Identify whether the MAC or hash is applied to the plaintext or ciphertext, and whether it is encrypted or transmitted separately.</p><p class="source">Original Quiz 12, Question 7</p></div></fieldset>
+<!-- Original Quiz 15, Question 1 -->
+<fieldset class="question" data-type="matching" data-source="15:1"><legend>Question 6</legend><p class="question-type">Matching · 1 point</p><div class="stem">A <strong>public-key encryption scheme</strong> consists of three algorithms \(\Pi=(\mathsf{KeyGen},\mathsf{Enc},\mathsf{Dec})\).<p>Match each algorithm or property to its correct description.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>Uses the secret key and a ciphertext to recover a plaintext.</li>
+<li>Generates a public/secret key pair using the security parameter.</li>
+<li>Uses the public key and a plaintext to generate a ciphertext.</li>
+<li>Requires decryption of an honestly generated ciphertext to recover the original message.</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-7-q6-1">\(\mathsf{KeyGen}(1^{\lambda})\)</label><select id="exam-7-q6-1" name="exam-7-q6-1" class="form-control input-sm" data-answer="B"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q6-2">\(\mathsf{Dec}(sk,c)\)</label><select id="exam-7-q6-2" name="exam-7-q6-2" class="form-control input-sm" data-answer="A"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q6-3">\(\mathsf{Enc}(pk,m)\)</label><select id="exam-7-q6-3" name="exam-7-q6-3" class="form-control input-sm" data-answer="C"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q6-4">Correctness</label><select id="exam-7-q6-4" name="exam-7-q6-4" class="form-control input-sm" data-answer="D"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> B, A, C, D</p><p><strong>Feedback.</strong> Key generation creates the keys, encryption uses the public key, and decryption uses the secret key. Correctness describes what happens when the algorithms are used honestly.</p><p class="source">Original Quiz 15, Question 1</p></div></fieldset>
+<!-- Original Quiz 5, Question 2 -->
+<fieldset class="question" data-type="multiple" data-source="5:2"><legend>Question 7</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Let G : {0, 1}<sup>n</sup> → {0, 1}<sup>ℓ(n)</sup> be a pseudorandom generator, where ℓ(n) > n. For each of the following constructions, select all cases where G′ is also a secure pseudorandom generator.</div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-7-q7" value="A"> <span>G′(k) := G(k) ∥ G(k).</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q7" value="B" data-correct> <span>G′(k) := G(k ⊕ 1<sup>n</sup>).</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q7" value="C"> <span>G′(k) := G(k) ∥ 0.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q7" value="D" data-correct> <span>G′(k) := G(k) ⊕ 1<sup>ℓ(n)</sup>.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> G′(k) := G(k ⊕ 1<sup>n</sup>).; G′(k) := G(k) ⊕ 1<sup>ℓ(n)</sup>.</p><p><strong>Feedback.</strong> Both compose G with a bijection, which preserves uniformity. k ↦ k ⊕ 1 n is a bijection on {0, 1} n, so the seed stays uniform and G ′ (k) := G(k ⊕ 1 n) has exactly the output distribution of G. y ↦ y ⊕ 1 ℓ ( n ) is a bijection on {0, 1} ℓ ( n ) , so any distinguisher for G ′ (k) := G(k) ⊕ 1 ℓ ( n ) gives one for G by XORing its input with 1 ℓ ( n ) .</p><p class="source">Original Quiz 5, Question 2</p></div></fieldset>
+<!-- Original Quiz 12, Question 4 -->
+<fieldset class="question" data-type="single" data-source="12:4"><legend>Question 8</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">In the <strong>IND-CCA experiment</strong>, an adversary \(\mathcal A\) receives \(c^*=\mathsf{Enc}(K,m_b)\), where \(b\) is chosen uniformly from \(\{0,1\}\).<p>Which restriction applies to its decryption queries after receiving \(c^*\)?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q8" value="A"> <span>The challenge ciphertext may be decrypted once.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q8" value="B" data-correct> <span>Any ciphertext \(c\neq c^*\) may be submitted for decryption.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q8" value="C"> <span>No decryption queries are permitted after the challenge.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q8" value="D"> <span>Only ciphertexts previously returned by the encryption oracle can be decrypted.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Any ciphertext \(c\neq c^*\) may be submitted for decryption.</p><p><strong>Feedback.</strong> The experiment excludes the challenge ciphertext from decryption queries.</p><p class="source">Original Quiz 12, Question 4</p></div></fieldset>
+<!-- Original Quiz 8, Question 2 -->
+<fieldset class="question" data-type="numeric" data-source="8:2"><legend>Question 9</legend><p class="question-type">Numeric · 1 point</p><div class="stem">Let X be a set with |X| = 5. How many different permutations from X to X exist?</div>
+<label for="exam-7-q9">Answer (number)</label><input id="exam-7-q9" class="form-control numeric-answer" type="number" inputmode="decimal" step="any" name="exam-7-q9" data-answer="120">
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 120</p><p><strong>Feedback.</strong> 5! = 120.</p><p class="source">Original Quiz 8, Question 2</p></div></fieldset>
+<!-- Original Quiz 17, Question 10 -->
+<fieldset class="question" data-type="ordering" data-source="17:10" data-ordering><legend>Question 10</legend><p class="question-type">Ordering · 1 point</p><div class="stem">A software vendor uses a digital signature scheme to authenticate software updates. Assume the clients initially receive the vendor's verification key through an authenticated channel.<p>Arrange the following operations in the correct order.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>The vendor signs a software update m using σ ← Sign(sk, m).</li>
+<li>The vendor distributes the pair (m, σ).</li>
+<li>The vendor generates (vk, sk) ← Gen(1<sup>λ</sup>).</li>
+<li>The verification key vk is authenticated and distributed to the clients.</li>
+<li>The client verifies the signature using vk and installs the update only if verification succeeds.</li>
+</ol>
+<p>Choose each letter once, in order.</p><ol class="matching-prompts">
+<li><label for="exam-7-q10-1">Step 1</label><select id="exam-7-q10-1" name="exam-7-q10-1" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+</select></li>
+<li><label for="exam-7-q10-2">Step 2</label><select id="exam-7-q10-2" name="exam-7-q10-2" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+</select></li>
+<li><label for="exam-7-q10-3">Step 3</label><select id="exam-7-q10-3" name="exam-7-q10-3" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+</select></li>
+<li><label for="exam-7-q10-4">Step 4</label><select id="exam-7-q10-4" name="exam-7-q10-4" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+</select></li>
+<li><label for="exam-7-q10-5">Step 5</label><select id="exam-7-q10-5" name="exam-7-q10-5" class="form-control input-sm" data-answer="E"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → C · 2 → D · 3 → A · 4 → B · 5 → E</p><p><strong>Feedback.</strong> The clients must obtain an authenticated verification key before relying on signatures. The update must be signed before it is distributed and verified.</p><p class="source">Original Quiz 17, Question 10</p></div></fieldset>
+<!-- Original Quiz 3, Question 8 -->
+<fieldset class="question" data-type="single" data-source="3:8"><legend>Question 11</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">A smart card contains a secret bit \(\mathsf{Key}[0]\in\{0,1\}\). Assume \(\Pr[\mathsf{Key}[0]=1]=0.3\) and \(\Pr[\mathsf{Key}[0]=0]=0.7\).<br>For one execution of the card, let \(\mathsf{HighPower}\) denote the event that a high-power reading is observed.<p>Suppose \(\Pr[\mathsf{HighPower}\mid\mathsf{Key}[0]=1]=0.6\) and \(\Pr[\mathsf{HighPower}\mid\mathsf{Key}[0]=0]=0.2\). A high-power reading is observed.</p><p>What is \(\Pr[\mathsf{Key}[0]=1\mid\mathsf{HighPower}]\)?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q11" value="A"> <span>\(3/10\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q11" value="B" data-correct> <span>\(9/16\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q11" value="C"> <span>\(1/2\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q11" value="D"> <span>\(3/5\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(9/16\)</p><p><strong>Feedback.</strong> Bayes’ rule gives \(\frac{0.6\cdot 0.3}{0.6\cdot 0.3+0.2\cdot 0.7}=\frac{9}{16}\).</p><p class="source">Original Quiz 3, Question 8</p></div></fieldset>
+<!-- Original Quiz 7, Question 3 -->
+<fieldset class="question" data-type="single" data-source="7:3"><legend>Question 12</legend><p class="question-type">Multiple choice · 1 point</p><p class="reconstructed">Reconstructed from the original quiz</p><div class="stem">Suppose a stream cipher has the following weakness: the probability that its second output byte equals 0 differs detectably from the probability for a uniformly random byte. Which attack best exploits this weakness?</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q12" value="A"> <span>A distinguisher ignores the output completely.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q12" value="B"> <span>An attacker checks whether the key is all zeroes.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q12" value="C" data-correct> <span>A distinguisher checks whether the second output byte is 0</span></label>
+<label class="choice"><input type="radio" name="exam-7-q12" value="D"> <span>An attacker changes the ciphertext length.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> A distinguisher checks whether the second output byte is 0</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">The exam omits a numerical baseline from the PDF prompt.</p><p class="source">Original Quiz 7, Question 3</p></div></fieldset>
+<!-- Original Quiz 18, Question 8 -->
+<fieldset class="question" data-type="ordering" data-source="18:8" data-ordering><legend>Question 13</legend><p class="question-type">Ordering · 1 point</p><div class="stem">Arrange the steps of DSA verification of a signature \((r,s)\) on a message with hash h (taken modulo q) in the correct order.</div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>Compute \(w=s^{-1}\bmod q\).</li>
+<li>Compute \(a=hw\bmod q\) and \(b=rw\bmod q\).</li>
+<li>Compute \(v=(g^a y^b\bmod p)\bmod q\).</li>
+<li>Check that \(1\leq r\leq q-1\) and \(1\leq s\leq q-1\).</li>
+<li>Accept if and only if \(v=r\).</li>
+</ol>
+<p>Choose each letter once, in order.</p><ol class="matching-prompts">
+<li><label for="exam-7-q13-1">Step 1</label><select id="exam-7-q13-1" name="exam-7-q13-1" class="form-control input-sm" data-answer="D"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></li>
+<li><label for="exam-7-q13-2">Step 2</label><select id="exam-7-q13-2" name="exam-7-q13-2" class="form-control input-sm" data-answer="A"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></li>
+<li><label for="exam-7-q13-3">Step 3</label><select id="exam-7-q13-3" name="exam-7-q13-3" class="form-control input-sm" data-answer="B"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></li>
+<li><label for="exam-7-q13-4">Step 4</label><select id="exam-7-q13-4" name="exam-7-q13-4" class="form-control input-sm" data-answer="C"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></li>
+<li><label for="exam-7-q13-5">Step 5</label><select id="exam-7-q13-5" name="exam-7-q13-5" class="form-control input-sm" data-answer="E"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> D, A, B, C, E</p><p><strong>Feedback.</strong> Check the input range first, then compute the inverse, the exponents, and the verification value before comparing it with \(r\).</p><p class="source">Original Quiz 18, Question 8</p></div></fieldset>
+<!-- Original Quiz 11, Question 9 -->
+<fieldset class="question" data-type="matching" data-source="11:9"><legend>Question 14</legend><p class="question-type">Matching · 1 point</p><div class="stem">Match each property of hash functions with its appropriate definition.</div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>Given an input message of arbitrary size the output size of H is fixed.</li>
+<li>Given only the hash output y it is computationally infeasible to find any message x′ such that H(x′) = y.</li>
+<li>It is computationally infeasible to find any pair of messages (x,y) such that x ≠ y and H(x) = H(y).</li>
+<li>Given a message it is computationally infeasible to find a message y ≠ x such that H(x)=H(y).</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-7-q14-1">Collision-resistance (or strong collision resistance).</label><select id="exam-7-q14-1" name="exam-7-q14-1" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q14-2">Second pre-image resistance (or weak collision-resistance).</label><select id="exam-7-q14-2" name="exam-7-q14-2" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q14-3">Pre-image resistance (or one-wayness).</label><select id="exam-7-q14-3" name="exam-7-q14-3" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q14-4">Compressing.</label><select id="exam-7-q14-4" name="exam-7-q14-4" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → C · 2 → D · 3 → B · 4 → A</p><p><strong>Feedback.</strong> Collision resistance (any pair) is the strongest; second-preimage fixes one message; preimage fixes the output; compressing is a syntactic property.</p><p class="source">Original Quiz 11, Question 9</p></div></fieldset>
+<!-- Original Quiz 13, Question 8 -->
+<fieldset class="question" data-type="single" data-source="13:8"><legend>Question 15</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">Let \(p=7\) and \(q=11\), which are distinct primes. According to the <strong>Chinese Remainder Theorem</strong>, an integer modulo \(77\) is uniquely determined by its residues modulo \(7\) and modulo \(11\).<p>Which integer \(x\in\{0,\ldots,76\}\) satisfies \(x\equiv 5\pmod 7\) and \(x\equiv 2\pmod{11}\)?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q15" value="A"> <span>\(35\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q15" value="B"> <span>\(46\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q15" value="C"> <span>\(57\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q15" value="D" data-correct> <span>\(68\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(68\)</p><p><strong>Feedback.</strong> \(68=9\cdot7+5=6\cdot11+2\), so it has both required residues.</p><p class="source">Original Quiz 13, Question 8</p></div></fieldset>
+<!-- Original Quiz 9, Question 4 -->
+<fieldset class="question" data-type="single" data-source="9:4"><legend>Question 16</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>What is the purpose of a block-cipher mode of operation?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q16" value="A" data-correct> <span>To use a block cipher to encrypt messages consisting of multiple blocks.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q16" value="B"> <span>To increase the block size of the underlying block cipher.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q16" value="C"> <span>To generate a new secret key for each plaintext block.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q16" value="D"> <span>To make the block cipher itself randomized.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> To use a block cipher to encrypt messages consisting of multiple blocks.</p><p><strong>Feedback.</strong> Correct. A mode of operation specifies how a block cipher can be used to encrypt messages consisting of multiple blocks.</p><p class="source">Original Quiz 9, Question 4</p></div></fieldset>
+<!-- Original Quiz 6, Question 8 -->
+<fieldset class="question" data-type="single" data-source="6:8"><legend>Question 17</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Let G : K → K² be a secure length-doubling PRG, and write its two halves as G(k)[0] and G(k)[1]. Suppose we attempt to define a function on n-bit inputs by H(k, x₀x₁…xₙ₋₁) := G(k)[x₀]; that is, H uses only the first input bit and ignores the remaining n − 1 bits. Why is H not a secure PRF when n ≥ 2?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q17" value="A"> <span>Its output is too long.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q17" value="B"> <span>Its output is deterministic.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q17" value="C" data-correct> <span>Two distinct inputs with the same first bit always receive exactly the same output, while a truly random function gives equal outputs on two distinct inputs only with probability 2<sup>−λ</sup>.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q17" value="D"> <span>A PRF cannot be constructed from a PRG.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Two distinct inputs with the same first bit always receive exactly the same output, while a truly random function gives equal outputs on two distinct inputs only with probability 2<sup>−λ</sup>.</p><p><strong>Feedback.</strong> Correct. H reads only x 0 and ignores the remaining n − 1 bits, so any two distinct inputs sharing a first bit collide, e.g. H(k, 0 n) = H(k, 01 n − 1) = G(k)[0]. A truly random function f : {0, 1} n → K agrees on a fixed pair of distinct inputs only with probability 1 / | K | , so two queries distinguish H from random with advantage essentially 1. This is precisely why the construction has to be extended so that every input bit is consumed.</p><p class="source">Original Quiz 6, Question 8</p></div></fieldset>
+<!-- Original Quiz 19, Question 2 -->
+<fieldset class="question" data-type="ordering" data-source="19:2" data-ordering><legend>Question 18</legend><p class="question-type">Ordering · 1 point</p><div class="stem">Consider an <strong>identification scheme</strong> \((\mathrm{Gen},P_1,P_2,V)\). The prover knows the secret key \(\mathrm{sk}\), and the verifier knows the public key \(\mathrm{pk}\).<p>Arrange the following operations in the correct order.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>The verifier samples \(r\xleftarrow{\$}\Omega_{\mathrm{pk}}\) and sends \(r\).</li>
+<li>The prover computes \((I,\mathrm{st})\leftarrow P_1(\mathrm{sk})\) and sends \(I\).</li>
+<li>The verifier checks whether \(V(\mathrm{pk},r,s)=I\).</li>
+<li>The prover computes \(s\leftarrow P_2(\mathrm{sk},\mathrm{st},r)\) and sends \(s\).</li>
+</ol>
+<p>Choose each letter once, in order.</p><ol class="matching-prompts">
+<li><label for="exam-7-q18-1">Step 1</label><select id="exam-7-q18-1" name="exam-7-q18-1" class="form-control input-sm" data-answer="B"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q18-2">Step 2</label><select id="exam-7-q18-2" name="exam-7-q18-2" class="form-control input-sm" data-answer="A"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q18-3">Step 3</label><select id="exam-7-q18-3" name="exam-7-q18-3" class="form-control input-sm" data-answer="D"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-7-q18-4">Step 4</label><select id="exam-7-q18-4" name="exam-7-q18-4" class="form-control input-sm" data-answer="C"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> B, A, D, C</p><p><strong>Feedback.</strong> The prover first commits. The verifier sends its challenge, the prover responds, and the verifier checks the response.</p><p class="source">Original Quiz 19, Question 2</p></div></fieldset>
+<!-- Original Quiz 2, Question 2 --><fieldset class="question" data-type="cloze" data-source="2:2"><legend>Question 19</legend><p class="question-type">Fill in the Blank · 1 point</p><p class="reconstructed">Original wording and word bank with dropdowns</p><div class="stem"><div>In Enigma, a <select class="form-control cloze-select" aria-label="Blank 1" data-answer="crib" name="exam-7-q19-1"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> is a <select class="form-control cloze-select" aria-label="Blank 2" data-answer="plaintext fragment" name="exam-7-q19-2"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> aligned to <select class="form-control cloze-select" aria-label="Blank 3" data-answer="a position in" name="exam-7-q19-3"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> the <select class="form-control cloze-select" aria-label="Blank 4" data-answer="ciphertext" name="exam-7-q19-4"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> with <select class="form-control cloze-select" aria-label="Blank 5" data-answer="no plaintext letter" name="exam-7-q19-5"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> the same as its <select class="form-control cloze-select" aria-label="Blank 6" data-answer="corresponding ciphertext letter" name="exam-7-q19-6"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> and with a <select class="form-control cloze-select" aria-label="Blank 7" data-answer="cycle" name="exam-7-q19-7"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> of <select class="form-control cloze-select" aria-label="Blank 8" data-answer="plaintext/ciphertext" name="exam-7-q19-8"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> pairs in which the <select class="form-control cloze-select" aria-label="Blank 9" data-answer="ciphertext letter" name="exam-7-q19-9"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> of a <select class="form-control cloze-select" aria-label="Blank 10" data-answer="cycle member" name="exam-7-q19-10"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> equals the <select class="form-control cloze-select" aria-label="Blank 11" data-answer="plaintext letter" name="exam-7-q19-11"><option value="">Choose</option><option value="plugboard">plugboard</option><option value="subsequence">subsequence</option><option value="involution">involution</option><option value="rotor setting">rotor setting</option><option value="cillie">cillie</option><option value="corresponding ciphertext letter">corresponding ciphertext letter</option><option value="cycle">cycle</option><option value="day key">day key</option><option value="ciphertext letter">ciphertext letter</option><option value="sequence">sequence</option><option value="ultra">ultra</option><option value="a position in">a position in</option><option value="bombe">bombe</option><option value="some plaintext letter">some plaintext letter</option><option value="reflector">reflector</option><option value="no plaintext letter">no plaintext letter</option><option value="plaintext/ciphertext">plaintext/ciphertext</option><option value="cycle member">cycle member</option><option value="crib">crib</option><option value="plaintext fragment">plaintext fragment</option><option value="the beginning of">the beginning of</option><option value="ciphertext">ciphertext</option><option value="rotor">rotor</option><option value="plaintext letter">plaintext letter</option></select> of the next one.</div></div><div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 1. crib; 2. plaintext fragment; 3. a position in; 4. ciphertext; 5. no plaintext letter; 6. corresponding ciphertext letter; 7. cycle; 8. plaintext/ciphertext; 9. ciphertext letter; 10. cycle member; 11. plaintext letter</p><p><strong>Feedback.</strong> A crib is a guessed plaintext fragment aligned against the ciphertext. The reflector rules out self-encryption; cycles link plaintext and ciphertext letters.</p><p class="source">The PDF shows the blanks and word bank without a marked answer sequence.</p><p class="source">Original Quiz 2, Question 2</p></div></fieldset>
+<!-- Original Quiz 16, Question 8 -->
+<fieldset class="question" data-type="multiple" data-source="16:8"><legend>Question 20</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Consider a key encapsulation mechanism (KeyGen, Encaps, Decaps) whose encapsulated keys belong to K = {0, 1}<sup>λ</sup>. In the IND-CCA experiment, the challenger generates (pk, sk), computes (c*, K) ← Encaps(pk), and samples b ← {0, 1}. If b = 0, it sets K* := K. If b = 1, it samples K* ← {0, 1}<sup>λ</sup> independently. The adversary receives (pk, c* , K* ), has access to a decapsulation</p><p>oracle, and outputs a guess b′ .</p><p>Which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-7-q20" value="A" data-correct> <span>The adversary must distinguish the real encapsulated key from an independently uniform key.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q20" value="B"> <span>The adversary may query Decaps(sk, c* ) after receiving the challenge.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q20" value="C" data-correct> <span>The adversary wins if b′ = b.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q20" value="D"> <span>IND-CCA security requires that every PPT adversary succeeds with probability exactly 1 / 2.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q20" value="E" data-correct> <span>The adversary may query the decapsulation oracle on ciphertexts c ≠ c* .</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> The adversary must distinguish the real encapsulated key from an independently uniform key.; The adversary wins if b′ = b.; The adversary may query the decapsulation oracle on ciphertexts c ≠ c* .</p><p><strong>Feedback.</strong> Correct. The IND-CCA KEM experiment tests whether the encapsulated key is distinguishable from uniform, even when the adversary can decapsulate other ciphertexts.</p><p class="source">Original Quiz 16, Question 8</p></div></fieldset>
+<!-- Original Quiz 2, Question 6 -->
+<fieldset class="question" data-type="single" data-source="2:6"><legend>Question 21</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Suppose the rotors of an Enigma were locked so they never stepped. Compared with Lecture 1's ciphers, what would the machine then be?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q21" value="A"> <span>A Vigenère cipher with a very long key.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q21" value="B"> <span>A one-time pad, because each rotor adds an independent secret.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q21" value="C" data-correct> <span>A simple substitution cipher — several fixed permutations compose to a single permutation, so it falls to frequency analysis.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q21" value="D"> <span>Still unbreakable, because the composed permutation is unknown.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> A simple substitution cipher — several fixed permutations compose to a single permutation, so it falls to frequency analysis.</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">Original Quiz 2, Question 6</p></div></fieldset>
+<!-- Original Quiz 17, Question 9 -->
+<fieldset class="question" data-type="matching" data-source="17:9"><legend>Question 22</legend><p class="question-type">Matching · 1 point</p><div class="stem">A web server wants browsers to recognise its public key as belonging to the domain example.org. A trusted Certificate Authority (CA) possesses a signing key sk_CA, and browsers already trust the corresponding verification key vk_CA.<p>Match each component to its role.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>Used by the CA to sign certificates.</li>
+<li>Authenticates the binding between example.org and the server's public key.</li>
+<li>Allows the browser to verify the CA's signature.</li>
+<li>The public key the browser wishes to associate with the server.</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-7-q22-1">Server public key pk_S</label><select id="exam-7-q22-1" name="exam-7-q22-1" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q22-2">CA verification key vk_CA</label><select id="exam-7-q22-2" name="exam-7-q22-2" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q22-3">CA signature on the certificate</label><select id="exam-7-q22-3" name="exam-7-q22-3" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-7-q22-4">CA signing key sk_CA</label><select id="exam-7-q22-4" name="exam-7-q22-4" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → D · 2 → C · 3 → B · 4 → A</p><p><strong>Feedback.</strong> Correct. The CA signs the binding between the server identity and its public key, and the browser verifies this binding using the trusted CA verification key.</p><p class="source">Original Quiz 17, Question 9</p></div></fieldset>
+<!-- Original Quiz 4, Question 2 -->
+<fieldset class="question" data-type="single" data-source="4:2"><legend>Question 23</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">For the One-Time Pad, let \(m=101011\) and \(K=011101\). What is the ciphertext \(c=K\oplus m\)?</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q23" value="A" data-correct> <span>\(110110\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q23" value="B"> <span>\(011011\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q23" value="C"> <span>\(110101\)</span></label>
+<label class="choice"><input type="radio" name="exam-7-q23" value="D"> <span>\(101110\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(110110\)</p><p><strong>Feedback.</strong> Apply XOR bit by bit to the given key and message.</p><p class="source">Original Quiz 4, Question 2</p></div></fieldset>
+<!-- Original Quiz 14, Question 7 -->
+<fieldset class="question" data-type="multiple" data-source="14:7"><legend>Question 24</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Let \(p=47\) and \(q=23\), both primes, with \(p=2q+1\). Let \(\mathbb G\) be the subgroup of <strong>quadratic residues</strong> in \(\mathbb Z_{47}^*\), namely \[\mathbb G=\{x^2\bmod 47:x\in\mathbb Z_{47}^*\}.\]<p>Which statements are correct? <em>(Select all that apply.)</em></p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-7-q24" value="A"> <span>The order of \(\mathbb G\) is \(46\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q24" value="B" data-correct> <span>\(p=47\) is a safe prime.</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q24" value="C"> <span>The DDH assumption has been mathematically proven to hold in \(\mathbb G\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q24" value="D" data-correct> <span>The element \(4\) belongs to \(\mathbb G\) and is a generator of \(\mathbb G\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-7-q24" value="E" data-correct> <span>The order of \(\mathbb G\) is \(23\).</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> \(p=47\) is a safe prime.<br>The element \(4\) belongs to \(\mathbb G\) and is a generator of \(\mathbb G\).<br>The order of \(\mathbb G\) is \(23\).</p><p><strong>Feedback.</strong> Since \(p=2q+1\) with both primes, \(p\) is a safe prime. The subgroup has order \(q\), and \(4=2^2\) is a nonidentity member of this prime-order subgroup.</p><p class="source">Original Quiz 14, Question 7</p></div></fieldset>
+<!-- Original Quiz 1, Question 6 -->
+<fieldset class="question" data-type="single" data-source="1:6"><legend>Question 25</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Which design choice is consistent with Kerckhoffs' principle?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-7-q25" value="A" data-correct> <span>Publish the full cipher design; keep only the key secret.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q25" value="B"> <span>Keep both the design and the key secret for maximum security.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q25" value="C"> <span>Publish the key but keep the cipher design secret.</span></label>
+<label class="choice"><input type="radio" name="exam-7-q25" value="D"> <span>Keep the cipher design secret so an attacker does not know what to attack.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Publish the full cipher design; keep only the key secret.</p><p><strong>Feedback.</strong> The method is assumed to be public; only the key is secret.</p><p class="source">Original Quiz 1, Question 6</p></div></fieldset><div class="quiz-actions"><button type="submit" class="btn btn-primary">Submit exam</button><button type="reset" class="btn btn-default" hidden>Try again</button></div></form></section></main><script>
+const form=document.querySelector('form'), questions=[...form.querySelectorAll('.question')], result=form.querySelector('.quiz-result'), submit=form.querySelector('[type=submit]'), reset=form.querySelector('[type=reset]'), prog=document.querySelector('progress'), progText=document.querySelector('#progress-text');
+function answered(q){let controls=[...q.querySelectorAll('input, select')];return ['single','multiple','truefalse'].includes(q.dataset.type)?controls.some(x=>x.checked):controls.every(x=>x.value.trim()!=='')}
+function update(){let a=questions.filter(answered).length;prog.value=a;progText.textContent=a+' / '+questions.length+' answered'}
+form.addEventListener('input',update);form.addEventListener('change',update);
+form.addEventListener('submit',e=>{e.preventDefault();if(submit.disabled)return;let total=0;for(const q of questions){let controls=[...q.querySelectorAll('input, select')], type=q.dataset.type,s=0;
+if(['single','multiple','truefalse'].includes(type)){let correct=controls.filter(x=>x.hasAttribute('data-correct'));let good=correct.filter(x=>x.checked).length,bad=controls.filter(x=>x.checked&&!x.hasAttribute('data-correct')).length;s=Math.max(0,(good-bad)/correct.length);for(const c of controls){if(c.hasAttribute('data-correct'))c.closest('label').classList.add('correct');else if(c.checked)c.closest('label').classList.add('incorrect')}}
+else if(type==='text'){let c=controls[0];const norm=x=>x.trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!]+$/,'');s=Number(norm(c.value)===norm(c.dataset.answer));c.classList.add(s?'right':'wrong')}
+else if(type==='numeric'){let c=controls[0];s=c.value.trim()!==''&&Number(c.value)===Number(c.dataset.answer)?1:0;c.classList.add(s?'right':'wrong')}
+else{let good=controls.filter(c=>c.value===c.dataset.answer).length;s=type==='ordering'?Number(good===controls.length):good/controls.length;for(const c of controls)c.classList.add(c.value===c.dataset.answer?'right':'wrong')}
+total+=s;q.dataset.score=String(s);q.querySelector('.question-score').textContent=(s===1?'Correct':s===0?'Incorrect':'Partially correct')+' — '+Number(s.toFixed(3))+' / 1 point';q.querySelector('.question-feedback').hidden=false;for(const c of controls)c.disabled=true}
+result.textContent='Score: '+Number(total.toFixed(3))+' / 25 points ('+Number((total/25*100).toFixed(2))+'%)';result.hidden=false;submit.disabled=true;reset.hidden=false;result.focus();result.scrollIntoView({behavior:'smooth',block:'start'})});
+form.addEventListener('reset',()=>{for(const q of questions){delete q.dataset.score;q.querySelector('.question-feedback').hidden=true;for(const c of q.querySelectorAll('input, select')){c.disabled=false;c.classList.remove('right','wrong')}for(const label of q.querySelectorAll('.choice'))label.classList.remove('correct','incorrect')}result.hidden=true;submit.disabled=false;reset.hidden=true;setTimeout(update,0);window.scrollTo({top:0,behavior:'smooth'})});
+const fs=document.querySelector('.quiz-fullscreen');fs.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){fs.textContent='Full screen unavailable'}});document.addEventListener('fullscreenchange',()=>{fs.textContent=document.fullscreenElement?'Exit full screen':'Full screen'});update();
+</script></body></html>

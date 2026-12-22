@@ -1,0 +1,268 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exam 8 | Exam Prep</title><style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#20242a;background:#f5f6f8;line-height:1.55;--blue:#2459a6;--border:#d9dce2}
+*{box-sizing:border-box}body{margin:0}.container{max-width:920px;margin:auto;padding:28px 24px 55px}.quiz-panel{background:white;border:1px solid var(--border);border-radius:12px;padding:28px 36px}.quiz-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:12px}h2{font-size:30px;line-height:1.15;margin:10px 0 0}.quiz-meta{color:#525965;margin-top:7px}.quiz-status{display:flex;align-items:center;gap:14px;color:#525965;font-size:14px;margin:0 0 20px}.quiz-status progress{flex:1;height:8px;accent-color:var(--blue)}fieldset{min-width:0;margin:28px 0;padding:18px 0 24px;border:0;border-bottom:1px solid var(--border)}legend{font-weight:700;font-size:21px;padding:0}.question-type{color:#5d6470;font-size:13px;margin:0 0 14px}.stem{font-size:16px;margin:0 0 13px}.stem p,.stem ol,.stem ul{margin:12px 0}.equation{text-align:center;font-family:Georgia,serif;font-size:18px}.overarrow{display:inline-block;position:relative}.overarrow sup{position:absolute;top:-.75em;left:.15em;font-size:70%}.choices{display:grid;gap:7px}.choice{padding:10px 12px;border:1px solid var(--border);border-radius:7px;display:flex;gap:10px;align-items:baseline;cursor:pointer}.choice:hover{background:#f1f5fb}.choice:has(input:checked){background:#edf3fe;border-color:#7da2d7}.choice input{flex-shrink:0;accent-color:var(--blue);margin:0;transform:translateY(1px)}.form-control{font:inherit;padding:8px;border:1px solid #aeb6c2;border-radius:6px;background:white;color:inherit}.numeric-answer{display:block;width:220px;margin-top:8px}.matching-prompts li{padding:5px}.matching-prompts li label{display:inline-block;min-width:210px;margin-right:12px}.matching-prompts select{min-width:110px}.answer-bank li{padding:4px 0}.quiz-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{font:inherit;cursor:pointer;padding:9px 17px;border:1px solid #bcc3ce;border-radius:7px;background:white;color:#20242a}.btn-primary{background:var(--blue);color:white;border-color:var(--blue);font-weight:600}.btn-sm{font-size:14px;padding:6px 12px}.btn:disabled{opacity:.55;cursor:default}.quiz-result{padding:16px 18px;border:1px solid #93a9cf;background:#edf3fe;border-radius:8px;scroll-margin-top:20px}.question-feedback{margin-top:14px;border-radius:7px;padding:12px 16px;background:#f3f5f8;border:1px solid var(--border)}.question-feedback p{margin:5px 0}.question-score{font-weight:700}.source{font-size:12px;color:#646d7a}.choice.correct{border-color:#369158;background:#e9f7ed}.choice.incorrect{border-color:#bd5151;background:#feeeee}.right{outline:2px solid #369158}.wrong{outline:2px solid #bd5151}.question[data-score="1"] .question-score{color:#18713e}.question[data-score="0"] .question-score{color:#a32d2d}[hidden]{display:none!important}:focus-visible{outline:3px solid #2b68bc;outline-offset:2px}sup,sub{line-height:0}@media(max-width:600px){.container{padding:8px}.quiz-panel{padding:20px 16px}.matching-prompts li label{min-width:0;display:block}.choice{padding:10px}.quiz-status{gap:8px}}@media print{.quiz-toolbar,.quiz-actions,.quiz-status{display:none}.container,.quiz-panel{padding:0;border:0;background:white}.question{break-inside:avoid}}
+
+.cloze-select{display:inline-block;max-width:100%;width:auto;margin:4px 2px}.text-answer{display:block;width:100%;max-width:650px;margin-top:8px}.reconstructed{font-size:12px;color:#676c75;margin:0 0 10px}.source-note{font-size:13px;color:#525965}.stem div{line-height:2.8}</style><script defer src="../vendor/mathjax/tex-chtml-full.js"></script></head><body><main class="container standalone-quiz"><section class="quiz-panel" data-quiz="exam-8" aria-labelledby="exam-8-title"><div class="quiz-toolbar"><a class="back-link" href="../index.html#cryptography/exam">← All exams</a><button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button></div><h2 id="exam-8-title" tabindex="-1">Exam 8</h2><p class="quiz-meta">25 questions · 25 points</p><p class="source-note">Each question identifies its source quiz. Questions marked “Reconstructed” may differ from the original.</p><div class="quiz-status"><progress value="0" max="25" aria-label="Questions answered"></progress><span id="progress-text">0 / 25 answered</span></div><form autocomplete="off"><p class="quiz-result" role="status" tabindex="-1" hidden></p><!-- Original Quiz 1, Question 2 -->
+<fieldset class="question" data-type="single" data-source="1:2"><legend>Question 1</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>A start-up publishes a new cipher and states: "Our security team spent six months trying to break it and failed, so it is secure." According to the lecture's 'rigorous science' view of cryptography, what is missing?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q1" value="A"> <span>They should have doubled the key length.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q1" value="B"> <span>They should have tested it on more messages.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q1" value="C"> <span>They should have kept the design secret.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q1" value="D" data-correct> <span>A precisely specified threat model, and an argument that breaking the cipher under that model would solve a known hard problem.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> A precisely specified threat model, and an argument that breaking the cipher under that model would solve a known hard problem.</p><p><strong>Feedback.</strong> Slide 25's three steps: threat model → construction → proof that breaking it solves a hard problem. 'We couldn't break it' is how the historical ciphers were designed — and how they fell.</p><p class="source">Original Quiz 1, Question 2</p></div></fieldset>
+<!-- Original Quiz 5, Question 5 -->
+<fieldset class="question" data-type="single" data-source="5:5"><legend>Question 2</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Which statement best describes a pseudorandom generator (PRG) G?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q2" value="A"> <span>G compresses a long uniformly random string into a shorter seed.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q2" value="B"> <span>G is randomized and its output is exactly uniform.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q2" value="C" data-correct> <span>G is deterministic and expands a short uniformly chosen seed into a longer output, that no PPT distinguisher can distinguish from uniform with non-negligible advantage.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q2" value="D"> <span>G must produce every possible output string with equal probability.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> G is deterministic and expands a short uniformly chosen seed into a longer output, that no PPT distinguisher can distinguish from uniform with non-negligible advantage.</p><p><strong>Feedback.</strong> A PRG is deterministic and expanding: it stretches a short uniformly chosen seed into a longer output that no PPT distinguisher can tell apart from uniform with non-negligible advantage.</p><p class="source">Original Quiz 5, Question 5</p></div></fieldset>
+<!-- Original Quiz 9, Question 2 -->
+<fieldset class="question" data-type="multiple" data-source="9:2"><legend>Question 3</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>A developer implements AES-CTR with a 96-bit nonce and a 32-bit counter, and stores each nonce alongside its ciphertext. Which of the following break confidentiality? Select all that apply.</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q3" value="A" data-correct> <span>Using the same (nonce,counter) start for two messages.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q3" value="B"> <span>Transmitting the nonce in clear.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q3" value="C"> <span>Starting counter at 0.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q3" value="D"> <span>Deriving nonces from a PRF of a message number, ensuring uniqueness.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Using the same (nonce,counter) start for two messages.</p><p><strong>Feedback.</strong> CTR's keystream is a function of key, nonce and counter. Confidentiality is lost only when that triple repeats.</p><p class="source">Original Quiz 9, Question 2</p></div></fieldset>
+<!-- Original Quiz 5, Question 10 -->
+<fieldset class="question" data-type="multiple" data-source="5:10"><legend>Question 4</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Let G : {0, 1}<sup>n</sup> → {0, 1}<sup>ℓ(n)</sup> be a secure pseudorandom generator, where ℓ(n) > n. For each of the following constructions, select all cases where G′ is also a secure pseudorandom generator.</div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q4" value="A" data-correct> <span>G′(k) := G(k ⊕ 10<sup>n−1</sup>).</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q4" value="B"> <span>G′(k) := 1‖G(k).</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q4" value="C" data-correct> <span>G′(k) := G(k) ⊕ 10<sup>ℓ(n)−1</sup>.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q4" value="D"> <span>G′(k) := G(k)‖parity(G(k)), where parity(y) is the XOR of all bits of y.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> G′(k) := G(k ⊕ 10<sup>n−1</sup>).; G′(k) := G(k) ⊕ 10<sup>ℓ(n)−1</sup>.</p><p><strong>Feedback.</strong> Both apply a bijection, which preserves uniformity. In G ′ (k) := G(k ⊕ 10 n − 1) the map k ↦ k ⊕ 10 n − 1 is a bijection on {0, 1} n, so the seed stays uniform and G ′ has exactly the output distribution of G. In G ′ (k) := G(k) ⊕ 10 ℓ ( n ) − 1, XOR by a fixed string is a bijection on {0, 1} ℓ ( n ) , so any distinguisher for G ′ gives one for G by XORing its input with 10 ℓ ( n ) − 1.</p><p class="source">Original Quiz 5, Question 10</p></div></fieldset>
+<!-- Original Quiz 4, Question 4 -->
+<fieldset class="question" data-type="single" data-source="4:4"><legend>Question 5</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">According to the indistinguishability form of perfect secrecy, which equality must hold for every \(m_0,m_1\in\mathcal M\) and every \(c\in\mathcal C\)?</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q5" value="A"> <span>\(\Pr[C=c]=\Pr[M=m_0]\)</span></label>
+<label class="choice"><input type="radio" name="exam-8-q5" value="B"> <span>\(\Pr[M=m_0]=\Pr[M=m_1]\)</span></label>
+<label class="choice"><input type="radio" name="exam-8-q5" value="C"> <span>\(\Pr[M=m_0\mid C=c]=\Pr[M=m_1\mid C=c]\)</span></label>
+<label class="choice"><input type="radio" name="exam-8-q5" value="D" data-correct> <span>\(\Pr[C=c\mid M=m_0]=\Pr[C=c\mid M=m_1]\)</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(\Pr[C=c\mid M=m_0]=\Pr[C=c\mid M=m_1]\)</p><p><strong>Feedback.</strong> The definition compares the ciphertext distributions conditioned on each of the two messages.</p><p class="source">Original Quiz 4, Question 4</p></div></fieldset>
+<!-- Original Quiz 2, Question 6 -->
+<fieldset class="question" data-type="single" data-source="2:6"><legend>Question 6</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Suppose the rotors of an Enigma were locked so they never stepped. Compared with Lecture 1's ciphers, what would the machine then be?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q6" value="A"> <span>A Vigenère cipher with a very long key.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q6" value="B"> <span>A one-time pad, because each rotor adds an independent secret.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q6" value="C" data-correct> <span>A simple substitution cipher — several fixed permutations compose to a single permutation, so it falls to frequency analysis.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q6" value="D"> <span>Still unbreakable, because the composed permutation is unknown.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> A simple substitution cipher — several fixed permutations compose to a single permutation, so it falls to frequency analysis.</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">Original Quiz 2, Question 6</p></div></fieldset>
+<!-- Original Quiz 8, Question 3 -->
+<fieldset class="question" data-type="multiple" data-source="8:3"><legend>Question 7</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q7" value="A" data-correct> <span>Feistel networks provide a general way of constructing invertible functions from round functions that need not themselves be invertible.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q7" value="B"> <span>AES is itself a Feistel network.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q7" value="C" data-correct> <span>DES is based on a Feistel network.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q7" value="D" data-correct> <span>AES is based on a substitution-permutation network.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Feistel networks provide a general way of constructing invertible functions from round functions that need not themselves be invertible.; DES is based on a Feistel network.; AES is based on a substitution-permutation network.</p><p><strong>Feedback.</strong> “AES is itself a Feistel network” is false. AES is a substitution–permutation network: every round transforms the entire state through layers that are each individually invertible, rather than splitting the block into halves and using the Feistel swap. The three correct statements are that DES is a Feistel network, that AES is a substitution– permutation network, and that Feistel builds invertible constructions from arbitrary round functions, since inversion only evaluates forwards.</p><p class="source">Original Quiz 8, Question 3</p></div></fieldset>
+<!-- Original Quiz 9, Question 1 -->
+<fieldset class="question" data-type="single" data-source="9:1"><legend>Question 8</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>CTR mode creates a keystream by:</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q8" value="A" data-correct> <span>Encrypting counters with the block cipher</span></label>
+<label class="choice"><input type="radio" name="exam-8-q8" value="B"> <span>Using S-box lookups only</span></label>
+<label class="choice"><input type="radio" name="exam-8-q8" value="C"> <span>Hashing the message</span></label>
+<label class="choice"><input type="radio" name="exam-8-q8" value="D"> <span>Encrypting previous ciphertext</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> Encrypting counters with the block cipher</p><p><strong>Feedback.</strong> CTR encrypts successive counter values and XORs the results with the plaintext.</p><p class="source">Original Quiz 9, Question 1</p></div></fieldset>
+<!-- Original Quiz 9, Question 4 -->
+<fieldset class="question" data-type="single" data-source="9:4"><legend>Question 9</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>What is the purpose of a block-cipher mode of operation?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q9" value="A" data-correct> <span>To use a block cipher to encrypt messages consisting of multiple blocks.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q9" value="B"> <span>To increase the block size of the underlying block cipher.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q9" value="C"> <span>To generate a new secret key for each plaintext block.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q9" value="D"> <span>To make the block cipher itself randomized.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> To use a block cipher to encrypt messages consisting of multiple blocks.</p><p><strong>Feedback.</strong> Correct. A mode of operation specifies how a block cipher can be used to encrypt messages consisting of multiple blocks.</p><p class="source">Original Quiz 9, Question 4</p></div></fieldset>
+<!-- Original Quiz 2, Question 8 -->
+<fieldset class="question" data-type="matching" data-source="2:8"><legend>Question 10</legend><p class="question-type">Matching · 1 point</p><div class="stem">Match each Enigma component to what it contributes.</div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>A monoalphabetic substitution that changes position after each key press</li>
+<li>Sends the current back through the rotors, making encryption and decryption the same operation</li>
+<li>Advances the medium and slow rotors after a full turn of the faster one, so the substitution keeps changing</li>
+<li>A fixed set of letter-pair swaps applied before and after the rotors</li>
+</ol>
+<p>Items to match</p><ol class="matching-prompts">
+<li><label for="exam-8-q10-1">Rotor</label><select id="exam-8-q10-1" name="exam-8-q10-1" class="form-control input-sm" data-answer="A"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-8-q10-2">Plugboard</label><select id="exam-8-q10-2" name="exam-8-q10-2" class="form-control input-sm" data-answer="D"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-8-q10-3">Reflector</label><select id="exam-8-q10-3" name="exam-8-q10-3" class="form-control input-sm" data-answer="B"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+<li><label for="exam-8-q10-4">Odometer stepping</label><select id="exam-8-q10-4" name="exam-8-q10-4" class="form-control input-sm" data-answer="C"><option value="">Choose</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> 1 → A · 2 → D · 3 → B · 4 → C</p><p><strong>Feedback.</strong> The rotor and stepping alter the substitution; the plugboard swaps letter pairs and the reflector makes encryption and decryption the same operation.</p><p class="source">Original Quiz 2, Question 8</p></div></fieldset>
+<!-- Original Quiz 18, Question 2 -->
+<fieldset class="question" data-type="multiple" data-source="18:2"><legend>Question 11</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Which of the following are ingredients of the EMSA-PSS encoding used by RSA-PSS? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="A"> <span>A per-signature secret nonce k that must never be revealed.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="B"> <span>A second RSA key pair used only for the salt.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="C" data-correct> <span>A cryptographic hash function H (e.g. SHA-256).</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="D" data-correct> <span>A random salt incorporated into the encoding.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="E" data-correct> <span>A mask generation function, usually MGF1.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q11" value="F" data-correct> <span>A trailer byte (0xbc) at the end of the encoded message.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> A cryptographic hash function H (e.g. SHA-256).; A random salt incorporated into the encoding.; A mask generation function, usually MGF1.; A trailer byte (0xbc) at the end of the encoded message.</p><p><strong>Feedback.</strong> List the components named on the 'RSA-PSS: The Ingredients' slide and recall that the PSS salt is not a secret.</p><p class="source">Original Quiz 18, Question 2</p></div></fieldset>
+<!-- Original Quiz 6, Question 10 -->
+<fieldset class="question" data-type="single" data-source="6:10"><legend>Question 12</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>In the IND-CPA experiment, what additional capability does the adversary have compared with the one-ciphertext IND experiment?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q12" value="A"> <span>The adversary chooses the secret key.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q12" value="B" data-correct> <span>The adversary can submit plaintexts of its choice to an encryption oracle and receive their encryptions under the same secret key.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q12" value="C"> <span>The adversary can submit ciphertexts to a decryption oracle.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q12" value="D"> <span>The adversary learns the secret key.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> The adversary can submit plaintexts of its choice to an encryption oracle and receive their encryptions under the same secret key.</p><p><strong>Feedback.</strong> Correct. The extra capability is the encryption oracle: the adversary may submit plaintexts of its choice and receive their encryptions under the very same key K used for the challenge, both before and after seeing c ∗ . That models a real attacker who can influence what a server encrypts, and it is what makes IND-CPA strictly stronger than the one-ciphertext IND notion.</p><p class="source">Original Quiz 6, Question 10</p></div></fieldset>
+<!-- Original Quiz 6, Question 9 -->
+<fieldset class="question" data-type="truefalse" data-source="6:9"><legend>Question 13</legend><p class="question-type">True or False · 1 point</p><div class="stem"><p>An IND-CPA-secure symmetric encryption scheme can use a deterministic encryption algorithm.</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q13" value="A"> <span>True</span></label>
+<label class="choice"><input type="radio" name="exam-8-q13" value="B" data-correct> <span>False</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> False</p><p><strong>Feedback.</strong> Correct − the statement is false. If Enc is deterministic, the adversary asks its oracle for Enc(K, m 0) and compares it with the challenge ciphertext: equal means b = 0, different means b = 1, so it wins with probability 1. IND-CPA security therefore forces encryption to be randomised, which is why the PRF-based scheme samples a fresh r at every encryption.</p><p class="source">Original Quiz 6, Question 9</p></div></fieldset>
+<!-- Original Quiz 1, Question 7 -->
+<fieldset class="question" data-type="single" data-source="1:7"><legend>Question 14</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>The plaintext KEY was encrypted with a shift cipher, producing the ciphertext VPJ . Which key was used?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q14" value="A"> <span>15</span></label>
+<label class="choice"><input type="radio" name="exam-8-q14" value="B"> <span>3</span></label>
+<label class="choice"><input type="radio" name="exam-8-q14" value="C" data-correct> <span>11</span></label>
+<label class="choice"><input type="radio" name="exam-8-q14" value="D"> <span>21</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> 11</p><p><strong>Feedback.</strong> K→V, E→P and Y→J are each a shift of +11 (Y→J wraps around the alphabet).</p><p class="source">Original Quiz 1, Question 7</p></div></fieldset>
+<!-- Original Quiz 4, Question 3 -->
+<fieldset class="question" data-type="numeric" data-source="4:3"><legend>Question 15</legend><p class="question-type">Numeric · 1 point</p><div class="stem">An encryption scheme is perfectly secret. Before observing a ciphertext, a particular message \(m\) has probability \(\Pr[M=m]=0.35\). An adversary then observes a ciphertext \(c\) for which \(\Pr[C=c]>0\).<p>What is \(\Pr[M=m\mid C=c]\)?</p></div>
+<label for="exam-8-q15">Answer (number)</label><input class="form-control text-answer" type="number" step="any" id="exam-8-q15" name="exam-8-q15" data-answer="0.35">
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> \(0.35\)</p><p><strong>Feedback.</strong> Perfect secrecy equates the posterior and the prior for each ciphertext of positive probability.</p><p class="source">Original Quiz 4, Question 3</p></div></fieldset>
+<!-- Original Quiz 3, Question 3 -->
+<fieldset class="question" data-type="single" data-source="3:3"><legend>Question 16</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem">The birthday paradox matters because collisions occur in about sqrt(N) trials.</div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q16" value="A"> <span>False</span></label>
+<label class="choice"><input type="radio" name="exam-8-q16" value="B" data-correct> <span>True</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> True</p><p><strong>Feedback.</strong> The birthday phenomenon is governed by the number of pairs of draws.</p><p class="source">Original Quiz 3, Question 3</p></div></fieldset>
+<!-- Original Quiz 10, Question 6 -->
+<fieldset class="question" data-type="multiple" data-source="10:6"><legend>Question 17</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Which statements about PMAC are correct? (Select all that apply.)</div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q17" value="A" data-correct> <span>PMAC is designed to construct a MAC for multi-block messages from a small PRF.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q17" value="B"> <span>PMAC is necessarily sequential in the same way as CBC-MAC.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q17" value="C" data-correct> <span>Different message blocks can be processed in parallel.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q17" value="D" data-correct> <span>Each block is combined with a position-dependent value Δᵢ.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> PMAC is designed to construct a MAC for multi-block messages from a small PRF.; Different message blocks can be processed in parallel.; Each block is combined with a position-dependent value Δᵢ.</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">Original Quiz 10, Question 6</p></div></fieldset>
+<!-- Original Quiz 8, Question 6 -->
+<fieldset class="question" data-type="multiple" data-source="8:6"><legend>Question 18</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Which of the following characteristics describe the Rijndael cipher, chosen as the basis for AES?</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q18" value="A" data-correct> <span>Supports key sizes of 128, 192, and 256 bits</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q18" value="B" data-correct> <span>Operates on 128-bit blocks of data</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q18" value="C"> <span>Uses a Feistel structure</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q18" value="D" data-correct> <span>Designed for speed and simplicity on various hardware platforms</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Supports key sizes of 128, 192, and 256 bits; Operates on 128-bit blocks of data; Designed for speed and simplicity on various hardware platforms</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">Original Quiz 8, Question 6</p></div></fieldset>
+<!-- Original Quiz 13, Question 2 -->
+<fieldset class="question" data-type="ordering" data-source="13:2" data-ordering><legend>Question 19</legend><p class="question-type">Ordering · 1 point</p><div class="stem">Apply the <strong>Euclidean algorithm</strong> to compute \(\gcd(252,198)\).<p>Arrange the following division steps in the correct order.</p></div>
+<p>Answer choices</p><ol type="A" class="answer-bank">
+<li>\(54=1\cdot36+18\)</li>
+<li>\(36=2\cdot18+0\)</li>
+<li>\(252=1\cdot198+54\)</li>
+<li>\(198=3\cdot54+36\)</li>
+</ol>
+<p>Choose each letter once, in order.</p><ol class="matching-prompts">
+<li><label for="exam-8-q19-1">Step 1</label><select id="exam-8-q19-1" name="exam-8-q19-1" class="form-control input-sm" data-answer="C"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-8-q19-2">Step 2</label><select id="exam-8-q19-2" name="exam-8-q19-2" class="form-control input-sm" data-answer="D"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-8-q19-3">Step 3</label><select id="exam-8-q19-3" name="exam-8-q19-3" class="form-control input-sm" data-answer="A"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+<li><label for="exam-8-q19-4">Step 4</label><select id="exam-8-q19-4" name="exam-8-q19-4" class="form-control input-sm" data-answer="B"><option value="">Choose</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+</ol>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> C, D, A, B</p><p><strong>Feedback.</strong> The last nonzero remainder is \(18\).</p><p class="source">Original Quiz 13, Question 2</p></div></fieldset>
+<!-- Original Quiz 12, Question 10 -->
+<fieldset class="question" data-type="multiple" data-source="12:10"><legend>Question 20</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>In authenticated encryption with associated data (AEAD), which statements are correct? (Select all that apply.)</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q20" value="A" data-correct> <span>Associated data may remain publicly readable.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q20" value="B"> <span>Associated data must be encrypted.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q20" value="C" data-correct> <span>Associated data is authenticated.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q20" value="D" data-correct> <span>Modifications to associated data must be detected by authentication.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Associated data may remain publicly readable.; Associated data is authenticated.; Modifications to associated data must be detected by authentication.</p><p><strong>Feedback.</strong> Distinguish confidentiality from integrity. Associated data requires integrity protection but need not be confidential.</p><p class="source">Original Quiz 12, Question 10</p></div></fieldset>
+<!-- Original Quiz 12, Question 1 -->
+<fieldset class="question" data-type="multiple" data-source="12:1"><legend>Question 21</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem"><p>Which of the following are required security properties of authenticated encryption (AE)? Select all that apply.</p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q21" value="A"> <span>Decryption must return a plaintext for every ciphertext.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q21" value="B" data-correct> <span>Ciphertext integrity.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q21" value="C"> <span>Perfect secrecy against computationally unbounded adversaries.</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q21" value="D" data-correct> <span>CPA security (confidentiality).</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> Ciphertext integrity.; CPA security (confidentiality).</p><p><strong>Feedback.</strong> Correct. AE requires both CPA security and ciphertext integrity.</p><p class="source">Original Quiz 12, Question 1</p></div></fieldset>
+<!-- Original Quiz 13, Question 9 -->
+<fieldset class="question" data-type="multiple" data-source="13:9"><legend>Question 22</legend><p class="question-type">Multiple answer · Select all that apply · 1 point</p><div class="stem">Let \(\mathbb G=\langle g\rangle\) be a <strong>finite cyclic group</strong> of order \(12\), and let \(h=g^k\) for some integer \(k\).<p>Which of the following statements are correct? <em>(Select all that apply.)</em></p></div>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="exam-8-q22" value="A" data-correct> <span>\(h\) generates \(\mathbb G\) if and only if \(\gcd(k,12)=1\)</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q22" value="B" data-correct> <span>An element \(h\in\mathbb G\) generates \(\mathbb G\) if and only if its order is \(12\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q22" value="C" data-correct> <span>The elements \(g^5\) and \(g^7\) are generators of \(\mathbb G\).</span></label>
+<label class="choice"><input type="checkbox" name="exam-8-q22" value="D"> <span>\(g^4\) is a generator of \(\mathbb G\).</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answers.</strong> \(h\) generates \(\mathbb G\) if and only if \(\gcd(k,12)=1\)<br>An element \(h\in\mathbb G\) generates \(\mathbb G\) if and only if its order is \(12\).<br>The elements \(g^5\) and \(g^7\) are generators of \(\mathbb G\).</p><p><strong>Feedback.</strong> The order of \(g^k\) is \(12/\gcd(k,12)\). The exponents \(5\) and \(7\) are coprime to \(12\), while \(4\) is not.</p><p class="source">Original Quiz 13, Question 9</p></div></fieldset>
+<!-- Original Quiz 7, Question 9 -->
+<fieldset class="question" data-type="single" data-source="7:9"><legend>Question 23</legend><p class="question-type">Multiple choice · 1 point</p><p class="reconstructed">Reconstructed from the original quiz</p><div class="stem">A stream cipher encrypts as c = m ⊕ s. An attacker replaces c by c′, where c′ = c ⊕ Δ.<p>If the original plaintext is m, what plaintext is obtained after decrypting c′?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q23" value="A" data-correct> <span>m ⊕ Δ</span></label>
+<label class="choice"><input type="radio" name="exam-8-q23" value="B"> <span>m</span></label>
+<label class="choice"><input type="radio" name="exam-8-q23" value="C"> <span>m ⊕ s</span></label>
+<label class="choice"><input type="radio" name="exam-8-q23" value="D"> <span>Δ</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> m ⊕ Δ</p><p><strong>Feedback.</strong> c′ ⊕ s = m ⊕ Δ.</p><p class="source">The PDF gives concrete bit strings. The exam asks a symbolic version with different choices.</p><p class="source">Original Quiz 7, Question 9</p></div></fieldset>
+<!-- Original Quiz 11, Question 1 -->
+<fieldset class="question" data-type="single" data-source="11:1"><legend>Question 24</legend><p class="question-type">Multiple choice · 1 point</p><p class="reconstructed">Reconstructed from the original quiz</p><div class="stem">Let F be any function, and define H by H(x,y) = F(x ⊕ y) ⊕ y for x,y ∈ {0,1}ⁿ.<p>You are given an input (x,y). Your goal is to construct a second preimage of (x,y). That is, find (x′,y′) ≠ (x,y) such that H(x′,y′) = H(x,y).</p><p>Define z = x ⊕ y and h = H(x,y). Choose any z′ with z′ ≠ z.</p><p>Which choice of x′ and y′ gives a valid second preimage?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q24" value="A" data-correct> <span>y′ = h ⊕ F(z′) and x′ = z′ ⊕ y′.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q24" value="B"> <span>y′ = y and x′ = z′.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q24" value="C"> <span>y′ = F(z′) and x′ = h.</span></label>
+<label class="choice"><input type="radio" name="exam-8-q24" value="D"> <span>y′ = z′ and x′ = x.</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> y′ = h ⊕ F(z′) and x′ = z′ ⊕ y′.</p><p><strong>Feedback.</strong> The new internal value is z′, so H(x′,y′)=F(z′) ⊕ h ⊕ F(z′)=h. The original and new inputs differ.</p><p class="source">The exam uses a different construction and answer choices.</p><p class="source">Original Quiz 11, Question 1</p></div></fieldset>
+<!-- Original Quiz 2, Question 1 -->
+<fieldset class="question" data-type="single" data-source="2:1"><legend>Question 25</legend><p class="question-type">Multiple choice · 1 point</p><div class="stem"><p>Which of the following features made the Enigma machine more secure, but also contributed to its eventual cryptanalysis?</p></div>
+<div class="choices">
+<label class="choice"><input type="radio" name="exam-8-q25" value="A"> <span>The plugboard</span></label>
+<label class="choice"><input type="radio" name="exam-8-q25" value="B"> <span>The rotor settings</span></label>
+<label class="choice"><input type="radio" name="exam-8-q25" value="C" data-correct> <span>The reflector</span></label>
+<label class="choice"><input type="radio" name="exam-8-q25" value="D"> <span>The rotor movement mechanism</span></label>
+</div>
+<div class="question-feedback" hidden><p class="question-score"></p><p><strong>Correct answer.</strong> The reflector</p><p><strong>Feedback.</strong> Review the correct answer(s) shown above.</p><p class="source">Original Quiz 2, Question 1</p></div></fieldset><div class="quiz-actions"><button type="submit" class="btn btn-primary">Submit exam</button><button type="reset" class="btn btn-default" hidden>Try again</button></div></form></section></main><script>
+const form=document.querySelector('form'), questions=[...form.querySelectorAll('.question')], result=form.querySelector('.quiz-result'), submit=form.querySelector('[type=submit]'), reset=form.querySelector('[type=reset]'), prog=document.querySelector('progress'), progText=document.querySelector('#progress-text');
+function answered(q){let controls=[...q.querySelectorAll('input, select')];return ['single','multiple','truefalse'].includes(q.dataset.type)?controls.some(x=>x.checked):controls.every(x=>x.value.trim()!=='')}
+function update(){let a=questions.filter(answered).length;prog.value=a;progText.textContent=a+' / '+questions.length+' answered'}
+form.addEventListener('input',update);form.addEventListener('change',update);
+form.addEventListener('submit',e=>{e.preventDefault();if(submit.disabled)return;let total=0;for(const q of questions){let controls=[...q.querySelectorAll('input, select')], type=q.dataset.type,s=0;
+if(['single','multiple','truefalse'].includes(type)){let correct=controls.filter(x=>x.hasAttribute('data-correct'));let good=correct.filter(x=>x.checked).length,bad=controls.filter(x=>x.checked&&!x.hasAttribute('data-correct')).length;s=Math.max(0,(good-bad)/correct.length);for(const c of controls){if(c.hasAttribute('data-correct'))c.closest('label').classList.add('correct');else if(c.checked)c.closest('label').classList.add('incorrect')}}
+else if(type==='text'){let c=controls[0];const norm=x=>x.trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!]+$/,'');s=Number(norm(c.value)===norm(c.dataset.answer));c.classList.add(s?'right':'wrong')}
+else if(type==='numeric'){let c=controls[0];s=c.value.trim()!==''&&Number(c.value)===Number(c.dataset.answer)?1:0;c.classList.add(s?'right':'wrong')}
+else{let good=controls.filter(c=>c.value===c.dataset.answer).length;s=type==='ordering'?Number(good===controls.length):good/controls.length;for(const c of controls)c.classList.add(c.value===c.dataset.answer?'right':'wrong')}
+total+=s;q.dataset.score=String(s);q.querySelector('.question-score').textContent=(s===1?'Correct':s===0?'Incorrect':'Partially correct')+' — '+Number(s.toFixed(3))+' / 1 point';q.querySelector('.question-feedback').hidden=false;for(const c of controls)c.disabled=true}
+result.textContent='Score: '+Number(total.toFixed(3))+' / 25 points ('+Number((total/25*100).toFixed(2))+'%)';result.hidden=false;submit.disabled=true;reset.hidden=false;result.focus();result.scrollIntoView({behavior:'smooth',block:'start'})});
+form.addEventListener('reset',()=>{for(const q of questions){delete q.dataset.score;q.querySelector('.question-feedback').hidden=true;for(const c of q.querySelectorAll('input, select')){c.disabled=false;c.classList.remove('right','wrong')}for(const label of q.querySelectorAll('.choice'))label.classList.remove('correct','incorrect')}result.hidden=true;submit.disabled=false;reset.hidden=true;setTimeout(update,0);window.scrollTo({top:0,behavior:'smooth'})});
+const fs=document.querySelector('.quiz-fullscreen');fs.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){fs.textContent='Full screen unavailable'}});document.addEventListener('fullscreenchange',()=>{fs.textContent=document.fullscreenElement?'Exit full screen':'Full screen'});update();
+</script></body></html>

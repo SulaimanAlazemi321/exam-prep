@@ -140,7 +140,7 @@ async function renderRoute(moveFocus) {
     if (moveFocus) moduleTitle.focus();
     return;
   }
-  if (location.protocol === "file:") {
+  if (quizLink.hasAttribute("data-standalone") || location.protocol === "file:") {
     location.replace(quizLink.href);
     return;
   }
@@ -368,7 +368,7 @@ function initializeQuiz(panel) {
 if (main) {
   main.addEventListener("click", event => {
     const link = event.target.closest("[data-quiz-route]");
-    if (!link || location.protocol === "file:" || event.button !== 0 ||
+    if (!link || link.hasAttribute("data-standalone") || location.protocol === "file:" || event.button !== 0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     location.hash = link.dataset.quizRoute;
