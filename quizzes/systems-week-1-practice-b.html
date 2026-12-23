@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 1 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-1-practice-b" aria-labelledby="systems-week-1-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-1-practice-b-title" tabindex="-1">Quiz 1 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 1 · Introduction to C · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are reasons one would choose C to implement part of an operating system?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q1" data-correct><span>It allows the programmer to manipulate memory addresses</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q1" data-correct><span>It can be compiled to native machine code</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q1"><span>Unused dynamically allocated memory is automatically reclaimed</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q1" data-correct><span>It allows the use of a small runtime environment</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q1"><span>The size of each array is checked at runtime</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> C gives low-level control with little runtime support. The programmer is responsible for bounds and lifetime.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is displayed on the standard output?</p>
+          <pre><code>int i = 3;
+printf(&quot;%d&quot;, i);
+printf(&quot;%d&quot;, i + 2);</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q2"><span>8</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q2" data-correct><span>35</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q2"><span>32</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q2"><span>3 5</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The two calls display 3 and 5 with no intervening character.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each expression with its value on an x86-64 Linux machine. Assume int a[5]; and char *p;</p>
+          <ol type="A"><li>2</li><li>8</li><li>1</li><li>20</li><li>4</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-1-practice-b-q3-1">sizeof(a)</label><select id="systems-week-1-practice-b-q3-1" name="systems-week-1-practice-b-q3-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q3-2">sizeof(p)</label><select id="systems-week-1-practice-b-q3-2" name="systems-week-1-practice-b-q3-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q3-3">sizeof(*p)</label><select id="systems-week-1-practice-b-q3-3" name="systems-week-1-practice-b-q3-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q3-4">sizeof(a[0])</label><select id="systems-week-1-practice-b-q3-4" name="systems-week-1-practice-b-q3-4" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q3-5">sizeof(short)</label><select id="systems-week-1-practice-b-q3-5" name="systems-week-1-practice-b-q3-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–B, 3–C, 4–E, 5–A</p>
+          <p><strong>Feedback.</strong> The whole array occupies five integers. A pointer has its own size independent of its target.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>What does the following code print?</p>
+          <pre><code>int a[2][4] = {{8, 3, 7, 6}, {2, 0, 5, 4}};
+printf(&quot;%d&quot;, a[0][a[1][0]]);</code></pre>
+          <label for="systems-week-1-practice-b-q4-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q4-0" name="systems-week-1-practice-b-q4-0" data-answer="7">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 7</p>
+          <p><strong>Feedback.</strong> The inner indexing gives 2. Index 2 of the first row contains 7.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Assume we execute ./test 8 12 4 on the command line. What is printed by the following statement in main?</p>
+          <pre><code>printf(&quot;%d&quot;, atoi(argv[2]) - atoi(argv[argc-1]));</code></pre>
+          <label for="systems-week-1-practice-b-q5-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q5-0" name="systems-week-1-practice-b-q5-0" data-answer="8">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 8</p>
+          <p><strong>Feedback.</strong> argc is 4, so this subtracts 4 from 12.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>How many bytes are reserved for the array below on x86-64 Linux? Assume no padding.</p>
+          <pre><code>struct pair {
+    double d;
+    char tag[4];
+};
+struct pair a[3];</code></pre>
+          <label for="systems-week-1-practice-b-q6-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q6-0" name="systems-week-1-practice-b-q6-0" data-answer="36">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 36</p>
+          <p><strong>Feedback.</strong> Each entry uses 8 + 4 bytes. There are three entries.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>What is printed by the following loop?</p>
+          <pre><code>int n = 10;
+while (n &gt; 1) {
+    n -= 2;
+    if (n == 6) continue;
+    printf(&quot;%d &quot;, n);
+}</code></pre>
+          <label for="systems-week-1-practice-b-q7-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q7-0" name="systems-week-1-practice-b-q7-0" data-answer="8 4 2 0">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 8 4 2 0</p>
+          <p><strong>Feedback.</strong> The test precedes the subtraction. Only 6 is skipped.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each call with its output. Assume int x = 15;</p>
+          <ol type="A"><li>x</li><li>15</li><li>%</li><li>f</li><li>0xf</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-1-practice-b-q8-1">printf(&quot;%x&quot;, x + 0u);</label><select id="systems-week-1-practice-b-q8-1" name="systems-week-1-practice-b-q8-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q8-2">printf(&quot;%d&quot;, x);</label><select id="systems-week-1-practice-b-q8-2" name="systems-week-1-practice-b-q8-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q8-3">printf(&quot;%c&quot;, &#x27;x&#x27;);</label><select id="systems-week-1-practice-b-q8-3" name="systems-week-1-practice-b-q8-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q8-4">printf(&quot;%%&quot;);</label><select id="systems-week-1-practice-b-q8-4" name="systems-week-1-practice-b-q8-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-1-practice-b-q8-5">printf(&quot;%s&quot;, &quot;0xf&quot;);</label><select id="systems-week-1-practice-b-q8-5" name="systems-week-1-practice-b-q8-5" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–B, 3–A, 4–C, 5–E</p>
+          <p><strong>Feedback.</strong> Hexadecimal 15 is f. A quoted character is literal and %% prints a percent sign.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Assume short a[6] starts at address 0xA0 on x86-64. Select the statements that are true.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q9" data-correct><span>The address one past the array is 0xAC</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q9" data-correct><span>The last element starts at 0xAA</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q9"><span>a[3] starts at 0xA3</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q9"><span>a[0] contains 0xA0 by definition</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q9" data-correct><span>a occupies 12 bytes</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Each short takes 2 bytes. Index 5 is 10 bytes past the base.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>When this code executes, what is displayed?</p>
+          <pre><code>void swap(int x, int y) {
+    int tmp = x; x = y; y = tmp;
+}
+int main(void) {
+    int a = 3, b = 8;
+    swap(a, b);
+    printf(&quot;%d %d&quot;, a, b);
+}</code></pre>
+          <label for="systems-week-1-practice-b-q10-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q10-0" name="systems-week-1-practice-b-q10-0" data-answer="3 8">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 3 8</p>
+          <p><strong>Feedback.</strong> The function swaps copies of the values.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Assume int x = 3; int *p = &amp;x; int *q = p; and that x and p are located at addresses 0x520 and 0x620 respectively. What is the value of q in hexadecimal starting with 0x?</p>
+          <label for="systems-week-1-practice-b-q11-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q11-0" name="systems-week-1-practice-b-q11-0" data-answer="0x520">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x520</p>
+          <p><strong>Feedback.</strong> Assignment copies the address stored in p.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>What is printed on the console?</p>
+          <pre><code>int x = 5;
+int *p = &amp;x;
+int **q = &amp;p;
+**q += 7;
+printf(&quot;%d&quot;, x);</code></pre>
+          <label for="systems-week-1-practice-b-q12-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q12-0" name="systems-week-1-practice-b-q12-0" data-answer="12">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 12</p>
+          <p><strong>Feedback.</strong> Dereferencing q twice designates x.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Assume the following allocation succeeds:</p>
+          <pre><code>int *a = malloc(8 * sizeof(int));
+int *b = a + 3;</code></pre>
+          <p>Select the valid operations considered independently.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q13"><span>b[5] = 1;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q13"><span>free(b);</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q13" data-correct><span>b[-2] = 3;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q13" data-correct><span>b[0] = 7;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q13" data-correct><span>*(b+4) = 6;</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The valid writes reach indices 3, 1 and 7. Only the original allocation pointer may be freed.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Assume int a[4]; int *p = &amp;a[2]; int **q = &amp;p; The array starts at 0x100 and an int is 4 bytes. What is the value of *q in hexadecimal starting with 0x?</p>
+          <label for="systems-week-1-practice-b-q14-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-practice-b-q14-0" name="systems-week-1-practice-b-q14-0" data-answer="0x108">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x108</p>
+          <p><strong>Feedback.</strong> p points 8 bytes beyond the start.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which call reserves exactly enough space for a copy of a C string s including its terminator?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q15"><span>malloc(strlen(s) - 1)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q15" data-correct><span>malloc(strlen(s) + 1)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q15"><span>malloc(strlen(s))</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q15"><span>malloc(sizeof(char))</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> strlen excludes the final null character.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>The following function leaks memory when malloc succeeds, true or false?</p>
+          <pre><code>void f(void) {
+    int *p = malloc(sizeof(int));
+    int *q = p;
+    free(q);
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q16"><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q16" data-correct><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The copy refers to the same allocation, which is released once.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What does the following code display?</p>
+          <pre><code>char a[] = &quot;cat&quot;;
+char b[] = &quot;car&quot;;
+if (strcmp(a,b) &gt; 0) printf(&quot;A&quot;);
+else printf(&quot;B&quot;);</code></pre>
+          <p>Assume ASCII.</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q17"><span>0</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q17"><span>cat</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q17"><span>B</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q17" data-correct><span>A</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The first differing characters are t and r. The former has the larger ASCII value.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the header files needed for the following code.</p>
+          <pre><code>char buf[32];
+if (fgets(buf, sizeof(buf), stdin))
+    printf(&quot;%zu&quot;, strlen(buf));</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q18"><span>unistd.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q18" data-correct><span>stdio.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q18"><span>stdlib.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-practice-b-q18" data-correct><span>string.h</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Stream I/O uses stdio.h. strlen uses string.h.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Assume the following declarations:</p>
+          <pre><code>char a[8] = &quot;abc&quot;;</code></pre>
+          <p>The expression sizeof(a) is equal to strlen(a), true or false?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q19"><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q19" data-correct><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The array has 8 bytes and the string length is 3.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>Assume realloc succeeds in extending a 4-byte allocation to 8 bytes. The last four bytes are guaranteed to be zero, true or false?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q20"><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-practice-b-q20" data-correct><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The original data is retained but the additional space has unspecified contents.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

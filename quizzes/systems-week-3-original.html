@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 3 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-3-original" aria-labelledby="systems-week-3-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-3-original-title" tabindex="-1">Quiz 3 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 3 · Operating Systems Part 1 · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following is not typically considered a core function of an operating system?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q1" data-correct><span>Application-level user interface design (e.g. styling and layout)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q1"><span>Memory allocation and protection</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q1"><span>Process management and inter process communications</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q1"><span>Process scheduling</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q1"><span>I/Os such as disk and network</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Application interface deisng is typically realised in user space, while all the other features are generally handled by the OS.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each topic on the left with its correct description.</p>
+          <ol type="A"><li>A minimal kernel plus device drivers and services in a microkernel architecture</li><li>The core part of an OS, managing CPU, memory, devices; not the full distribution</li><li>The set of components that is assumed to behave correctly to enforce security</li><li>The assumed capabilities or actions of an attacker in a system</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q2-1">Kernel</label><select id="systems-week-3-original-q2-1" name="systems-week-3-original-q2-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q2-2">Trusted Computing Base (TCB)</label><select id="systems-week-3-original-q2-2" name="systems-week-3-original-q2-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q2-3">Hybrid kernel</label><select id="systems-week-3-original-q2-3" name="systems-week-3-original-q2-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q2-4">Threat model</label><select id="systems-week-3-original-q2-4" name="systems-week-3-original-q2-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–C, 3–A, 4–D</p>
+          <p><strong>Feedback.</strong> Correct! The term kernel denotes the core part of an OS, managing CPU, memory, devices; not the full distribution.The TCB is the set of components that is assumed to be working fine in order to ensure the security guarantees of a system. A threat model is the list of things an attacker can and/or cannot achieve. A hybird kernel mixes the characteristics of a monolithic kernel with that of a microkernel (e.g. devices and services running as processes in user space).</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The hybrid kernel description is a simplified course example. Hybrid designs vary in which services and drivers run in kernel space.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements correctly describe aspects of an operating system’s threat model?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q3"><span>The threat model only concerns physical attacks and not software-based threats.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q3" data-correct><span>The threat model helps determine which parts of the OS must be within the Trusted Computing Base (TCB).</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q3"><span>A threat model assumes that all components of the OS are always trusted and cannot fail.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q3" data-correct><span>Changing the assumed attacker capabilities can affect the design and complexity of security mechanisms.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q3" data-correct><span>The threat model defines what types of attackers or actions the system is designed to defend against.</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! A threat model defines the capabilities of the attacker, which helps determining what the TCB shoud be. Updating the threat model may require re-designing part of the security aspects of a given system. All components of a modern OS cannot be assumed to be trusted in all cases. A threat model is also concerned about much more than just physical attacks.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following statements about privilege modes in CPUs is correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q4"><span>Applications can execute privileged instructions directly in user mode</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q4"><span>Switching between user mode and kernel mode is an operation similar to a function call</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q4"><span>User mode allows direct access to MMU settings and page tables</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q4" data-correct><span>Kernel mode (supervisor mode) allows the execution of privileged instructions</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! On modern processor, the CPU needs to run with the proper privilege level (supervisor mode) to execute privileged instructions, that cannot be invoked by applications directly. This prevents applications running in user mode from accessing the MMU/page tables directly. A user/kernel switch is a complex operation involving saving the state of the application in memory and restoring kernel state, quite different from what happens upon a function call.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are true about system calls?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q5" data-correct><span>They allow applications to safely request services from the kernel</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q5"><span>They bypass CPU privilege levels</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q5" data-correct><span>They are invoked via an Application Binary Interface (ABI) at the machine level</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q5" data-correct><span>They execute a special instruction that triggers an exception or trap</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q5"><span>They allow applications to directly access kernel memory</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> System calls allow application to request services from the OS. They are done through a special instruction that triggers and exception and traps to the kernel. The registers holding system calls&#x27; parameters and return values are defined in a ABI. They do not bypass privilege levels and cannot allow an application to access kernel memory directly.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each of the following as either a hardware interrupt events or a software exception.</p>
+          <ol type="A"><li>Hardware interrupt</li><li>Software exception</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q6-1">Page fault</label><select id="systems-week-3-original-q6-1" name="systems-week-3-original-q6-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q6-2">System call invocation</label><select id="systems-week-3-original-q6-2" name="systems-week-3-original-q6-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q6-3">Division by zero</label><select id="systems-week-3-original-q6-3" name="systems-week-3-original-q6-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q6-4">Signal that a key has been pressed on the keyboard</label><select id="systems-week-3-original-q6-4" name="systems-week-3-original-q6-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q6-5">Network card notifying that a packet as arrived</label><select id="systems-week-3-original-q6-5" name="systems-week-3-original-q6-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–B, 4–A, 5–A</p>
+          <p><strong>Feedback.</strong> Correct! Notifications coming from I/O devices such as the network card or the keyboard are hardware interrupts, while page faults, division by zero, and system calls are software exception.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each concept with its correct description.</p>
+          <ol type="A"><li>Hardware feature defining privilege levels of CPU execution on x86</li><li>CPU mode that allows execution of privileged instructions</li><li>Mechanism for applications to safely request services from the OS</li><li>CPU mode for application execution with restricted privileges</li><li>Maps virtual addresses to physical memory and isolates processes</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q7-1">System call</label><select id="systems-week-3-original-q7-1" name="systems-week-3-original-q7-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-3-original-q7-2">MMU (Memory Management Unit)</label><select id="systems-week-3-original-q7-2" name="systems-week-3-original-q7-2" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-3-original-q7-3">Supervisor mode</label><select id="systems-week-3-original-q7-3" name="systems-week-3-original-q7-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-3-original-q7-4">User mode</label><select id="systems-week-3-original-q7-4" name="systems-week-3-original-q7-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-3-original-q7-5">Protection rings</label><select id="systems-week-3-original-q7-5" name="systems-week-3-original-q7-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–E, 3–B, 4–D, 5–A</p>
+          <p><strong>Feedback.</strong> Correct! The MMU handles the virtual to physical address mapping. The CPU has multiple privilege levels, called rings with x86, including supervisor mode for the kernel and user mode for applications. System calls represent the mechanism used by applications to request services from the kernel.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the primary purpose of the fork() primitive in Unix-like operating systems?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q8"><span>To execute a program in a new process</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q8"><span>To terminate a running process</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q8"><span>To allocate memory for a process</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q8" data-correct><span>To create a new process by duplicating the calling process</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! fork() is used to create a process by duplicating the calling process address space and system resources. It is not used to allocate memory or terminate a running process. fork() can be involved in the execution of a new process, but not without a call to one of the primitives from the exec() family.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are characteristics of a process in a Unix-like operating system?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q9" data-correct><span>Each process has its own unique Process ID (PID)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q9"><span>Processes can share memory space by default</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q9" data-correct><span>Processes can communicate with each other through Inter-Process Communication (IPC) mechanisms</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q9" data-correct><span>Each process has its own virtual address space</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Each process has its own PID and addres space. Different processes can communicate with IPCs but do not share memory by default.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match the following primitives and commands with their descriptions.</p>
+          <ol type="A"><li>Returns the Process ID (PID) of the calling process</li><li>Creates a new process by duplicating the calling process</li><li>Displays the process tree showing parent-child relationships</li><li>Lists all running processes with their PIDs</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q10-1">ps</label><select id="systems-week-3-original-q10-1" name="systems-week-3-original-q10-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q10-2">fork()</label><select id="systems-week-3-original-q10-2" name="systems-week-3-original-q10-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q10-3">pstree</label><select id="systems-week-3-original-q10-3" name="systems-week-3-original-q10-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q10-4">getpid()</label><select id="systems-week-3-original-q10-4" name="systems-week-3-original-q10-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–B, 3–C, 4–A</p>
+          <p><strong>Feedback.</strong> Correct! fork() creates a new process, getpid() returns the calling process&#x27; PID, ps allows listing all runing processes in the system, and pstree displays the process tree.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> Plain ps normally lists a subset of processes. Use ps -e to list all processes visible to the caller.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the following code:</p>
+          <pre><code>#include &lt;stdio.h&gt;
+#include &lt;unistd.h&gt;
+#include &lt;sys/wait.h&gt;
+int main() {
+    pid_t pid = fork();
+    if (pid == 0) {
+        // Child process
+        char *args[] = {&quot;/bin/echo&quot;, &quot;Hello from child&quot;, NULL};
+        execve(args[0], args, NULL);
+        printf(&quot;This line may or may not print\n&quot;);
+    } else {
+        // Parent process
+        wait(NULL);
+        printf(&quot;Child finished execution\n&quot;);
+    }
+    return 0;
+}</code></pre>
+          <p>What is the expected behaviour of the program?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q11"><span>The child process prints &quot;Hello from child&quot;, followed by &quot;This line may or may not print&quot;, and the parent prints &quot;Child finished execution&quot; after the child terminates</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q11" data-correct><span>The child process prints &quot;Hello from child&quot;, and the parent prints &quot;Child finished execution&quot; after the child terminates</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q11"><span>The parent process executes the echo command and the child waits.</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q11"><span>The program will crash because execve cannot be used with fork</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q11"><span>Both parent and child processes print &quot;Hello from child&quot; simultaneously.</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The child will print &quot;Hello from child&quot; and exit, after which the parent will print &quot;Child finished execution&quot;.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements are true regarding inter-process communication (IPC) using shared memory, pipes (FIFO), and thread synchronization using pthread_mutex?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q12"><span>pthread_mutex can be used to prevent data races between threads within the same process, but cannot synchronize access to shared memory between separate processes.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q12" data-correct><span>Using mkfifo(), processes can communicate by reading and writing bytes to a named pipe in a producer-consumer fashion</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q12" data-correct><span>Shared memory allows multiple processes to access the same memory region directly, providing high-speed communication</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q12" data-correct><span>Without proper locking (e.g., pthread_mutex or semaphores), concurrent writes to shared memory may result in race conditions or inconsistent data.</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Shared memory lets several processes access the same physical pages which can be faster than other forms of IPCs such as pipes/sockets. Accesses to shared data from different processes/threads require locks such as pthread mutexes to avoid race conditions. A pipe is a form of unidirectional IPC that can be created with mkfifo().</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes the behavior of a futex (fast userspace mutex) in Linux?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q13"><span>A futex operates entirely in user space, without ever involving the kernel</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q13"><span>A futex automatically provides inter-process communication across machines on a network</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q13" data-correct><span>A futex operates mostly in user space and only invokes the kernel when there is contention</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q13"><span>A futex always requires a kernel call for every lock and unlock operation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! A futex synchronises accesses to shared memory on a single machine. It tries to operate mostly in user space for performance reasons, but must involve the kernel when there is contention and tasks need to be put to sleep or awaken.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In Linux’s Completely Fair Scheduler (CFS), which of the following determines when a running thread is preempted?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q14"><span>When the thread completes exactly 1 second of execution</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q14"><span>Only when the user manually calls sched_yield()</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q14"><span>When any thread with a lower nice value exists in the system</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q14" data-correct><span>When the thread has used all its allocated timeslice or a thread with a smaller vruntime becomes ready</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! A thread is preempted by CFS when it exceeds its timeslice or when another thread with a smaller vruntime wakes up.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> This question uses the classic CFS model taught in the lecture. Blocking and wakeups can also trigger rescheduling.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are key objectives of an operating system scheduler?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q15" data-correct><span>Ensure fairness among tasks with the same priority</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q15" data-correct><span>Maintain responsiveness for latency-sensitive tasks</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q15" data-correct><span>Maximize throughput by minimizing context switch overhead</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q15"><span>Guarantee that all threads execute in FIFO order</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q15" data-correct><span>Scale efficiently to a large number of cores</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! A scheduler&#x27;s key objectives include maximising throughput, reducing latency, ensuring faireness, and scaling to high number of cores and tasks.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each scheduling concept with its description:</p>
+          <ol type="A"><li>Data structure storing all ready-to-run threads on a CPU, implemented as a red-black tree for CFS</li><li>Mechanism that allows the OS to interrupt a running thread when appropriate</li><li>Weighted time a thread has spent running, used to determine scheduling order</li><li>Fixed interval of CPU time allocated to a thread within the scheduling period</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q16-1">vruntime</label><select id="systems-week-3-original-q16-1" name="systems-week-3-original-q16-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q16-2">Runqueue</label><select id="systems-week-3-original-q16-2" name="systems-week-3-original-q16-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q16-3">Timeslice</label><select id="systems-week-3-original-q16-3" name="systems-week-3-original-q16-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q16-4">Preemption</label><select id="systems-week-3-original-q16-4" name="systems-week-3-original-q16-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–A, 3–D, 4–B</p>
+          <p><strong>Feedback.</strong> Correct! CFS&#x27; vruntime is a weighted measure of how much time a thread has been running, used for scheduling decisions. The timeslice is a fixed interval of CPU time allocated to a thread. A runqueue is a list of all threads ready to run on a core, it is implemented with CFS as a red-black tree. Preemption is the mechanism allowing the scheduler to interrupt a running thread and replacing it by another.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes the role of the MMU (Memory Management Unit) in modern CPUs?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-original-q17"><span>It maintains the supervisor/user access bits in page tables</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q17"><span>It executes all memory load and store instructions in software</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q17" data-correct><span>It translates virtual addresses to physical addresses transparently</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-original-q17"><span>It allocates memory for the kernel using the buddy system</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The MMU handles virtual memory, the translation of virtual addresses into physical ones.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following mechanisms enforce memory protection and security invariants in modern operating systems?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q18"><span>Allocating physical memory using kmalloc()</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q18"><span>Using segmentation to divide memory into fixed-size blocks</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q18" data-correct><span>Setting present/read/write/user/supervisor metadata bits in page table entries</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q18" data-correct><span>Mapping the kernel in supervisor-only memory in each process address space</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-original-q18" data-correct><span>Using disjoint page tables for each process</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Memory protection is enforced by having separate address space for different processes, mapping kernel memory as accessible in supervisor mode only, and by maintaining protection bits (present/read/write/execute) in the page tables.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each kernel memory management layer in Linux with its description.</p>
+          <ol type="A"><li>Allocates physical pages in power-of-two contiguous blocks, supports splitting/merging</li><li>Kernel allocation for small, fast, contiguous memory, usable in interrupt context</li><li>System of caches for frequently used objects, aim to reduce fragmentation</li><li>Kernel allocation for large, page-granularity memory, mapped on demand</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q19-1">kmalloc()</label><select id="systems-week-3-original-q19-1" name="systems-week-3-original-q19-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q19-2">Buddy system</label><select id="systems-week-3-original-q19-2" name="systems-week-3-original-q19-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q19-3">vmalloc()</label><select id="systems-week-3-original-q19-3" name="systems-week-3-original-q19-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-original-q19-4">SLAB allocator</label><select id="systems-week-3-original-q19-4" name="systems-week-3-original-q19-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–D, 4–C</p>
+          <p><strong>Feedback.</strong> kmalloc() is used for small-sized allocation of memory physically contiguous, while vmalloc() is used for larger allocation of memory that is not necessarily contiguous in physical memory. The SLAB allocator is a system of caches for same-sized allocation aiming at reducing fragmentation. The buddy system is the low-level physical memory allocator, managing memory at the page granularity in block of power-of-two-sized contiguous pages.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> kmalloc in interrupt context requires suitable non-sleeping allocation flags. vmalloc provides virtual contiguity and does not generally defer allocating the backing pages until first access.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following memory allocation concepts as either virtual memory concepts or kernel memory allocation.</p>
+          <ol type="A"><li>Virtual memory concepts</li><li>Kernel memory allocation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-original-q20-1">SLAB layer</label><select id="systems-week-3-original-q20-1" name="systems-week-3-original-q20-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-2">Segmentation</label><select id="systems-week-3-original-q20-2" name="systems-week-3-original-q20-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-3">Buddy system</label><select id="systems-week-3-original-q20-3" name="systems-week-3-original-q20-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-4">kmalloc()</label><select id="systems-week-3-original-q20-4" name="systems-week-3-original-q20-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-5">Page table</label><select id="systems-week-3-original-q20-5" name="systems-week-3-original-q20-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-6">MMU</label><select id="systems-week-3-original-q20-6" name="systems-week-3-original-q20-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-original-q20-7">vmalloc()</label><select id="systems-week-3-original-q20-7" name="systems-week-3-original-q20-7" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–B, 4–B, 5–A, 6–A, 7–B</p>
+          <p><strong>Feedback.</strong> Correct! The MMU, paging, and segmentation are virtual memory concepts. kmalloc(), vmalloc(), the SLAB layer and the buddy system are kernel memory allocation concepts.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

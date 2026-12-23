@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 2 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-2-practice-b" aria-labelledby="systems-week-2-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-2-practice-b-title" tabindex="-1">Quiz 2 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 2 · Memory Safety · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are true about paging?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q1" data-correct><span>Permissions can differ between pages</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q1"><span>Every virtual address occupies a byte of RAM</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q1" data-correct><span>Two consecutive virtual pages can map to non-consecutive frames</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q1" data-correct><span>A virtual page can be unmapped</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Page tables describe individual mappings and access rights.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which areas of a running C program would typically require write permission?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q2" data-correct><span>The heap</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q2" data-correct><span>The stack</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q2" data-correct><span>Global variables modified by main</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q2"><span>The executable instructions of libc</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q2"><span>Read-only string literals</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Each of the first three kinds of storage can hold mutable data.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider the following memory map:</p>
+          <pre><code>500000-502000 r-xp /tmp/app
+502000-504000 rw-p /tmp/app
+600000-608000 rw-p [heap]
+780000-782000 r-xp /lib/ld.so</code></pre>
+          <p>Give addresses in hexadecimal starting with 0x.</p>
+          <label for="systems-week-2-practice-b-q3-0">Where does the writable segment of app start?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-practice-b-q3-0" name="systems-week-2-practice-b-q3-0" data-answer="0x502000">
+          <label for="systems-week-2-practice-b-q3-1">What is the last byte of the heap?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-practice-b-q3-1" name="systems-week-2-practice-b-q3-1" data-answer="0x607fff">
+          <label for="systems-week-2-practice-b-q3-2">Where does the loader code start?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-practice-b-q3-2" name="systems-week-2-practice-b-q3-2" data-answer="0x780000">
+          <label for="systems-week-2-practice-b-q3-3">What is the loader filename?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-practice-b-q3-3" name="systems-week-2-practice-b-q3-3" data-answer="ld.so">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x502000, 0x607fff, 0x780000, ld.so</p>
+          <p><strong>Feedback.</strong> The right endpoint is excluded, so the last heap byte is one less than 0x608000.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Assume long x = 9, y = 4; and a function taking four long integers. Match each System V x86-64 register with its content when g(y, x+y, x-y, x) is called.</p>
+          <ol type="A"><li>9</li><li>4</li><li>5</li><li>13</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-practice-b-q4-1">%rdi</label><select id="systems-week-2-practice-b-q4-1" name="systems-week-2-practice-b-q4-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q4-2">%rsi</label><select id="systems-week-2-practice-b-q4-2" name="systems-week-2-practice-b-q4-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q4-3">%rdx</label><select id="systems-week-2-practice-b-q4-3" name="systems-week-2-practice-b-q4-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q4-4">%rcx</label><select id="systems-week-2-practice-b-q4-4" name="systems-week-2-practice-b-q4-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–D, 3–C, 4–A</p>
+          <p><strong>Feedback.</strong> Evaluate the expressions before assigning their values to successive argument registers.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 5</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Assume f calls g twice in succession. Put these steps in the correct order.</p>
+          <ol type="A"><li>The first call saves its return address</li><li>g discards its first frame</li><li>Execution resumes in f after the first call</li><li>g creates its first frame</li><li>The second call saves its return address</li><li>g creates its second frame</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-practice-b-q5-1">Position 1</label><select id="systems-week-2-practice-b-q5-1" name="systems-week-2-practice-b-q5-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-practice-b-q5-2">Position 2</label><select id="systems-week-2-practice-b-q5-2" name="systems-week-2-practice-b-q5-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-practice-b-q5-3">Position 3</label><select id="systems-week-2-practice-b-q5-3" name="systems-week-2-practice-b-q5-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-practice-b-q5-4">Position 4</label><select id="systems-week-2-practice-b-q5-4" name="systems-week-2-practice-b-q5-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-practice-b-q5-5">Position 5</label><select id="systems-week-2-practice-b-q5-5" name="systems-week-2-practice-b-q5-5" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-practice-b-q5-6">Position 6</label><select id="systems-week-2-practice-b-q5-6" name="systems-week-2-practice-b-q5-6" class="form-control input-sm" data-answer="F"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–D, 3–B, 4–C, 5–E, 6–F</p>
+          <p><strong>Feedback.</strong> The calls are sequential. The first frame is gone when the second call begins.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What type of memory error does the following code contain?</p>
+          <pre><code>char s[4] = &quot;abc&quot;;
+printf(&quot;%c&quot;, s[5]);</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q6"><span>A memory leak</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q6"><span>An out of bounds write</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q6" data-correct><span>An out of bounds read</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q6"><span>A double free</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The subscript reads beyond the four elements.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What type of issue occurs in this code?</p>
+          <pre><code>int *p = NULL;
+*p = 5;</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q7"><span>A read of uninitialised memory</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q7"><span>A memory leak</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q7"><span>A double free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q7" data-correct><span>A NULL pointer dereference</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> p designates no integer object.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Assume malloc succeeds. Which memory error occurs?</p>
+          <pre><code>char *p = malloc(16);
+char *q = p;
+free(p);
+free(q);</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q8"><span>A memory leak</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q8"><span>A buffer overflow</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q8" data-correct><span>A double free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q8"><span>An uninitialised read</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Both variables refer to the same allocation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each access to an array int a[8] initialised to zero.</p>
+          <ol type="A"><li>Out of bounds</li><li>Within bounds</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-practice-b-q9-1">Reading a[7]</label><select id="systems-week-2-practice-b-q9-1" name="systems-week-2-practice-b-q9-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-practice-b-q9-2">Reading a[8]</label><select id="systems-week-2-practice-b-q9-2" name="systems-week-2-practice-b-q9-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-practice-b-q9-3">Writing a[-1]</label><select id="systems-week-2-practice-b-q9-3" name="systems-week-2-practice-b-q9-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-practice-b-q9-4">Writing *(a+3)</label><select id="systems-week-2-practice-b-q9-4" name="systems-week-2-practice-b-q9-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> Valid indices run from 0 through 7.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Concerning a pointer to an automatic local variable, select the true statements.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q10"><span>It must be released with free</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q10" data-correct><span>It may be passed to a function while the object lives</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q10"><span>Copying it extends the lifetime</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q10" data-correct><span>It cannot be used to access that object after its lifetime ends</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The local object&#x27;s lifetime depends on its enclosing block.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider this code:</p>
+          <pre><code>char d[8];
+strncpy(d, &quot;hi&quot;, sizeof(d));</code></pre>
+          <p>Which statements are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q11" data-correct><span>d[2] is zero</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q11" data-correct><span>strlen(d) is 2</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q11" data-correct><span>d[7] is zero</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q11"><span>The buffer is too small</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> strncpy pads the remaining positions with zeros when the source is short.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the inputs a network server should treat as untrusted when dealing with remote clients.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q12" data-correct><span>Lengths supplied by the client</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q12" data-correct><span>Request headers</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q12"><span>A hard-coded maximum message size</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q12" data-correct><span>Uploaded filenames</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A client can choose all these fields independently.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A file gives the number of records to allocate. What should be checked before filling the buffer?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q13" data-correct><span>Whether the byte count fits in size_t</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q13" data-correct><span>Whether the count is sensible</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q13" data-correct><span>Whether allocation succeeded</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q13"><span>Whether the filename is short enough to guarantee valid contents</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The count, multiplication and allocation can each fail independently.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are recommended practices when working with pointers in C?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q14" data-correct><span>Initialise pointers before use</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q14" data-correct><span>Check allocation failures</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q14" data-correct><span>Document which function releases each allocation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q14"><span>Free every alias independently</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> One allocation needs one owner responsible for its release.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A tool issues warnings for valid code. What is such a report called?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q15"><span>An untested path</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q15"><span>A memory leak</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q15"><span>A false negative</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q15" data-correct><span>A false positive</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The warning indicates a problem where there is none.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which practices help detect memory safety problems during development?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q16"><span>Suppress warnings about invalid conversions</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q16" data-correct><span>Enable compiler diagnostics</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q16" data-correct><span>Run instrumented tests</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q16" data-correct><span>Exercise boundary cases</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> These methods identify different classes of mistakes.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term with its description.</p>
+          <ol type="A"><li>A valid operation is reported</li><li>A real defect is missed</li><li>Extent of code exercised</li><li>Additional operations inserted to observe execution</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-practice-b-q17-1">False negative</label><select id="systems-week-2-practice-b-q17-1" name="systems-week-2-practice-b-q17-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q17-2">False positive</label><select id="systems-week-2-practice-b-q17-2" name="systems-week-2-practice-b-q17-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q17-3">Test coverage</label><select id="systems-week-2-practice-b-q17-3" name="systems-week-2-practice-b-q17-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q17-4">Instrumentation</label><select id="systems-week-2-practice-b-q17-4" name="systems-week-2-practice-b-q17-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–C, 4–D</p>
+          <p><strong>Feedback.</strong> A missed error and a spurious warning are opposite kinds of analysis error.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which mechanism varies the placement of memory regions between executions?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q18"><span>A compiler warning</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q18" data-correct><span>ASLR</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q18"><span>A stack canary</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-practice-b-q18"><span>CFI</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Address space layout randomisation changes region addresses.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements correctly describe runtime defences?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q19" data-correct><span>NX can prevent execution on data pages</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q19"><span>ASLR validates array indices</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q19" data-correct><span>A stack canary can detect changes to a guard value</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-practice-b-q19" data-correct><span>ASLR varies addresses</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Each defence addresses a particular property and leaves bounds checking separate.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each observation with the relevant mechanism.</p>
+          <ol type="A"><li>Static analysis</li><li>ASan</li><li>UBSan</li><li>NX</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-practice-b-q20-1">A data page rejects instruction fetches</label><select id="systems-week-2-practice-b-q20-1" name="systems-week-2-practice-b-q20-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q20-2">A test reports a heap bounds violation</label><select id="systems-week-2-practice-b-q20-2" name="systems-week-2-practice-b-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q20-3">A test reports signed arithmetic overflow</label><select id="systems-week-2-practice-b-q20-3" name="systems-week-2-practice-b-q20-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-practice-b-q20-4">Source is examined without running the program</label><select id="systems-week-2-practice-b-q20-4" name="systems-week-2-practice-b-q20-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–B, 3–C, 4–A</p>
+          <p><strong>Feedback.</strong> Page protection acts at runtime. The remaining examples are development tools.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

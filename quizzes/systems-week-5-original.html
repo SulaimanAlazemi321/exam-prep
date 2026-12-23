@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 5 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-5-original" aria-labelledby="systems-week-5-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-5-original-title" tabindex="-1">Quiz 5 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 5 · Software Compartmentalisation · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes the main goal of software compartmentalisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-original-q1" data-correct><span>To decompose software into lesser-privileged components that only have access to what they need</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q1"><span>To combine multiple modules for faster performance</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q1"><span>To prevent software from communicating with the operating system</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q1"><span>To eliminate all software bugs through isolation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Compartmentalisation breaks down monolithic applications or systems into lesser-privilege pieces of software named compartments.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are core security properties considered in software compartmentalisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2" data-correct><span>Confidentiality</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2"><span>Maintainability</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2" data-correct><span>Availability</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2"><span>Scalability</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2" data-correct><span>Integrity</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q2"><span>Authentication</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Compartmentalisation considers the entire CIA triad. Scalability and maintainability are also important, but do not relate directly to security.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each scenario with the corresponding trust model.</p>
+          <ol type="A"><li>Safebox</li><li>Mutual distrust</li><li>Sandbox</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q3-1">A security-critical part is isolated from the untrusted remainder</label><select id="systems-week-5-original-q3-1" name="systems-week-5-original-q3-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q3-2">A part of the program is untrusted and isolated from the rest</label><select id="systems-week-5-original-q3-2" name="systems-week-5-original-q3-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q3-3">Multiple compartments do not trust each other symmetrically</label><select id="systems-week-5-original-q3-3" name="systems-week-5-original-q3-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–C, 3–B</p>
+          <p><strong>Feedback.</strong> Correct! The safebox trust model isolate a trusted security critical component from the untrusted rest of the system. The sandbox model isolate an untrusted component from the trusted rest of the system. Mutual distrust corresponds to two or more components distrusting each others.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Assume a web server is compartmentalised by sandboxing 2 software components that are prone to being hacked: the HTTP parser, and libpng which is responsible for encoding images uploaded by users and served by the server in PNG format. Select the type of attacks that we can hope to prevent with this compartmentalisation.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q4"><span>A SQL injection with which the attacker inputs SQL code within a served webpage form with the hope of reading/overwriting part of a database the server is connected to</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q4" data-correct><span>A malformed HTTP request sent by the attacker with the hope of triggering a bug in the HTTP parser and then reading crypto keys from the libssl library responsible for encrypting HTTPS traffic between the server and its clients</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q4" data-correct><span>A badly-formed PNG image that would trigger a vulnerability within libpng then let the attacker escalate privileges by overwriting a security critical data structure within the authentication API of the main server&#x27;s code</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q4"><span>A malformed HTTP request sent by the attacker with the hope of triggering a bug in the HTTP parser and issue a malformed system call from there, with the goal of crashing the kernel, hence blocking the entire machine.</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Sandboxing libpng and the HTTP parser will protect against situations where the attacker leverages bugs within these components and then tries to access other components. These libraries are not involved in the case of a SQL injection. The bugs in the HTTP parser letting the attacker performs a malicious system call won&#x27;t be prevented either, as the sandbox only prevents attempts to access the program outside of the library containing the bug.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following statements best describes Compartment Interface Vulnerabilities (CIVs)?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-original-q5" data-correct><span>Vulnerabilities that arise from improper validation of control and data flow across compartment boundaries</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q5"><span>Vulnerabilities that occur due to poor encryption between compartments</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q5"><span>Vulnerabilities caused by excessive automation in compartmentalisation tools</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q5"><span>Vulnerabilities that occur when compartments are placed in the same memory address space</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! CIVs are vulnerabilities that arise from improper validation of control and data flow across compartment boundaries</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are steps commonly involved in automated compartmentalisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6"><span>Memory encryption</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6"><span>Switching to a memory safe programming language</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6" data-correct><span>Applying an isolation mechanism</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6" data-correct><span>Policy definition</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6" data-correct><span>Cross-compartment shared data management</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q6" data-correct><span>Interface sanitisation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Common steps in the compartmentalisation process involve defining a policy, handling shared data between compartments, sanitising cross-compartment interfaces, and applying and isolation mechanism. Switching to a memory safe language or encrypting memory is not generally involved, athough it can help with security in a broader sense.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are types of Compartment Interface Vulnerabilities (CIVs)?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7" data-correct><span>Data corruption</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7" data-correct><span>Temporal violations</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7"><span>SQL injections</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7" data-correct><span>Data leakage</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7" data-correct><span>Exposures of addresses</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q7"><span>Network congestion</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Exposure of data/addresses, data corruption and temporal safety violations are all classes of CIVs. SQL injections and network congestion are unrelated problems.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Match each example of a CIV with its corresponding vulnerability type.</p>
+          <ol type="A"><li>Data/address leakage</li><li>Data/address corruption</li><li>Temporal violations</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q8-1">Exposure of confidential data (e.g. passwords) accross compartments</label><select id="systems-week-5-original-q8-1" name="systems-week-5-original-q8-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-2">Exposure of references accross compartments, e.g. through a partially initialised data structure</label><select id="systems-week-5-original-q8-2" name="systems-week-5-original-q8-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-3">A time-of-check-to-time-of-use (TOCTTOU) vulnerability on shared data referenced by 2 compartments running concurrently</label><select id="systems-week-5-original-q8-3" name="systems-week-5-original-q8-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-4">A compartment A tricking a compartment B into indexing an array out of bounds in read mode</label><select id="systems-week-5-original-q8-4" name="systems-week-5-original-q8-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-5">A compartment A tricking a compartment B into overwriting some of its (B&#x27;s) pointers</label><select id="systems-week-5-original-q8-5" name="systems-week-5-original-q8-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-6">A compartment A tricking a compartment B into indexing an array out of bounds in write mode</label><select id="systems-week-5-original-q8-6" name="systems-week-5-original-q8-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q8-7">Improper ordering of calls for a compartment&#x27;s API</label><select id="systems-week-5-original-q8-7" name="systems-week-5-original-q8-7" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–A, 3–C, 4–A, 5–B, 6–B, 7–C</p>
+          <p><strong>Feedback.</strong> Exposing confidential data such as password or references, as well as tricking a compartment into readin an array out of bounds are addresses and data leakages. Tricking a compartment into overwriting data/references or indexing an array out of bounds in write mode represent address/data corruption. Misusing a compartment API by calling functions in the wrong order, as well as the TOCTTOU issue between concurrently running compartments sharing memory are temporal violations.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the following code:</p>
+          <pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+char crypto_key[32] = &quot;SECRET_VALUE&quot;;
+void encrypt(char *plaintext) {
+    for (int i = 0; i &lt; strlen(plaintext); i++) {
+        plaintext[i] ^= crypto_key[i % strlen(crypto_key)];  // XOR each byte with the key (repeating)
+    }
+}
+int main(int argc, char **argv) {
+    char buffer[128];
+    printf(&quot;Please enter text to encrypt: &quot;);
+    fgets(buffer, 128, stdin);
+    encrypt(buffer);
+    printf(&quot;result: %s\n&quot;, buffer);
+    return 0;
+}</code></pre>
+          <p>Let&#x27;s now assume we want to compartmentalise it and place encrypt() with the crypto key within its own safebox compartment, and main() within another compartment. Is there any inteface sanitisation work needed to obtain a proper compartmentalisation? Here we assume that the compartments will share an address space, and that they may run concurrently (e.g. as threads).</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q9" data-correct><span>The validity of what is pointed to by plaintext should be checked by encrypt()</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q9" data-correct><span>encrypt() should make a copy of what is pointed to by plaintext before accessing this data</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q9"><span>An additional parameter should be passed to encrypt(), to indicate the length of the string passed through plaintext.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q9"><span>There is no need for interface sanitisation here, by design the interface between main() and the safebox is safe</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Without proper checking there can be a number of CIVs: main() may be malicious and could try to attack the safebox by passing it an invalid pointer, e.g. NULL to crash the safebox, or something else to trick the safebox into corrupting its own data. Because the compartments address the same shared memory and run concurrently, there is also the need for a copy of what is pointed to by plaintext, otherwise any check done by encrypt() may be bypassed by main() if it modifies what plaintext points to after the check is done (TOCTTOU).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes a code-centric compartmentalisation policy?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-original-q10"><span>Compartments are dynamically created at runtime depending on user input</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q10"><span>Compartments are created based on execution threads or processes</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q10"><span>Compartments correspond to temporal units of execution</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q10" data-correct><span>Compartments are defined as regions of code, such as libraries or modules</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Code-centric policies split an application based on code regiones such as libraries or functions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements about automation in compartmentalisation are true</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q11"><span>Guided manual approaches eliminate the need for any human intervention</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q11" data-correct><span>Policy-refinement methods use high-level policies or annotations that frameworks translate into concrete implementations</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q11"><span>Fully automated methods always improve security guarantees</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q11" data-correct><span>Manual methods rely heavily on developer expertise and are prone to human error</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q11" data-correct><span>Increasing automation generally reduces engineering effort but may lower security</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Manual approaches require expertise and are prone to human errors. Guided manual approaches bring in a bit of automation for certain tasks but do not fully eliminate human intervention. Policy refinement methods automate compartmentalisation using high level policies (e.g. each library within its own compartment), complemented by some manual effort (e.g. to secure interfaces). Fully automated methods are hard to achieve and do not really improve security guarantees vs. manual approaches: in fact, automation overall trade off engineering effort at the cost of lower security.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each analysis technique with its main characteristics.</p>
+          <ol type="A"><li>Incomplete and may under-estimate, causing permission faults</li><li>Complete but tends to over-estimate, may cause oversharing</li><li>Combines static and dynamic but often inherits drawbacks of both</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q12-1">Static analysis</label><select id="systems-week-5-original-q12-1" name="systems-week-5-original-q12-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q12-2">Hybrid approaches</label><select id="systems-week-5-original-q12-2" name="systems-week-5-original-q12-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q12-3">Dynamic analysis</label><select id="systems-week-5-original-q12-3" name="systems-week-5-original-q12-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–C, 3–A</p>
+          <p><strong>Feedback.</strong> Correct! Static analysis generally overestimates which lower security due to e.g. oversharing when it is used to identify shared data. Dynamic analysis&#x27; completeness depends on its code coverage, which is generally not 100%. Hybrid approaches are not particular efficient because they combine the drawbacks of both types of analysis.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes a compartmentalisation abstraction?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-original-q13" data-correct><span>A simplification layer that provides primitives to express compartmentalisation policies in a program</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q13"><span>A method for encrypting inter-process communication</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q13"><span>A static analysis tool that identifies shared data between threads</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q13"><span>A mechanism that enforces hardware-level isolation between virtual machines</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! An abstraction is a general computer science term that denotes a simplification layer, hiding away the internal complexity of a software/hardware component under an easy-to-use interface. In the context of compartmentalisation, abstractions expose to the programmer a set of primitives that allows to express compartmentalisation policies in a program.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements about CALL/RETURN compartmentalisation abstractions are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q14" data-correct><span>They must enforce cross-compartment control flow integrity</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q14"><span>They can only be implemented at the kernel level</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q14"><span>They always execute asynchronously using message passing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q14" data-correct><span>They perform privileged domain switches between compartments</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q14" data-correct><span>They must clear registers and switch stacks to prevent data leaks</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> CALL/RETURN are used to indicate cross compartment switches, so they must perform the corresponding privilege domain switch. They also need to clear register and switch stack to avoid cross-compartment leaks. Further, they must enforce CFI to make sure a compartment can only be invoked through the API it exposes. They can be implemented at the kernel level, but also in user space. They can be executed asynchronously, but also synchronously.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each abstraction type with its corresponding description.</p>
+          <ol type="A"><li>Expresses when and how compartments are set up and terminated</li><li>Handles controlled execution transitions between compartments</li><li>Defines permissions or access rights for compartments</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q15-1">CALL/RETURN</label><select id="systems-week-5-original-q15-1" name="systems-week-5-original-q15-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q15-2">CREATE/DESTROY</label><select id="systems-week-5-original-q15-2" name="systems-week-5-original-q15-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-original-q15-3">ASSIGN</label><select id="systems-week-5-original-q15-3" name="systems-week-5-original-q15-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–C</p>
+          <p><strong>Feedback.</strong> Correct! CALL/RETURN are used for domain transitions, ASSIGN to assign permissions, and CREATE/DESTROY to create and destroy compartments.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following properties or approaches as belonging to Explicit or Implicit abstractions.</p>
+          <ol type="A"><li>Explicit abstractions</li><li>Implicit abstractions</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q16-1">Programmer places annotations marking shared variables</label><select id="systems-week-5-original-q16-1" name="systems-week-5-original-q16-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q16-2">In a web server, the compiler creates transparently a compartment to handle each request</label><select id="systems-week-5-original-q16-2" name="systems-week-5-original-q16-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q16-3">A configuration file is used ot indicate what library goes into what compartment</label><select id="systems-week-5-original-q16-3" name="systems-week-5-original-q16-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q16-4">Approaches requiring no code modification</label><select id="systems-week-5-original-q16-4" name="systems-week-5-original-q16-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q16-5">Framework automatically creates one compartment per library</label><select id="systems-week-5-original-q16-5" name="systems-week-5-original-q16-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q16-6">Programmer indicates manually security-critical data structures</label><select id="systems-week-5-original-q16-6" name="systems-week-5-original-q16-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–B, 3–A, 4–B, 5–B, 6–A</p>
+          <p><strong>Feedback.</strong> Correct! Abstractions requiring some degree of human effort, e.g. marking shared/security critical data as such or writing configuration files are explicit abstractions. Abstractions applied automatically and implicit.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes a software compartmentalisation mechanism?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-original-q17"><span>A debugging tool used to detect compartmentalisation violations</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q17" data-correct><span>A runtime enforcement technology that provides isolation and controlled communication between compartments</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q17"><span>A compartmentalisation strategy that defines which components should be isolated</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-original-q17"><span>A language construct for defining privilege boundaries</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! A compartmentalisation mechanism is a software/hardware mechanism enforcing the isolation between compartments at runtime, and providing some form of controled cross-compartment communications.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements about hardware and software compartmentalisation mechanisms are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18" data-correct><span>Software mechanisms can be used even without specialised hardware support</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18" data-correct><span>Hardware mechanisms include technologies such as page tables, TEEs, and memory protection keys</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18" data-correct><span>Hardware mechanisms are generally faster and more compatible with existing applications</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18"><span>Software mechanisms cannot enforce memory safety</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18" data-correct><span>Software mechanisms include Software Fault Isolation and FAT pointers.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-original-q18"><span>Software mechanisms always provide stronger isolation guarantees</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Hardware mechansims are generally faster and more compatible with existing applications, while software ones do not require access to specific hardware. Examples of hardware mechanisms are page tables, memory protection keys, or TEEs. Example of software mechanisms are SFI and FAT pointers. Software mechanisms can enforce memory safety (cf. memory safe languges) but are not necessarily stronger vs. hardware ones.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each mechanism or concept with its correct description.</p>
+          <ol type="A"><li>Hardware-based isolation that reduces the size of the trusted computing base</li><li>Reference-based communication method</li><li>Copy-based communication method</li><li>Hardware feature allowing fine-grained isolation between threads in one address space</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q19-1">Message passing</label><select id="systems-week-5-original-q19-1" name="systems-week-5-original-q19-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-original-q19-2">Trusted Execution Environment (TEE)</label><select id="systems-week-5-original-q19-2" name="systems-week-5-original-q19-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-original-q19-3">Shared memory</label><select id="systems-week-5-original-q19-3" name="systems-week-5-original-q19-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-original-q19-4">Memory Protection Keys (MPK)</label><select id="systems-week-5-original-q19-4" name="systems-week-5-original-q19-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–A, 3–B, 4–D</p>
+          <p><strong>Feedback.</strong> Message passing is a copy-based communication mechanism, while shared memory involves the exchange of references (pointers). TEEs reduce the computing base by excluding the privilege layers (e.g. OS) from it, and memory protection keys are an intra-address space isolation mechanism.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each of the following mechanisms as hardware or software.</p>
+          <ol type="A"><li>Hardware mechanism</li><li>Software mechanism</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-original-q20-1">FAT pointers</label><select id="systems-week-5-original-q20-1" name="systems-week-5-original-q20-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-2">Memory safe languages</label><select id="systems-week-5-original-q20-2" name="systems-week-5-original-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-3">Memory protection keys</label><select id="systems-week-5-original-q20-3" name="systems-week-5-original-q20-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-4">Page tables</label><select id="systems-week-5-original-q20-4" name="systems-week-5-original-q20-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-5">Supervisor/user isolation</label><select id="systems-week-5-original-q20-5" name="systems-week-5-original-q20-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-6">Software fault isolation</label><select id="systems-week-5-original-q20-6" name="systems-week-5-original-q20-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-original-q20-7">Trusted Execution Environments</label><select id="systems-week-5-original-q20-7" name="systems-week-5-original-q20-7" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–A, 4–A, 5–A, 6–B, 7–A</p>
+          <p><strong>Feedback.</strong> Hardware mechanisms include page tables, user/supervisor isolations, TEEs, or memory protection keys. Software ones include memory safe languages, software fault isolation, or FAT pointers.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

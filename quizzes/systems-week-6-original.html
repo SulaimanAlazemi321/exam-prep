@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 6 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-6-original" aria-labelledby="systems-week-6-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-6-original-title" tabindex="-1">Quiz 6 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 6 · Virtualisation · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes one the fundamental challenge of virtualisation systems, that aim to run several OSes on the same machine?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-original-q1"><span>Hardware cannot support multiple operating systems by design</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q1"><span>Virtual machines cannot run unmodified operating systems</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q1"><span>Operating systems require cloud support to run efficiently</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q1" data-correct><span>An operating system expects full and exclusive control over hardware resources</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! When attempting to run several operating systems on the same physical machine, virtualisation systems face the challenge that these OSes were designed with the assumption that they run alone and are in full control of the machine. This assumption does not stand anymore when they run virtualised.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are key use cases of virtualisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q2" data-correct><span>Software development and testing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q2"><span>Cryptocurrency mining</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q2" data-correct><span>Cloud computing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q2" data-correct><span>Hardware consolidation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q2"><span>Physical server overheating prevention</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Consolidation, development and testing, as well as cloud computing are key use cases for virtualisation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>According to Popek and Goldberg, which are the main principles that a virtualised system should respect?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q3" data-correct><span>Equivalence</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q3"><span>Scalability</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q3" data-correct><span>Safety</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q3"><span>Redundancy</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q3" data-correct><span>Performance</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The 3 main goals of virtualisation are safety, equivalence, and performance.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each virtualisation concept with its description.</p>
+          <ol type="A"><li>Simulating hardware or architecture for compatibility</li><li>Creating multiple virtual instances from one physical resource</li><li>Combining multiple resources into a single logical entity</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q4-1">Multiplexing</label><select id="systems-week-6-original-q4-1" name="systems-week-6-original-q4-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-original-q4-2">Emulation</label><select id="systems-week-6-original-q4-2" name="systems-week-6-original-q4-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-original-q4-3">Aggregation</label><select id="systems-week-6-original-q4-3" name="systems-week-6-original-q4-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–C</p>
+          <p><strong>Feedback.</strong> Correct! Multiplexing creates several virtual resources from a single hardware resource. Aggregation creates a single virtual resource from several hardware ones. Emulation simulates a virtual resource on top of a physical one, with both resources being of different natures (e.g. CPUs of different ISAs).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following items as associated with either System-level Virtualisation or OS-level Virtualisation.</p>
+          <ol type="A"><li>System-level virtualisation</li><li>OS-level virtualisation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q5-1">Qemu/KVM</label><select id="systems-week-6-original-q5-1" name="systems-week-6-original-q5-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-2">Linux namespaces</label><select id="systems-week-6-original-q5-2" name="systems-week-6-original-q5-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-3">VirtualBox</label><select id="systems-week-6-original-q5-3" name="systems-week-6-original-q5-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-4">Xen</label><select id="systems-week-6-original-q5-4" name="systems-week-6-original-q5-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-5">Docker</label><select id="systems-week-6-original-q5-5" name="systems-week-6-original-q5-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-6">Linux control groups</label><select id="systems-week-6-original-q5-6" name="systems-week-6-original-q5-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-7">Linux containers (LXC)</label><select id="systems-week-6-original-q5-7" name="systems-week-6-original-q5-7" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q5-8">VMWare ESXi</label><select id="systems-week-6-original-q5-8" name="systems-week-6-original-q5-8" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–B, 3–A, 4–A, 5–B, 6–B, 7–B, 8–A</p>
+          <p><strong>Feedback.</strong> Xen, Qemu/KVM, VMWare ESXi and VirtualBox all create system-level virtual machines. Containers engines such as LXC and Docker leverages namespaces and control groups to enforce OS-level virtualisation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>According to the Popek and Goldberg theorem, what must be true for an instruction set architecture (ISA) to be virtualisable?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-original-q6"><span>All privileged instructions must be sensitive</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q6"><span>Only control-sensitive instructions must trap in user mode</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q6"><span>The ISA must support paging as well as segmentation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q6"><span>Innocuous instructions must not be issued from supervisor mode</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q6" data-correct><span>All sensitive instructions must be privileged</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The Popek and Goldberg theorem states that, for an ISA to be virtualisable, all instructions that either update the state of the system or which behaviour depends on the state of the system must trap to supervisor mode when executed in user mode.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The classical Popek and Goldberg theorem gives a sufficient condition for constructing a VMM. Other virtualisation techniques can support architectures that do not satisfy it.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term to its correct description:</p>
+          <ol type="A"><li>A non-sensitive instruction</li><li>An instruction which execution behaviour depends on the state of the system</li><li>An instruction that modifies the state of the system</li><li>An instruction that trap to supervisor mode when executed in user mode</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q7-1">Control-sensitive instruction</label><select id="systems-week-6-original-q7-1" name="systems-week-6-original-q7-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q7-2">Behaviour-sensitive instruction</label><select id="systems-week-6-original-q7-2" name="systems-week-6-original-q7-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q7-3">Innocuous instruction</label><select id="systems-week-6-original-q7-3" name="systems-week-6-original-q7-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q7-4">Privileged instruction</label><select id="systems-week-6-original-q7-4" name="systems-week-6-original-q7-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–A, 4–D</p>
+          <p><strong>Feedback.</strong> Correct! A control sensitive instruction modifies the state of the system, while the behaviour of a behaviour-sensitive instruction depends on the state of the system. non-senstitive instructions are named innocuous. Privileged instructions trap to supervisor mode when executed in user mode.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements correctly describe the role of a hypervisor (Virtual Machine Monitor)?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q8" data-correct><span>It provides near-native performance for guest operating systems</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q8" data-correct><span>It ensures strong isolation between virtual machines</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q8" data-correct><span>It multiplexes physical resources between virtual machines</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q8"><span>It emulates all CPU instructions in software for performance reasons</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q8"><span>It allows guest operating systems to bypass hardware control for efficiency</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! An hypervisor aims to multiplex the hardware between different VMs running on the same host. To that aim it must enforce a strong isolation between the VMs (and between the VMs and itself), while maintaining near-native performance.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the primary purpose of Intel’s VT-x technology?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-original-q9"><span>To accelerate I/O operations within virtual machines</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q9" data-correct><span>To duplicate the CPU state between root and non-root modes for virtualisation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q9"><span>To emulate unsupported x86 instructions in software</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q9"><span>To provide a second level of page table translation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! VT-X represents hardware support for virtualisation in Intel x86-64 CPUs. It achieves that by duplicating the state of the entire CPU between root mode (for the hypervisor and host software) and non-root mode (for the virtual machine including the guest OS + applications).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements correctly describe Extended Page Tables (EPT)?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q10" data-correct><span>EPT maps guest physical to host physical memory addresses</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q10" data-correct><span>EPT introduces a second level of page tables maintained by the hypervisor</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q10"><span>EPT eliminates the need for the guest operating system to maintain page tables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q10"><span>Every memory access in a virtual machine triggers a full two-dimensional page walk</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q10" data-correct><span>The Translation Lookaside Buffer (TLB) caches guest virtual to host physical translations</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! EPT introduces a second level page table for each VM, that maps the VM&#x27;s pseudo physical memory to the host physical memory, i.e. it translates guest pseudo-phsyicall addresses to host physical addresses. The TLB caches directly mappings between the guest pseudo physical pages and the host physical pages, and given that with most modern workloads the TLB hit rate is very high, most VM memory accesses will be TLB hits and won&#x27;t require walking the page table and extended page table.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term to its correct description.</p>
+          <ol type="A"><li>Data structure storing the state of a virtual machine during guest -&gt; host transitions</li><li>Hardware-enforced privilege level where the hypervisor runs</li><li>Transition from non-root mode to root mode triggered by traps or VMCALL</li><li>Used for executing guest operating systems and their applications</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q11-1">Root mode</label><select id="systems-week-6-original-q11-1" name="systems-week-6-original-q11-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q11-2">Non-root mode</label><select id="systems-week-6-original-q11-2" name="systems-week-6-original-q11-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q11-3">VM Control Structure (VMCS)</label><select id="systems-week-6-original-q11-3" name="systems-week-6-original-q11-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q11-4">VMEXIT</label><select id="systems-week-6-original-q11-4" name="systems-week-6-original-q11-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–D, 3–A, 4–C</p>
+          <p><strong>Feedback.</strong> Correct! The root mode is the CPU privilege level used for hypervisor and host software, while the non-root mode is used for guest (VM) software. VMEXITs are guest to host transitions, and the VMCS is used to maintain information about the VM upon such transitions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following technologies as primarily supporting CPU Virtualisation or Memory Virtualisation:</p>
+          <ol type="A"><li>CPU virtualisation</li><li>Memory virtualisation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q12-1">2-dimensional page table walk</label><select id="systems-week-6-original-q12-1" name="systems-week-6-original-q12-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q12-2">Root and non-root modes</label><select id="systems-week-6-original-q12-2" name="systems-week-6-original-q12-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q12-3">Traps on privileged instructions</label><select id="systems-week-6-original-q12-3" name="systems-week-6-original-q12-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q12-4">Tranlsation lookaside buffer</label><select id="systems-week-6-original-q12-4" name="systems-week-6-original-q12-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q12-5">Extended page table (EPT)</label><select id="systems-week-6-original-q12-5" name="systems-week-6-original-q12-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q12-6">VT-X</label><select id="systems-week-6-original-q12-6" name="systems-week-6-original-q12-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–A, 4–B, 5–B, 6–A</p>
+          <p><strong>Feedback.</strong> Correct! VT-X, root/non-root modes, and traps on privileged instructions all relate to CPU virtualisation. EPT, 2D page table walks, and the TLB relate to memory virtualisation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the main drawback of full device emulation for I/O virtualisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-original-q13"><span>It prevents the use of existing device drivers</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q13"><span>It requires specialised hardware support</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q13" data-correct><span>It incurs significant performance overhead due to frequent VM exits</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q13"><span>It cannot emulate legacy devices</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The main issue with device emulation is that, because it reproduce in software the behaviour of existing legacy devices that were never designed with virtualisation in mind, it suffers from high performance slowdowns due to a large number of VMEXITs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are advantages of I/O interposition in virtualisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q14" data-correct><span>Allows the hypervisor to capture and migrate device state</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q14"><span>Eliminates the need for interrupts between devices and the CPU</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q14"><span>Requires no software model of virtual devices</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q14" data-correct><span>Enables device consolidation, allowing several VMs to share one physical device</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q14" data-correct><span>Supports adding in software new features not necessarily supported by the hardware such as snapshots and compression</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! I/O interposition allows to have several VMs use a single device by multiplexing it, to captur the state of a device for VM migration, and can also enable in software features not necessarily supported by the hardware.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following correctly describe technologies that provide hardware support for I/O virtualisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q15" data-correct><span>IOMMU (VT-d) ensures safe DMA and interrupt handling for assigned devices</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q15"><span>DMA remapping enables a guest OS to directly map physical memory of another VM</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q15" data-correct><span>PCI passthrough allows direct device assignment to a VM for near-native performance</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q15"><span>Virtio provides hardware-assisted paravirtualisation for legacy operating systems</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q15" data-correct><span>SR-IOV allows multiple virtual functions of a single physical device to be assigned to different VMs</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The IOMMU allows safe DMA from directly assigned devices by enforcing page/extended page tables&#x27; permissions. SR-IOV allows to multiplex a single physical device into several virtual ones in hardware, with the goal of directly assigning each virtual device to a VM. Direct assignment is realised with PCI-passthrough. The DMA remapping is an important feature of the IOMMU, but it is incorrectly described here.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each I/O virtualisation method to its main characteristics.</p>
+          <ol type="A"><li>Allows a single physical device to expose multiple virtual functions to VMs</li><li>Uses software models of existing physical devices for compatibility</li><li>Requires installing dedicated guest drivers but offers higher performance</li><li>Provides native performance but raises security and scalability issues</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q16-1">Full device emulation</label><select id="systems-week-6-original-q16-1" name="systems-week-6-original-q16-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q16-2">Direct device assignment</label><select id="systems-week-6-original-q16-2" name="systems-week-6-original-q16-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q16-3">Device paravirtualisation</label><select id="systems-week-6-original-q16-3" name="systems-week-6-original-q16-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-original-q16-4">SR-IOV</label><select id="systems-week-6-original-q16-4" name="systems-week-6-original-q16-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–D, 3–C, 4–A</p>
+          <p><strong>Feedback.</strong> Full device emulation reproduce in software the behaviour of an existing device. Paravirtualisation implements virtualisation-aware devices that are faster, but necessitate to install dedicated drivers in guest OSes. Direct device assignment provides native performance but raises scalability and security concerns. SR-IOV allows a device to subdivides itself into multiple virtual functions that can be assigned to different VMs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the main reason the isolation provided by containers is considered weaker than that of virtual machines?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-original-q17"><span>Containers cannot restrict filesystem access</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q17" data-correct><span>Containers share the same kernel and invoke it through a large and complex interface</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q17"><span>Containers rely on hypervisors for resource management</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-original-q17"><span>Containers require hardware-assisted virtualisation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Container, which generally run untrusted workloads, share the same (trusted) kernel and invoke it through a large and complex interface: system calls. It is hard to guarantee that this interface is bug free. On the contrary, untrusted VMs invoke the trusted hypervisor through a much simpler interface, composed of just a few hardware traps.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following correctly describe characteristics or benefits of unikernels?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q18" data-correct><span>Each unikernel instance runs a single application</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q18" data-correct><span>Unikernels are compiled into a single static binary containing the application and kernel</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q18"><span>Unikernels achieve isolation through the host operating system’s namespaces</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q18"><span>Unikernels are a mature and widely deployed technology in production environments</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-original-q18" data-correct><span>They can provide lower system call latency than traditional operating systems</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Each unikernel instance runs a single application, statically compiled with a small OS layer into a single binary, executed as a kernel in a virtual machine. Because there is no user/kernel isolation in a unikernel instance, system calls are simple function calls, i.e. that have a much lower latency.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each lightweight virtualisation technology to its key description:</p>
+          <ol type="A"><li>Minimal VMs running a single application</li><li>OS-level virtualisation, achieved on linux with namespaces and control groups</li><li>Minimal VMs running a stripped-down version of a traditional monolithic OS such as Linux</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q19-1">Containers</label><select id="systems-week-6-original-q19-1" name="systems-week-6-original-q19-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-original-q19-2">Micro-VMs</label><select id="systems-week-6-original-q19-2" name="systems-week-6-original-q19-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-original-q19-3">Unikernels</label><select id="systems-week-6-original-q19-3" name="systems-week-6-original-q19-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–C, 3–A</p>
+          <p><strong>Feedback.</strong> Correct! Containers are a form of OS level virtualisation, achieved on Linux with control groups and namespaces. Unikernels are single application VMs, and micro-VMs run a stripped-down versions of a traditional monolithic OS (generally Linux).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following features as primarily associated with Containers or Unikernels.</p>
+          <ol type="A"><li>Containers</li><li>Uniikernels</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-original-q20-1">OS-level virtualisation</label><select id="systems-week-6-original-q20-1" name="systems-week-6-original-q20-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q20-2">Fast system calls</label><select id="systems-week-6-original-q20-2" name="systems-week-6-original-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q20-3">Restricted view on system resources</label><select id="systems-week-6-original-q20-3" name="systems-week-6-original-q20-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q20-4">Runs directly on a hypervisor</label><select id="systems-week-6-original-q20-4" name="systems-week-6-original-q20-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q20-5">Can run several applications</label><select id="systems-week-6-original-q20-5" name="systems-week-6-original-q20-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-original-q20-6">Single compact static binary</label><select id="systems-week-6-original-q20-6" name="systems-week-6-original-q20-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–B, 3–A, 4–B, 5–A, 6–B</p>
+          <p><strong>Feedback.</strong> Correct! Containers are a form of OS-level virtualisation, in which the OS restricts the visibility of a process or a group of processes on system resources. Unikernels are single application static binaries running in a VM on top of a hypervisor. In a unikernel instance there is no user/kernel isolation, so system calls are low-latency function calls.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

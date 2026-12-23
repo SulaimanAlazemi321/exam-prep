@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 4 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-4-practice-a" aria-labelledby="systems-week-4-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-4-practice-a-title" tabindex="-1">Quiz 4 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">Week 4 · Operating Systems Part 2 · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which Linux layer allows read() to be used with different concrete filesystems?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q1" data-correct><span>The Virtual File System</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q1"><span>The device mapper</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q1"><span>The concrete filesystem driver alone</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q1"><span>The block scheduler</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> VFS exposes a common interface implemented by each filesystem.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about the Linux page cache are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q2" data-correct><span>It uses RAM</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q2"><span>Every cached page is permanently pinned</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q2" data-correct><span>It can reduce disk reads</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q2" data-correct><span>Dirty pages can be written back later</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> File data can remain in memory and modified data may need writeback.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each item with its role in file access.</p>
+          <ol type="A"><li>Describes a filesystem instance</li><li>Tracks the current open file offset</li><li>Connects a name to a filesystem object</li><li>Stores ownership and mode</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q3-1">Dentry</label><select id="systems-week-4-practice-a-q3-1" name="systems-week-4-practice-a-q3-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q3-2">Inode</label><select id="systems-week-4-practice-a-q3-2" name="systems-week-4-practice-a-q3-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q3-3">File object</label><select id="systems-week-4-practice-a-q3-3" name="systems-week-4-practice-a-q3-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q3-4">Superblock</label><select id="systems-week-4-practice-a-q3-4" name="systems-week-4-practice-a-q3-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–D, 3–B, 4–A</p>
+          <p><strong>Feedback.</strong> A name, an object, an open instance and the filesystem have different lifetimes.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the operations according to their layer in the network stack.</p>
+          <ol type="A"><li>Link</li><li>Transport</li><li>Socket interface</li><li>Network</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q4-1">Opening a socket</label><select id="systems-week-4-practice-a-q4-1" name="systems-week-4-practice-a-q4-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q4-2">Acknowledging TCP data</label><select id="systems-week-4-practice-a-q4-2" name="systems-week-4-practice-a-q4-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q4-3">Choosing a route</label><select id="systems-week-4-practice-a-q4-3" name="systems-week-4-practice-a-q4-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q4-4">Handling a UDP datagram</label><select id="systems-week-4-practice-a-q4-4" name="systems-week-4-practice-a-q4-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q4-5">Processing an Ethernet frame</label><select id="systems-week-4-practice-a-q4-5" name="systems-week-4-practice-a-q4-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–D, 4–B, 5–A</p>
+          <p><strong>Feedback.</strong> Routing acts on IP packets and transport protocols sit above IP.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each defense with its primary purpose.</p>
+          <ol type="A"><li>Vary kernel addresses</li><li>Detect changes to a stack guard</li><li>Avoid returning stale bytes</li><li>Limit the system calls available to a process</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q5-1">Seccomp</label><select id="systems-week-4-practice-a-q5-1" name="systems-week-4-practice-a-q5-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q5-2">KASLR</label><select id="systems-week-4-practice-a-q5-2" name="systems-week-4-practice-a-q5-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q5-3">Stack canary</label><select id="systems-week-4-practice-a-q5-3" name="systems-week-4-practice-a-q5-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q5-4">Initialising outgoing structures</label><select id="systems-week-4-practice-a-q5-4" name="systems-week-4-practice-a-q5-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–A, 3–B, 4–C</p>
+          <p><strong>Feedback.</strong> The mechanisms protect the call surface, layout, stack and disclosure boundary respectively.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the primary purpose of a seccomp filter?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q6"><span>Encrypt file data</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q6"><span>Randomise the kernel address space</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q6" data-correct><span>Restrict the system calls a process can issue</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q6"><span>Allocate kernel stacks</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Filtering reduces the set of kernel operations exposed to a process.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Assume a threat model in which the system administrator is untrusted. Which statements are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q7" data-correct><span>The assumed powers of the administrator matter</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q7" data-correct><span>A TEE may help protect selected data</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q7" data-correct><span>Ordinary owner permissions alone may be insufficient</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q7"><span>The administrator must belong to every application&#x27;s TCB</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Privileged software can bypass many ordinary discretionary checks.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which checks are relevant when the kernel receives a user buffer and a size?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q8" data-correct><span>Check the size against the operation&#x27;s limit</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q8"><span>Trust the pointer if it is nonzero</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q8" data-correct><span>Use a stable copy for validation and subsequent processing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q8" data-correct><span>Check the accessible range</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A nonzero address alone establishes neither access rights nor stability.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each incident according to the property directly affected.</p>
+          <ol type="A"><li>Confidentiality</li><li>Integrity</li><li>Availability</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q9-1">A process reads another user&#x27;s private file</label><select id="systems-week-4-practice-a-q9-1" name="systems-week-4-practice-a-q9-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-practice-a-q9-2">A service can no longer answer requests</label><select id="systems-week-4-practice-a-q9-2" name="systems-week-4-practice-a-q9-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-practice-a-q9-3">Private kernel data is disclosed</label><select id="systems-week-4-practice-a-q9-3" name="systems-week-4-practice-a-q9-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-practice-a-q9-4">A file is modified without permission</label><select id="systems-week-4-practice-a-q9-4" name="systems-week-4-practice-a-q9-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–C, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> Reading reveals information, writing changes state and interruption prevents use.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which mechanism can prevent supervisor mode from executing code on user pages on x86?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q10"><span>The setuid file mode bit</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q10"><span>A supervisor-only mapping of kernel data</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q10" data-correct><span>SMEP</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q10"><span>The page cache</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Supervisor Mode Execution Prevention restricts supervisor instruction fetches.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A regular file has mode rw-r-----. What permissions does a member of the file&#x27;s group have if they are not its owner and no ACL applies?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q11"><span>Execute only</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q11"><span>No access</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q11"><span>Read and write</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q11" data-correct><span>Read only</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The middle triplet r-- applies to the group.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about traditional Unix file permissions are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q12" data-correct><span>Directory execute permission controls search</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q12"><span>Read permission always grants write permission</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q12" data-correct><span>The owner can normally change the mode</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q12" data-correct><span>There are separate owner, group and other bits</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The three permission classes distinguish access and operations.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are features of SELinux in enforcing mode?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q13" data-correct><span>Security labels</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q13" data-correct><span>Denial when no rule allows a controlled operation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q13"><span>Automatic approval of all accesses permitted by DAC</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q13" data-correct><span>Policy rules governing access</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The mandatory policy adds checks to traditional permissions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term with its description.</p>
+          <ol type="A"><li>Unforgeable reference conveying rights</li><li>Components relied on for security</li><li>Owner-controlled permissions</li><li>Access constrained by central policy</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q14-1">DAC</label><select id="systems-week-4-practice-a-q14-1" name="systems-week-4-practice-a-q14-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q14-2">MAC</label><select id="systems-week-4-practice-a-q14-2" name="systems-week-4-practice-a-q14-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q14-3">Capability</label><select id="systems-week-4-practice-a-q14-3" name="systems-week-4-practice-a-q14-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-practice-a-q14-4">TCB</label><select id="systems-week-4-practice-a-q14-4" name="systems-week-4-practice-a-q14-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–D, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> The first three describe how authority is expressed. The TCB is what must be trusted.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each example as DAC or MAC.</p>
+          <ol type="A"><li>MAC</li><li>DAC</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q15-1">Owner permits others to read</label><select id="systems-week-4-practice-a-q15-1" name="systems-week-4-practice-a-q15-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-practice-a-q15-2">Policy forbids a labelled process from reading a file</label><select id="systems-week-4-practice-a-q15-2" name="systems-week-4-practice-a-q15-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-practice-a-q15-3">Owner allows group writes</label><select id="systems-week-4-practice-a-q15-3" name="systems-week-4-practice-a-q15-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-practice-a-q15-4">Administrator defines domain rules</label><select id="systems-week-4-practice-a-q15-4" name="systems-week-4-practice-a-q15-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–B, 4–A</p>
+          <p><strong>Feedback.</strong> The deciding factor is who controls the access policy.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the purpose of remote attestation in a TEE?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q16"><span>Ensuring all programs terminate</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q16"><span>Encrypting all traffic to every application</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q16" data-correct><span>Providing a remote party with evidence about the protected software and platform</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-practice-a-q16"><span>Reserving a physical core for the application</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A verifier can evaluate a measurement before trusting a workload.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which properties are commonly sought from a TEE?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q17" data-correct><span>Integrity of protected execution</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q17" data-correct><span>Confidentiality of protected memory</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q17" data-correct><span>Evidence of identity through attestation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q17"><span>Guaranteed scheduling by an untrusted OS</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A host may still deny service by withholding CPU time.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each protected unit with its technology.</p>
+          <ol type="A"><li>Intel SGX</li><li>AMD SEV</li><li>ARM TrustZone</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-practice-a-q18-1">An enclave inside a process</label><select id="systems-week-4-practice-a-q18-1" name="systems-week-4-practice-a-q18-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-practice-a-q18-2">A secure world alongside a normal world</label><select id="systems-week-4-practice-a-q18-2" name="systems-week-4-practice-a-q18-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-practice-a-q18-3">An encrypted guest VM on AMD hardware</label><select id="systems-week-4-practice-a-q18-3" name="systems-week-4-practice-a-q18-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–C, 3–B</p>
+          <p><strong>Feedback.</strong> The technologies choose different units of isolation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are potential benefits of moving a driver from a monolithic kernel to an isolated user process?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q19"><span>Eliminating communication overhead</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q19" data-correct><span>A smaller privileged code base</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q19" data-correct><span>The possibility of restarting the driver independently</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q19" data-correct><span>Better fault containment</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Isolation can contain faults at the cost of additional communication.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about library operating systems are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q20" data-correct><span>A unikernel can use a library OS</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q20" data-correct><span>OS functions can be linked into an application</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q20"><span>Every service must run in a separate privileged process</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-practice-a-q20" data-correct><span>Different applications can use different library implementations</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A library OS supplies abstractions as linked code.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

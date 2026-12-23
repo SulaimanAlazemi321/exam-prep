@@ -214,6 +214,14 @@ function scoreInput(input) {
   };
 }
 
+function scoreWritten(inputs) {
+  const results = Array.from(inputs, scoreInput);
+  return {
+    score: results.reduce((total, result) => total + result.score, 0) / results.length,
+    answered: results.some(result => result.answered)
+  };
+}
+
 function scoreSelections(controls, requireAll) {
   let correctCount = 0;
   let answered = false;
@@ -227,11 +235,11 @@ function scoreSelections(controls, requireAll) {
 }
 
 function scoreQuestion(question) {
-  const writtenInput = question.querySelector("input[data-answer]");
+  const writtenInputs = question.querySelectorAll("input[data-answer]");
   const selectControls = question.querySelectorAll("select[data-answer]");
   const { score, answered } = selectControls.length
     ? scoreSelections(selectControls, question.hasAttribute("data-ordering"))
-    : writtenInput ? scoreInput(writtenInput) : scoreChoices(question);
+    : writtenInputs.length ? scoreWritten(writtenInputs) : scoreChoices(question);
   question.classList.toggle("incorrect-question", answered && score < 1);
   const note = answered ? "" : " · Unanswered";
   question.querySelector(".question-score").textContent = `${points.format(score)} / 1 point${note}`;
@@ -248,7 +256,7 @@ function sourceText(element) {
 
 function questionCopyText(question) {
   const blocks = question.querySelectorAll(
-    ":scope > :is(legend, p, div, ul, ol):not(.choices, .question-feedback)"
+    ":scope > :is(legend, p, div, ul, ol, pre, label):not(.choices, .question-feedback)"
   );
   const parts = [...blocks].map(block => {
     if (block.matches("ul, ol")) {

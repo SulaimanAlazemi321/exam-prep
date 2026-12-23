@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 1 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-1-original" aria-labelledby="systems-week-1-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-1-original-title" tabindex="-1">Quiz 1 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 1 · Introduction to C · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the applications that would be best implemented in C</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q1"><span>A modern web browser</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q1" data-correct><span>Some in-car embedded software</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q1" data-correct><span>An operating system</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q1" data-correct><span>A virtual machine monitor</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! Due to its low level characteristic, C is perfect for systems software, such as operating systems and virtual machine monitors. C programs can also be made to have a very small memory footprint and deterministic runtime behavior, which is well suited for embedded systems. Something like a web browser is likely to require many functionalities and the low amount of built-in features in C make it a poor fit.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the following program:</p>
+          <pre><code>int main() {
+    printf(&quot;hello, world&quot;);
+    printf(&quot;hello, world&quot;);
+}</code></pre>
+          <p>What is the expected output?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q2"><span>hello,<br>world<br>hello,<br>world</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q2"><span>hello, world</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q2" data-correct><span>hello, worldhello, world</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q2"><span>hello, world<br>hello, world</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! Without the \n character at the end of the printed strings, there will be no carriage return.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each type to the corresponding storage size on x86-64 processors</p>
+          <ol type="A"><li>4 bytes (integer)</li><li>4 bytes (floating point number)</li><li>2 bytes (integer)</li><li>8 bytes (integer)</li><li>1 byte</li><li>8 bytes (floating point number)</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-1-original-q3-1">float</label><select id="systems-week-1-original-q3-1" name="systems-week-1-original-q3-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q3-2">int</label><select id="systems-week-1-original-q3-2" name="systems-week-1-original-q3-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q3-3">short</label><select id="systems-week-1-original-q3-3" name="systems-week-1-original-q3-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q3-4">double</label><select id="systems-week-1-original-q3-4" name="systems-week-1-original-q3-4" class="form-control input-sm" data-answer="F"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q3-5">char</label><select id="systems-week-1-original-q3-5" name="systems-week-1-original-q3-5" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q3-6">long unsigned int</label><select id="systems-week-1-original-q3-6" name="systems-week-1-original-q3-6" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–C, 4–F, 5–E, 6–D</p>
+          <p><strong>Feedback.</strong> Well done! int is 4 bytes, short is 2 bytes, float is 4 bytes, double is 8 bytes, char is 1 bytes, unsigned long int is 8 bytes.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> These sizes assume the usual Linux x86-64 LP64 data model. An unsigned long is 4 bytes on 64-bit Windows.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider this code:</p>
+          <pre><code>#include
+int main(int argc, char **argv) {
+    int array[][4] = {  {1, 2, 3, 4},
+                        {5, 6, 7, 8},
+                        {9, 10, 11, 12},
+                        {13, 14, 15, 16},
+                        {17, 18, 19, 20} };
+     printf(&quot;%d\n&quot;, array[3][2]);
+     return 0;
+}</code></pre>
+          <p>What is displayed when this code executes?</p>
+          <label for="systems-week-1-original-q4-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q4-0" name="systems-week-1-original-q4-0" data-answer="15">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 15</p>
+          <p><strong>Feedback.</strong> Well done! We have a 5x4 2D int array and because indexing starts at 0, array[3][2] corresponds to the element in the 4th row, 3rd column, i.e. 15.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The source prints a bare #include directive. The expected result assumes the usual standard I/O header is available.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Assume a C program which main function contains the following:</p>
+          <pre><code>printf(&quot;%d\n&quot;, atoi(argv[3]) * atoi(argv[2]) / atoi(argv[1]));</code></pre>
+          <p>Now assume that this program is run on the command line as follows: ./program-name 1 2 3 runs? What is diplayed on the command line?</p>
+          <label for="systems-week-1-original-q5-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q5-0" name="systems-week-1-original-q5-0" data-answer="6">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 6</p>
+          <p><strong>Added explanation.</strong> The three arguments give 3 × 2 / 1, which is 6.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Enter the storage size in bytes for a variable of the following type (assuming the compiler adds no padding between the struct members):</p>
+          <pre><code>struct s {
+    float f1;
+    float f2;
+    char s[5];
+    double d;
+};</code></pre>
+          <label for="systems-week-1-original-q6-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q6-0" name="systems-week-1-original-q6-0" data-answer="21">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 21</p>
+          <p><strong>Feedback.</strong> Well done! Each float is 4 bytes, the character array where each element is 1 byte is 5 bytes total, and then a double which is 8 bytes, we get 4 + 4 + 5 + 8 = 21 bytes.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>What does the following code print on the standard output?</p>
+          <pre><code>for(int i=0; i&lt;10; i++) {
+      printf(&quot;%d &quot;, i);
+      if(i == 5)
+          continue;
+      if(i&gt;5)
+          break;
+  }
+printf(&quot;\n&quot;);</code></pre>
+          <label for="systems-week-1-original-q7-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q7-0" name="systems-week-1-original-q7-0" data-answer="0 1 2 3 4 5 6">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0 1 2 3 4 5 6</p>
+          <p><strong>Feedback.</strong> The continue statement when i == 5 will allow the loop to do another iteration and print 6 before taking the break statement and stopping.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each type to the corresponding token one would use in a format string to print a variable of that type with printf.</p>
+          <ol type="A"><li>%f</li><li>%u</li><li>%d</li><li>%c</li><li>%llu</li><li>%lf</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-1-original-q8-1">double</label><select id="systems-week-1-original-q8-1" name="systems-week-1-original-q8-1" class="form-control input-sm" data-answer="F"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q8-2">float</label><select id="systems-week-1-original-q8-2" name="systems-week-1-original-q8-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q8-3">unsigned int</label><select id="systems-week-1-original-q8-3" name="systems-week-1-original-q8-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q8-4">unsigned long long int</label><select id="systems-week-1-original-q8-4" name="systems-week-1-original-q8-4" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q8-5">char</label><select id="systems-week-1-original-q8-5" name="systems-week-1-original-q8-5" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-1-original-q8-6">int</label><select id="systems-week-1-original-q8-6" name="systems-week-1-original-q8-6" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–F, 2–A, 3–B, 4–E, 5–D, 6–C</p>
+          <p><strong>Feedback.</strong> int&#x27;s token is %d, char&#x27;s token is %c, double&#x27;s token is %lf, float&#x27;s token is %f, unsigned int&#x27;s token is %u and long long unsigned int&#x27;s token is %llu</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The quiz grades the displayed pairs. For printf in modern C, float is promoted to double and both %f and %lf print a double. For scanf, %f expects float * and %lf expects double *.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Let&#x27;s assume a program declaring two variables, a short int and an int. Assume that we run on an x86-64 CPU, and that the program memory looks like that -- the green parts representing the memory reserved for the variables:</p>
+          <p><span class="sr-only">Program memory. Starting at address 0x0, four blue bytes, two green, five blue, four green and three blue.</span><img class="memory-layout" alt="" src="data:image/png;base64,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"></p>
+          <p>Select the statements that are true.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q9"><span>The address of the int variable is 0x11</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q9"><span>The address of the short variable is 0xB</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q9" data-correct><span>The address of the int variable is 0xB</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q9" data-correct><span>The address of the short int variable is 0x4</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! On x86-64, short int is 2 bytes large and int is 4 bytes large so we can differentiate both variables with their size, and thus find their address. Also, 11 in base 10 corresponds to 0xB In hexadecimal.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider the following program:</p>
+          <pre><code>void divide_by_two(int param) {
+    param = param / 2;
+}
+int main(int argc, char **argv) {
+    int x = 20;
+    divide_by_two(x);
+    printf(&quot;%d\n&quot;, x);
+    return 0;
+}</code></pre>
+          <p>When we execute it, what is printed on the console?</p>
+          <label for="systems-week-1-original-q10-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q10-0" name="systems-week-1-original-q10-0" data-answer="20">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 20</p>
+          <p><strong>Feedback.</strong> Well done! In C argument values are passed by copy so the function divide_by_two divides its own copy of the value 20, while the value of x from main stays unchanged.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider the following program:</p>
+          <pre><code>#include
+int main() {
+    int val = 42;
+    int *ptr = &amp;val;
+    printf(&quot;%d\n&quot;, val);
+    printf(&quot;%p\n&quot;, &amp;val);
+    return 0;
+}</code></pre>
+          <p>When compiled and run it produces the following output:</p>
+          <pre><code>42
+0x7ffe0a23e074</code></pre>
+          <p>What is the value of ptr?</p>
+          <label for="systems-week-1-original-q11-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q11-0" name="systems-week-1-original-q11-0" data-answer="0x7ffe0a23e074">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x7ffe0a23e074</p>
+          <p><strong>Feedback.</strong> Well done! ptr is a pointer and points to the address of val. In other words, the value of ptr is the address of val, which is printed on the second line of the program&#x27;s output.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The PDF shows a bare #include directive. The question uses the address in the supplied output. In portable C, pass a void pointer to %p.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider the following code:</p>
+          <pre><code>#include
+int main() {
+    int val = 42;
+    int *ptr = &amp;val;
+    /* ... */
+   return 0;
+}</code></pre>
+          <p>To what value will the expression *ptr evaluate?</p>
+          <label for="systems-week-1-original-q12-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q12-0" name="systems-week-1-original-q12-0" data-answer="42">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 42</p>
+          <p><strong>Feedback.</strong> Well done! ptr contains the address of val, i.e. it points to val, so *ptr will evaluate to the value of val which is 42.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The printed #include line has no header. The expression can be evaluated directly from the declarations shown.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the following code:</p>
+          <pre><code>int *t = malloc(50 * sizeof(int));</code></pre>
+          <p>Assuming that the call to malloc succeeds, select all operations that are valid.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q13" data-correct><span>*(t+10) = 42;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q13"><span>*(t+50) = 42;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q13" data-correct><span>t[12] = 42;</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q13"><span>t[50] = 42;</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Under the hood arrays are pointer so we can access them either with the dereference (star) operator or with the brackets. Accessing index 50 is invalid because indexing in C starts at 0 so the last index of the array is 49.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> Array and pointer types are distinct in C. In most expressions an array converts to a pointer to its first element. Here t is already a pointer and t[i] means *(t + i).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Consider the following pointer chain:</p>
+          <pre><code>int val = 42;
+int *ptr1 = &amp;val;
+int **ptr2 = &amp;ptr1;
+int ***ptr3 = &amp;ptr2;</code></pre>
+          <p>Now assume the following memory layout:</p>
+          <pre>0x12     0x64     0x120    0x400
+val      ptr1     ptr2     ptr3
+42       0x12     0x64     0x120</pre>
+          <p>What is (in hexadecimal starting with 0x) the value of **ptr3?</p>
+          <label for="systems-week-1-original-q14-0">Answer</label>
+          <input class="form-control answer-line" type="text" id="systems-week-1-original-q14-0" name="systems-week-1-original-q14-0" data-answer="0x12">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x12</p>
+          <p><strong>Feedback.</strong> **ptr3 is &quot;what is pointed by what is pointed by ptr3&quot;, which is &quot;what is pointed by ptr2&quot;, which is the value of ptr1, which is 0x12.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the correct way to allocate dynamically a memory buffer able to contain 10 int values?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q15"><span>int *buf = malloc(10);</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q15" data-correct><span>int *buf = malloc(10 * sizeof(int));</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q15"><span>char *buf = malloc(10 * sizeof(char));</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q15"><span>int *buf = malloc();</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! The other answers are either invalid (malloc with no parameter) or do not allocate enough memory (10 bytes / 10 chars is not enough for 10 int)</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>The program below contains a memory leak, true or false?</p>
+          <pre><code>char *f1() {
+    char *str = malloc(10 * sizeof(char));
+    return str;
+}
+void f2(char *param) {
+    memset(param, 0x0, 10);
+    free(param);
+}
+int main(int argc, char **argv) {
+    char *str = f1();
+    if(str != NULL)
+        f2(str);
+    return 0;
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q16"><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q16" data-correct><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! The buffer allocated with malloc in f1() is freed in f2()</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The program below uses strcmp to compare two strings. Investigate the man page of strcmp to understand its behaviour and return value, then select below what is printed by the program when it runs.</p>
+          <pre><code>char *s1 = &quot;hello&quot;; char *s2 = &quot;hello&quot;;
+if(strcmp(s1, s2))
+    printf(&quot;yes\n&quot;);
+else
+    printf(&quot;no\n&quot;);</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q17"><span>yes</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q17" data-correct><span>no</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Well done! strcmp returns 0 when the strings match</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>The program below uses atoi() to convert strings to integers and display them. It cannot be compiled due to missing includes. Select the proper header files to include.</p>
+          <pre><code>int main(int argc, char **argv) {
+    if(argc != 2) {
+        printf(&quot;usage: %s &lt;number&gt;\n&quot;, argv[0]);
+        return -1;
+    }
+    printf(&quot;%d\n&quot;, atoi(argv[1]));
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q18"><span>stdint.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q18"><span>string.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q18"><span>unistd.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q18" data-correct><span>stdlib.h</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-1-original-q18" data-correct><span>stdio.h</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> stdio.h is needed for printf, and stdlib.h for atoi</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>The program below is bug-free, true or false?</p>
+          <pre><code>int main(int argc, char **argv) {
+    char name[32];
+    if(argc != 2) {
+        printf(&quot;usage: %s &lt;name&gt;\n&quot;, argv[0]);
+        return -1;
+    }
+    strncpy(name, argv[1], strlen(argv[1]));
+    /* ... */
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q19"><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q19" data-correct><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The last argument of strcpy allows to specify to copy up to a certain number of characters, however it is set to the length of the first command line argument, that could be input by the user in such a way that its size is superior to that of the destination buffer (32 bytes), overflowing that buffer.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">True or False · 1 point</p>
+          <p>The program below uses the realloc function to increase the size of an allocated memory buffer. Study in details the behaviour of realloc in its man page, then answer the following question: this program may contain a memory leak, true or false?</p>
+          <pre><code>int main() {
+    int * buffer = malloc(10 * sizeof(int));
+    if(!buffer) { /* handle error */ }
+    /* do something with buffer ... */
+    buffer = realloc(buffer, 10 * 1024 * 1024 * 1024);
+    if(!buffer) /* handle error */
+    /* continue to work on buffer ... */
+    free(buffer);
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-1-original-q20" data-correct><span>True</span></label>
+          <label class="choice"><input type="radio" name="systems-week-1-original-q20"><span>False</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! realloc() may return NULL if the allocation fails. The chances for that to happen are non negligible given that we are asking for a huge amount of memory (10 GB). In such cas the pointer buffer would en up being overwritten with NULL and there would be no way to free the original buffer as we don&#x27;t hold a pointer to it anymore: that&#x27;s our leak.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The intended example is a failed resize to a large nonzero size. With 32-bit int, the size expression as printed overflows signed int. Starting with a size_t operand avoids this on a 64-bit target.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

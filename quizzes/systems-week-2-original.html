@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 2 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-2-original" aria-labelledby="systems-week-2-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-2-original-title" tabindex="-1">Quiz 2 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 2 · Memory Safety · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the concept of virtual address space and tick the correct statements.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1"><span>In the vast majority of scenarios, with paging, most of the pages constituting the virtual address space are mapped to physical memory</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1" data-correct><span>Two virtual addresses can map to the same slot in physical memory</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1" data-correct><span>There is one address space per program running in the system</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1" data-correct><span>The size of the virtual address space depends on the size of the memory address bus</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1"><span>There is one address space per program installed on the system</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q1"><span>The size of the virtual address space depends on the amount of RAM the machine has</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Each running program has its own virtual address space, which size depends of the size of the address bus (e.g. bits). Two (or more) virtual addresses can map to the same physical addresses. With paging the address space is generally sparsely populated and most virtual pages are not mapped to physical memory.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> Virtual address width is set by the architecture and paging mode. The physical address bus width can differ.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the different types of binaries that may be involved in the loading process of a dynamically-compiled C program.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2" data-correct><span>Shared library dependencies (e.g. libxml, libssl, libpng, libjpeg, etc.)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2"><span>The shell binary (e.g. /bin/bash)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2" data-correct><span>The dynamic loader that loads the program and its library dependencies</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2" data-correct><span>The C standard shared library</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2" data-correct><span>The program binary</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q2"><span>Input binary files (e.g. video files for a video editor)</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The loading process starts with the kernel running the dynamic loader, which loads in the address space the program&#x27;s binary as well as its shared library dependencies (including that of the C standard library).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Fill in the Blank · 1 point</p>
+          <p>Looking in /proc/&lt;pid&gt;/maps to see the memory map of a running program, we see the following information:</p>
+          <pre><code>55c29d530000-55c29d531000 r--p 00000000 00:25 5436                       /tmp/test/my-program
+55c29d531000-55c29d532000 r-xp 00001000 00:25 5436                       /tmp/test/my-program
+55c29d532000-55c29d533000 r--p 00002000 00:25 5436                       /tmp/test/my-program
+55c29d533000-55c29d534000 r--p 00002000 00:25 5436                       /tmp/test/my-program
+55c29d534000-55c29d535000 rw-p 00003000 00:25 5436                       /tmp/test/my-program
+7feb9433c000-7feb9433f000 rw-p 00000000 00:00 0
+7feb9433f000-7feb94367000 r--p 00000000 103:04 14158654                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7feb94367000-7feb944cc000 r-xp 00028000 103:04 14158654                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7feb944cc000-7feb94522000 r--p 0018d000 103:04 14158654                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7feb94522000-7feb94526000 r--p 001e2000 103:04 14158654                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7feb94526000-7feb94528000 rw-p 001e6000 103:04 14158654                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7feb94528000-7feb94535000 rw-p 00000000 00:00 0
+7feb9454c000-7feb9454e000 rw-p 00000000 00:00 0
+7feb9454e000-7feb94552000 r--p 00000000 00:00 0                          [vvar]
+7feb94552000-7feb94554000 r-xp 00000000 00:00 0                          [vdso]
+7feb94554000-7feb94555000 r--p 00000000 103:04 14158649                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7feb94555000-7feb9457d000 r-xp 00001000 103:04 14158649                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7feb9457d000-7feb94588000 r--p 00029000 103:04 14158649                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7feb94588000-7feb9458a000 r--p 00034000 103:04 14158649                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7feb9458a000-7feb9458b000 rw-p 00036000 103:04 14158649                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7feb9458b000-7feb9458c000 rw-p 00000000 00:00 0
+7ffe39cfb000-7ffe39d1c000 rw-p 00000000 00:00 0                          [stack]</code></pre>
+          <p>Answer the following questions, typing addresses in hexadecimal prefixed with &quot;0x&quot;, for example &quot;0x123456&quot;:</p>
+          <label for="systems-week-2-original-q3-0">What is the start address of the stack?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-original-q3-0" name="systems-week-2-original-q3-0" data-answer="0x7ffe39cfb000">
+          <label for="systems-week-2-original-q3-1">What is the start address of the code segment of the program&#x27;s main binary?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-original-q3-1" name="systems-week-2-original-q3-1" data-answer="0x55c29d531000">
+          <label for="systems-week-2-original-q3-2">What is the start address of the code segment of the C standard shared library?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-original-q3-2" name="systems-week-2-original-q3-2" data-answer="0x7feb94367000">
+          <label for="systems-week-2-original-q3-3">What is the name of the dynamic loader binary?</label>
+          <input class="form-control answer-line" type="text" id="systems-week-2-original-q3-3" name="systems-week-2-original-q3-3" data-answer="ld-linux-x86-64.so.2">
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 0x7ffe39cfb000, 0x55c29d531000, 0x7feb94367000, ld-linux-x86-64.so.2</p>
+          <p><strong>Feedback.</strong> The stack is mapped at 0x7ffe39cfb000, the program&#x27;s code segment at 0x55c29d531000 (its only executable segment), the libc&#x27;s code segment is at 0x7feb94367000, and the name of the dynamic loader is ld-linux-x86-64.so.2.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Consider the following code:</p>
+          <pre><code>int a = 42, b = 3;
+double c = 12.12, d = 155.0;
+char e[] = &quot;hello, world&quot;;
+char f = &#x27;x&#x27;;
+my_function(a, b, c, d, e, f);</code></pre>
+          <p>Match each x86-64 register with its content at the time my_function is called.</p>
+          <ol type="A"><li>155.0</li><li>42</li><li>12.12</li><li>Address of &quot;hello, world&quot;</li><li>3</li><li>ASCII code for &#x27;x&#x27;</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-original-q4-1">%r9</label><select id="systems-week-2-original-q4-1" name="systems-week-2-original-q4-1" class="form-control input-sm" data-answer="F"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q4-2">%rsi</label><select id="systems-week-2-original-q4-2" name="systems-week-2-original-q4-2" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q4-3">%r8</label><select id="systems-week-2-original-q4-3" name="systems-week-2-original-q4-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q4-4">%rdx</label><select id="systems-week-2-original-q4-4" name="systems-week-2-original-q4-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q4-5">%rdi</label><select id="systems-week-2-original-q4-5" name="systems-week-2-original-q4-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q4-6">%rcx</label><select id="systems-week-2-original-q4-6" name="systems-week-2-original-q4-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–F, 2–E, 3–D, 4–C, 5–B, 6–A</p>
+          <p><strong>Feedback.</strong> The x86-64 function calling convention states that arguments are placed in order in registers %rdi, %rsi, %rdx, %rcx, %r8, and %r9.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The score follows the official quiz key. Under the System V AMD64 ABI, the two doubles use %xmm0 and %xmm1. The integers 42 and 3 use %rdi and %rsi, the address of e uses %rdx, and f is passed in the low byte of %rcx. The call does not assign arguments to %r8 or %r9.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question" data-ordering>
+          <legend>Question 5</legend>
+          <p class="question-type">Ordering · 1 point</p>
+          <p>Assume a function f calling a function g, which itself calls a function h. Assume that g does not call any other function apart from h, and that h does not call any functions at all (leaf function). Consider how the stack is involved upon function calls and put the steps below in the right order.</p>
+          <ol type="A"><li>The return address of h in g is pushed on the stack</li><li>g returns, its stack frame is discarded, the return address within f is popped from the stack and the CPU jumps to it</li><li>A stack frame is allocated for h, which starts to run</li><li>A stack frame is allocated for g, which starts to run</li><li>The return address of g in f is pushed on the stack</li><li>h returns, its stack frame is discarded, the return address within g is popped from the stack and the CPU jumps to it</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-original-q5-1">Position 1</label><select id="systems-week-2-original-q5-1" name="systems-week-2-original-q5-1" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q5-2">Position 2</label><select id="systems-week-2-original-q5-2" name="systems-week-2-original-q5-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q5-3">Position 3</label><select id="systems-week-2-original-q5-3" name="systems-week-2-original-q5-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q5-4">Position 4</label><select id="systems-week-2-original-q5-4" name="systems-week-2-original-q5-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q5-5">Position 5</label><select id="systems-week-2-original-q5-5" name="systems-week-2-original-q5-5" class="form-control input-sm" data-answer="F"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          <li><label for="systems-week-2-original-q5-6">Position 6</label><select id="systems-week-2-original-q5-6" name="systems-week-2-original-q5-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–E, 2–D, 3–A, 4–C, 5–F, 6–B</p>
+          <p><strong>Feedback.</strong> f calls g so g&#x27;s return address within f is first pushed on the stack, then a stack frame is allocated for g which starts to run. When g calls h, h&#x27;s return address in g is pushed on the stack, a stack frame for h is allocated and h starts to run. When h returns, its stack frame is discarded then the CPU pops the return address in g from the stac kand jumps to it. g continues to run and when it returns, its stack frame is dropped, the return address in f is popped from the stack and the CPU jumps to it.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The code below contains a memory error, what type of issue is it?</p>
+          <pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(void) {
+    char small[8];
+    strcpy(small, &quot;a string of a certain size&quot;);
+    printf(&quot;small: %s\n&quot;, small);
+    return 0;
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-original-q6"><span>A double free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q6"><span>A read access to uninitialised memory</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q6"><span>A use after free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q6"><span>An NULL pointer dereference</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q6" data-correct><span>A buffer overflow</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! strcpy will overflow the buffer small because the string to copy &quot;a string of a certain size&quot; is larger than the 8 bytes small can hold.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The code below contains a memory error, what type of issue is it?</p>
+          <pre><code>#include &lt;stdio.h&gt;
+int main(void) {
+    int x;
+    printf(&quot;x = %d\n&quot;, x);
+    return 0;
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-original-q7"><span>A buffer overflow</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q7"><span>A NULL pointer dereference</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q7"><span>An invalid pointer dereference</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q7"><span>A user after free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q7" data-correct><span>A read access to uninitialise memory</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The stack variable x is accessed in read mode by printf, but it was never initialised.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The code below contains a memory error, what type of issue is it?</p>
+          <pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+typedef struct {
+    char *pixels;
+    size_t size;
+} Image;
+/* very small global cache: maps a single filename -&gt; Image* */
+static Image *global_cache_image = NULL;
+static char *global_cache_name = NULL;
+/* load image from &quot;disk&quot; (simulated) */
+Image *load_image_from_disk(const char *name) {
+    size_t sz = strlen(name) + 16;
+    Image *img = malloc(sizeof(*img));
+    if (!img) return NULL;
+    img-&gt;pixels = malloc(sz);
+    if (!img-&gt;pixels) { free(img); return NULL; }
+    img-&gt;size = sz;
+    snprintf(img-&gt;pixels, sz, &quot;IMAGE[%s]&quot;, name);
+    return img;
+}
+/* put image into cache (if not present). returns cached image (owner is shared). */
+Image *get_cached_image(const char *name) {
+    if (global_cache_image &amp;&amp; global_cache_name &amp;&amp; strcmp(global_cache_name, name) == 0) {
+        return global_cache_image; /* alias to cached object */
+    }
+    /* load and store in cache */
+    Image *img = load_image_from_disk(name);
+    if (!img) return NULL;
+    free(global_cache_name);
+    global_cache_name = strdup(name);
+    global_cache_image = img;
+    return img;
+}
+/* frees an image object */
+void caller_free_image(Image *img) {
+    if (!img) return;
+    printf(&quot;caller_free_image: freeing image %p\n&quot;, (void*)img);
+    free(img-&gt;pixels);
+    free(img);
+}
+/* cache eviction: frees cached image if present */
+void cache_evict(void) {
+    if (!global_cache_image) return;
+    printf(&quot;cache_evict: evicting cached image %p\n&quot;, (void*)global_cache_image);
+    free(global_cache_image-&gt;pixels);
+    free(global_cache_image);
+    global_cache_image = NULL;
+}
+int main(void) {
+    Image *a = get_cached_image(&quot;flower.png&quot;);
+    if (!a) { fprintf(stderr, &quot;load failed\n&quot;); return 1; }
+    Image *b = get_cached_image(&quot;house.png&quot;);
+    if (!b) { fprintf(stderr, &quot;load failed\n&quot;); return 1; }
+    caller_free_image(a);
+    caller_free_image(b);
+    cache_evict();
+    return 0;
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-original-q8" data-correct><span>A use after free</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q8"><span>A NULL pointer dereference</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q8"><span>A read access to uninitialised memory</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q8"><span>A buffer overflow</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The first issue that would be caught by address sanitiser would be a use after free on the pointer b. Indeed b is freed a first time by caller_free_image, but then cache_evict tries to dereference b (by trying to read b-&gt;pixel). The code also contains a double free on both b- &gt;pixel and b.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Match the memory errors into the category they belong to.</p>
+          <ol type="A"><li>Spatial safety violations</li><li>Temporal safety violations</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-original-q9-1">Out of bounds array indexing</label><select id="systems-week-2-original-q9-1" name="systems-week-2-original-q9-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-original-q9-2">Buffer overflow</label><select id="systems-week-2-original-q9-2" name="systems-week-2-original-q9-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-original-q9-3">Use after free</label><select id="systems-week-2-original-q9-3" name="systems-week-2-original-q9-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-original-q9-4">Reading uninitialised memory</label><select id="systems-week-2-original-q9-4" name="systems-week-2-original-q9-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-2-original-q9-5">Buffer underflow</label><select id="systems-week-2-original-q9-5" name="systems-week-2-original-q9-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–A, 3–B, 4–B, 5–A</p>
+          <p><strong>Feedback.</strong> Buffer over/underflow and indexing an array out of bounds represent spatial memory safety violations. Accessing uninitialised memory and using a pointer after the buffer it pointed to has been freed are temporal memory safety violations.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> The course groups uninitialised reads under temporal safety. Some classifications treat use of uninitialised data as a separate issue from object lifetime.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Concerning use after free memory errors, select the true statements.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q10"><span>A use-after-free can be detected by the compiler</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q10" data-correct><span>A use-after-free can allow an attacker to hijack the program&#x27;s control flow</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q10"><span>A use after free always lead to a crash at runtime</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q10" data-correct><span>A use-after-free lead puts program into undefined behavior</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Added explanation.</strong> Accessing an object after its lifetime ends is undefined behaviour. A crash is possible but not guaranteed, and a compiler cannot in general detect every such use.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the following program and select the correct statements.</p>
+          <pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main() {
+    char password[] = &quot;secret&quot;;
+    char msg[10];
+    strncpy(msg, &quot;greetings!&quot;, 10);
+    printf(&quot;%s\n&quot;, msg);
+}</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q11"><span>This program contains a buffer overflow in write mode</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q11" data-correct><span>This program may leak the password&#x27;s value</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q11"><span>This program contains a use after free</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q11"><span>This program does not contain errors and is secure</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q11" data-correct><span>This program contains a buffer overflow in read mode</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> There is not enough characters in msg to hold the 10 bytes of &quot;greetings&quot; plus the termination character. This will result in an unterminated string present in msg at the time it is printed with printf. printf will print characters on the standard output until it encounters a termination character, overflowing in read mode the unterminated string and printing what&#x27;s next in memory ... which is likely to be the password value that leaks to the standard output.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are considered traditional trust boundaries for a program?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12" data-correct><span>Standard input</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12"><span>Global variables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12" data-correct><span>Network I/O</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12" data-correct><span>Command line arguments</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12" data-correct><span>File I/O</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12" data-correct><span>Environment variables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q12"><span>Stack pointer registers</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Trust boundaries include command line arguments, environment variables, the standard input, file and network I/O.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A developer writes a C program that directly calls strcpy(buf, argv[1]); without checking the length of argv[1]. Assuming that buf is a local array of characters, which trust boundary is being violated here, and why is this dangerous?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q13" data-correct><span>Command-line arguments — they may exceed the buffer size and overwrite memory</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q13"><span>Standard input — since it feeds directly into argv</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q13" data-correct><span>The bug allows a potential stack smashing attack</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q13"><span>File I/O — because files are always untrusted</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q13"><span>Environment variables — because they always control argv</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! argv relates to the command line arguments. Because strcpy does not check the size of what&#x27;s copied in the receiving buffer, it opens the possibility for overflowing the local buffer and possibly to smash the stack.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>What are recommended practices to defend against vulnerabilities at trust boundaries like command-line arguments, env variables, file I/O, or network input?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q14" data-correct><span>Use safe functions (e.g., strncpy, explicit format strings)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q14" data-correct><span>Implement sanity checks on all untrusted input</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q14"><span>Assume input is well-formed when it comes from environment variables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q14" data-correct><span>Use threat modelling to identify where untrusted data enters the program</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q14" data-correct><span>Validate number, type, and range of all inputs</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The program should not assume that untrusted input is well formed. They should rather establish a threat model, identify trust boundaries, and sanity check the type, sizes, numbers, ranges, etc. of all data and control flowing from untrusted sources. Using safe function helps too.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> A size argument alone does not make strncpy safe. The destination must be large enough for the specified count and the result may need an explicit null terminator.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following statements best captures why static analysis tools are useful in detecting bugs in C/C++ code?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-original-q15" data-correct><span>They analyse source code without executing it, which gives good coverage and automation, though they may yield false positives</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q15"><span>They run the program with instrumentation and detect runtime memory errors</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q15"><span>They guarantee absence of all bugs before release</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q15"><span>They only find errors in dynamically allocated memory, not in stack buffers</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Static analysis tools search for issues in the program without running it, so they generally cannot detect runtime errors or process dynamically allocated memory. This gives good coverage and can be easily automated, however static analysis may report false positives.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the the following are recommended practices for writing safer C/C++ code and detecting bugs?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16"><span>Rely on strcpy and sprintf because they’re faster</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16" data-correct><span>Always check malloc return values before using the pointer</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16" data-correct><span>Be cautious of integer overflow and use compiler builtin overflow checks</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16" data-correct><span>Use dynamic analysis tools (sanitisers) and static analysis during development/testing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16" data-correct><span>Use snprintf / strncpy variants that accept buffer sizes</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q16"><span>Skip compiler warning flags to reduce noise</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Recommended practices include always checking malloc&#x27;s return value, be careful with integer overflows, use the &quot;n&quot; variants of string manipulation functions, and use static/dynamic analysis to check for the presence of errors.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> strncpy can leave the destination unterminated when the source length reaches the specified count.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each tool, technique, or concept with its primary role or characteristic.</p>
+          <ol type="A"><li>Detects heap/stack/global issues such as buffer overflows, use-after-free</li><li>Injects malformed inputs to a trust boundary to trigger unexpected behaviors</li><li>Catches issues like signed integer overflow</li><li>Analyses source code without execution, may generate false positives</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-original-q17-1">Fuzzing</label><select id="systems-week-2-original-q17-1" name="systems-week-2-original-q17-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-original-q17-2">AddressSanitizer (ASan)</label><select id="systems-week-2-original-q17-2" name="systems-week-2-original-q17-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-original-q17-3">Static analysis</label><select id="systems-week-2-original-q17-3" name="systems-week-2-original-q17-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-2-original-q17-4">UndefinedBehaviorSanitizer (UBSan)</label><select id="systems-week-2-original-q17-4" name="systems-week-2-original-q17-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–D, 4–C</p>
+          <p><strong>Feedback.</strong> Correct! ASan detects memory errors such as buffer overflows, UBSan detects other sources of undefined behaviour such as signed integer overflows. Static analysis searches for bug by scanning the program without running it. Fuzzing runs the program and feeds it with malformed input with the hope to trigger bugs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following is not typically considered a runtime defense against memory corruption vulnerabilities?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-2-original-q18"><span>Address Space Layout Randomization (ASLR)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q18"><span>Non-executable memory</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q18"><span>Stack canaries</span></label>
+          <label class="choice"><input type="radio" name="systems-week-2-original-q18" data-correct><span>Address sanitiser (ASan)</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Sanitisers like ASan have a huge performance overhead and are not suitable for use in production.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> ASan does perform checks at runtime. The distinction used here is between testing instrumentation and defences normally deployed in production.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which runtime defenses help prevent or mitigate exploitation of buffer overflows and control-flow hijacking?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19" data-correct><span>Stack canaries</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19"><span>Disabling compiler optimizations</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19"><span>Static code review</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19" data-correct><span>Address Space Layout Randomization (ASLR)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19" data-correct><span>Control Flow Integrity (CFI)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-2-original-q19" data-correct><span>NX bit (Non-executable memory)</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Static code review cannot be achieved at runtime. Same things for disabling compiler optimisation (and the security benefits or doing so are unclear too).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each defense or mechanism with its primary goal or effect.</p>
+          <ol type="A"><li>Enforce that only the valid code paths defined by the programmer can be taken at runtime</li><li>Enforce that memory cannot be both writable and executable at the same time</li><li>Reandomises the layout of code and data in the address space</li><li>Prevent select parts of the address space to be accessed with executable permissions</li><li>Prevent certain control flow hijacking attacks by protecting the return address upon function calls</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-2-original-q20-1">ASLR</label><select id="systems-week-2-original-q20-1" name="systems-week-2-original-q20-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-2-original-q20-2">CFI</label><select id="systems-week-2-original-q20-2" name="systems-week-2-original-q20-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-2-original-q20-3">Write xor eXecute</label><select id="systems-week-2-original-q20-3" name="systems-week-2-original-q20-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-2-original-q20-4">Stack canary</label><select id="systems-week-2-original-q20-4" name="systems-week-2-original-q20-4" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-2-original-q20-5">NX bit</label><select id="systems-week-2-original-q20-5" name="systems-week-2-original-q20-5" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–A, 3–B, 4–E, 5–D</p>
+          <p><strong>Added explanation.</strong> ASLR changes placement, CFI restricts transfers and canaries guard stack state. NX controls execution permission, while W xor X rules out simultaneous write and execute access.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

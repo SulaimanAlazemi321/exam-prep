@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 5 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-5-practice-a" aria-labelledby="systems-week-5-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-5-practice-a-title" tabindex="-1">Quiz 5 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">Week 5 · Software Compartmentalisation · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A document viewer places its image decoder in a compartment with access only to the current image. Which principle is illustrated?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q1"><span>Discretionary file ownership</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q1" data-correct><span>Least privilege</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q1"><span>Mutual trust between all libraries</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q1"><span>Replication of application state</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The decoder receives only the resources its job requires.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which properties are directly affected if a faulty module reads private data and modifies account balances without authorisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q2" data-correct><span>Integrity</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q2"><span>Availability if service continues normally</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q2"><span>Throughput</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q2" data-correct><span>Confidentiality</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q2"><span>Portability</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Disclosure compromises secrecy and an unauthorised write compromises integrity.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each situation with its trust model.</p>
+          <ol type="A"><li>Mutual distrust</li><li>Safebox</li><li>Sandbox</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q3-1">An untrusted codec is confined by a trusted player</label><select id="systems-week-5-practice-a-q3-1" name="systems-week-5-practice-a-q3-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q3-2">A small trusted vault is protected from the rest of a program</label><select id="systems-week-5-practice-a-q3-2" name="systems-week-5-practice-a-q3-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q3-3">Two plugins must each be protected from the other</label><select id="systems-week-5-practice-a-q3-3" name="systems-week-5-practice-a-q3-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–A</p>
+          <p><strong>Feedback.</strong> The direction of the required protection determines the model.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A mail client sandboxes its attachment previewer. It shares only the selected attachment and an output area. Which outcomes can memory isolation prevent?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q4" data-correct><span>The previewer directly reading unrelated email buffers</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q4"><span>The previewer producing incorrect pixels</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q4"><span>The client itself deleting a message</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q4"><span>The previewer misinterpreting a document</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q4" data-correct><span>The previewer directly changing the client&#x27;s private settings in memory</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The boundary restricts access to private memory but cannot ensure correct preview results.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which example is a Compartment Interface Vulnerability (CIV)?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q5"><span>An invocation is rejected by the policy</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q5"><span>Two independent processes use different virtual addresses</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q5"><span>An isolated library makes a local arithmetic error unrelated to the interface</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q5" data-correct><span>A service trusts a buffer length received from another compartment without checking it</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The problem arises at an unchecked transfer across the boundary.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which tasks are needed when separating a library from a monolithic application?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q6"><span>Give both sides write access to all global variables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q6" data-correct><span>Choose an enforcement mechanism</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q6"><span>Assume existing pointers remain valid across address spaces</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q6" data-correct><span>Determine which objects it needs</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q6" data-correct><span>Define permitted entry points</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The policy must describe both data and calls before enforcement.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following are examples of data or address leakage across an interface?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q7" data-correct><span>Exposing an internal pointer in a result</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q7" data-correct><span>Returning uninitialised padding containing private bytes</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q7"><span>Calling an operation in the wrong order</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q7"><span>Overwriting a private variable without revealing it</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q7" data-correct><span>Sending an entire record where only its public field was requested</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Each disclosure sends more information than the receiver needs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following CIVs according to their primary effect.</p>
+          <ol type="A"><li>Corruption</li><li>Temporal violation</li><li>Leakage</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q8-1">Changing a protected counter without authorisation</label><select id="systems-week-5-practice-a-q8-1" name="systems-week-5-practice-a-q8-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q8-2">Revealing the location of a private buffer</label><select id="systems-week-5-practice-a-q8-2" name="systems-week-5-practice-a-q8-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q8-3">Altering a checked request prior to use</label><select id="systems-week-5-practice-a-q8-3" name="systems-week-5-practice-a-q8-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q8-4">Calling close before open</label><select id="systems-week-5-practice-a-q8-4" name="systems-week-5-practice-a-q8-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q8-5">Returning private fields to a caller</label><select id="systems-week-5-practice-a-q8-5" name="systems-week-5-practice-a-q8-5" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–C, 3–B, 4–B, 5–C</p>
+          <p><strong>Feedback.</strong> Disclosure, modification and invalid sequencing correspond to distinct interface failures.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider a shared-memory interface:</p>
+          <pre><code>void display(const char *text, size_t len);</code></pre>
+          <p>The caller can modify text concurrently. Which precautions should the receiving compartment take?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q9" data-correct><span>Bound the amount copied</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q9"><span>Check the shared bytes and later reread them without synchronisation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q9" data-correct><span>Check that the requested range is accessible</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q9" data-correct><span>Validate and use the same private copy</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q9"><span>Assume const prevents the caller from writing</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A private snapshot prevents changes between validation and use. const applies only through that access path.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A framework places each dynamically loaded library in a separate compartment. Which policy is this?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q10"><span>Data-centric by request</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q10"><span>A policy based solely on input values</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q10" data-correct><span>Code-centric</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q10"><span>Temporal by session</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The boundary is determined by which library contains the code.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements concerning manual compartmentalisation are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q11" data-correct><span>Maintaining boundaries may require code changes</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q11" data-correct><span>Developers can use application-specific knowledge</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q11" data-correct><span>Human error can lead to oversharing</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q11"><span>Manual placement guarantees minimal privileges</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q11"><span>No interface review is needed</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Program knowledge helps choose boundaries but manual decisions still need checking.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each technique with its likely source of imprecision.</p>
+          <ol type="A"><li>Uses both predicted and observed dependencies</li><li>An infeasible path contributes extra shared objects</li><li>An error path is absent from the test suite</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q12-1">Dynamic analysis</label><select id="systems-week-5-practice-a-q12-1" name="systems-week-5-practice-a-q12-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q12-2">Conservative static analysis</label><select id="systems-week-5-practice-a-q12-2" name="systems-week-5-practice-a-q12-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-5-practice-a-q12-3">Hybrid analysis</label><select id="systems-week-5-practice-a-q12-3" name="systems-week-5-practice-a-q12-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–A</p>
+          <p><strong>Feedback.</strong> Runtime evidence depends on coverage and static approximations may be broad.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes the role of a compartmentalisation abstraction?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q13"><span>It requires a separate machine per component</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q13"><span>It determines which inputs are malicious</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q13" data-correct><span>It lets a programmer express boundaries without encoding every low-level protection operation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q13"><span>It is necessarily a page table</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> An abstraction exposes operations that different mechanisms can implement.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which checks are relevant during a synchronous cross-compartment call?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q14"><span>Share all private stack frames</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q14" data-correct><span>Avoid exposing unrelated register contents</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q14" data-correct><span>Protect the return path</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q14"><span>Permit arbitrary branch destinations</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q14" data-correct><span>Verify that the target is an approved entry point</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Control should enter and leave through authorised points without leaking private state.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each operation with its abstraction.</p>
+          <ol type="A"><li>DESTROY</li><li>CALL</li><li>CREATE</li><li>RETURN</li><li>ASSIGN</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q15-1">Start a new protection domain</label><select id="systems-week-5-practice-a-q15-1" name="systems-week-5-practice-a-q15-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-5-practice-a-q15-2">Remove a protection domain</label><select id="systems-week-5-practice-a-q15-2" name="systems-week-5-practice-a-q15-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-5-practice-a-q15-3">Grant access to a buffer</label><select id="systems-week-5-practice-a-q15-3" name="systems-week-5-practice-a-q15-3" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-5-practice-a-q15-4">Transfer control to an entry point</label><select id="systems-week-5-practice-a-q15-4" name="systems-week-5-practice-a-q15-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          <li><label for="systems-week-5-practice-a-q15-5">Resume the caller</label><select id="systems-week-5-practice-a-q15-5" name="systems-week-5-practice-a-q15-5" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–A, 3–E, 4–B, 5–D</p>
+          <p><strong>Feedback.</strong> Lifetime, resource assignment and control transfer require different primitives.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each approach as explicit or implicit from the programmer&#x27;s point of view.</p>
+          <ol type="A"><li>Explicit</li><li>Implicit</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q16-1">Creating a compartment transparently for every connection</label><select id="systems-week-5-practice-a-q16-1" name="systems-week-5-practice-a-q16-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q16-2">Specifying boundaries in a configuration file</label><select id="systems-week-5-practice-a-q16-2" name="systems-week-5-practice-a-q16-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q16-3">Automatically isolating each imported library</label><select id="systems-week-5-practice-a-q16-3" name="systems-week-5-practice-a-q16-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q16-4">Marking a shared structure with an annotation</label><select id="systems-week-5-practice-a-q16-4" name="systems-week-5-practice-a-q16-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–B, 4–A</p>
+          <p><strong>Feedback.</strong> Explicit schemes require the developer to describe the partition.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which mechanism uses inserted software checks to restrict a component&#x27;s memory accesses?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q17"><span>Page table isolation alone</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q17"><span>A manually written policy document</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q17" data-correct><span>Software Fault Isolation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-5-practice-a-q17"><span>Hardware memory protection keys</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> SFI instruments operations to enforce permitted memory ranges.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements about process-based isolation are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q18" data-correct><span>It can rely on separate page tables</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q18"><span>The processor ignores permissions during a switch</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q18" data-correct><span>It can use IPC for communication</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q18"><span>Ordinary private pointers can always be passed unchanged</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-5-practice-a-q18" data-correct><span>Domain crossings may introduce overhead</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Separate mappings isolate private state and make communication explicit.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each technique with its main characteristic.</p>
+          <ol type="A"><li>Instrumented memory operations</li><li>References carrying additional metadata</li><li>Exchange of copied data</li><li>Per-thread rights over groups of pages</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q19-1">MPK</label><select id="systems-week-5-practice-a-q19-1" name="systems-week-5-practice-a-q19-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-practice-a-q19-2">SFI</label><select id="systems-week-5-practice-a-q19-2" name="systems-week-5-practice-a-q19-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-practice-a-q19-3">Fat pointers</label><select id="systems-week-5-practice-a-q19-3" name="systems-week-5-practice-a-q19-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-5-practice-a-q19-4">Message passing</label><select id="systems-week-5-practice-a-q19-4" name="systems-week-5-practice-a-q19-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–A, 3–B, 4–C</p>
+          <p><strong>Feedback.</strong> Each technique provides a distinct way to mediate access or communication.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each mechanism by its primary means of enforcement.</p>
+          <ol type="A"><li>Software</li><li>Hardware</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-5-practice-a-q20-1">Page table permission bits</label><select id="systems-week-5-practice-a-q20-1" name="systems-week-5-practice-a-q20-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q20-2">Hardware protection keys</label><select id="systems-week-5-practice-a-q20-2" name="systems-week-5-practice-a-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q20-3">Software Fault Isolation</label><select id="systems-week-5-practice-a-q20-3" name="systems-week-5-practice-a-q20-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q20-4">Processor privilege modes</label><select id="systems-week-5-practice-a-q20-4" name="systems-week-5-practice-a-q20-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-5-practice-a-q20-5">Compiler-inserted bounds checks</label><select id="systems-week-5-practice-a-q20-5" name="systems-week-5-practice-a-q20-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–A, 4–B, 5–A</p>
+          <p><strong>Feedback.</strong> The distinction is whether the CPU directly checks protection state or inserted code performs the checks.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

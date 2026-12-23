@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 4 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-4-original" aria-labelledby="systems-week-4-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-4-original-title" tabindex="-1">Quiz 4 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 4 · Operating Systems Part 2 · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which layer in the Linux storage stack is responsible for reordering, merging, and scheduling block I/O requests to maximise performance?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-original-q1"><span>The Virtual File System (VFS)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q1" data-correct><span>The block layer</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q1"><span>The buddy system</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q1"><span>The concrete filesystem layer</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q1"><span>The page cache</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The block layer is in charge of block I/O requests.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the the following are functions or features commonly provided by the device mapper layer in Linux storage?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2" data-correct><span>Virtual partitions (LVM)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2" data-correct><span>Encryption</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2" data-correct><span>Disk aggregation (e.g. RAID)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2"><span>Virtual to physical memory pages mapping</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2"><span>File pathname resolution</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2" data-correct><span>Data caching</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q2"><span>Network routing</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The device mapper allows to create virtual block devices on top of physical ones to enable various features: encryption, caching, aggregation, or virtual partitioning.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each storage-stack or VFS data structure with its primary responsibility.</p>
+          <ol type="A"><li>Holds metadata about an individual file or directory (size, owner, permissions)</li><li>Represents a specific instance of an open file (including offset, open flags)</li><li>Associates filename and location in the directory tree; aids pathname lookup</li><li>Global filesystem-level information (mount flags, quotas, flush methods)</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q3-1">Dentry object</label><select id="systems-week-4-original-q3-1" name="systems-week-4-original-q3-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q3-2">Inode object</label><select id="systems-week-4-original-q3-2" name="systems-week-4-original-q3-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q3-3">Superblock</label><select id="systems-week-4-original-q3-3" name="systems-week-4-original-q3-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q3-4">File object</label><select id="systems-week-4-original-q3-4" name="systems-week-4-original-q3-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–A, 3–D, 4–B</p>
+          <p><strong>Feedback.</strong> The superblock contains global, filesystem-level metadata and methods. The inode relates to a file, while the file object relates to an instance of an opened file. The dentry object is used to represent the filesystem tree and perform pathname lookup.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each of the following components or functions according to the layer of the Linux network stack to which it primarily belongs.</p>
+          <ol type="A"><li>Application Layer (Socket Interface)</li><li>Transport Layer</li><li>Network Layer</li><li>Link Layer</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q4-1">socket(), connect(), send(), recv() system calls</label><select id="systems-week-4-original-q4-1" name="systems-week-4-original-q4-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-2">TCP flow control and retransmission</label><select id="systems-week-4-original-q4-2" name="systems-week-4-original-q4-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-3">Network card driver</label><select id="systems-week-4-original-q4-3" name="systems-week-4-original-q4-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-4">UDP datagram handling</label><select id="systems-week-4-original-q4-4" name="systems-week-4-original-q4-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-5">Packet routing</label><select id="systems-week-4-original-q4-5" name="systems-week-4-original-q4-5" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-6">Ethernet frame transmission</label><select id="systems-week-4-original-q4-6" name="systems-week-4-original-q4-6" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-7">MAC addressing</label><select id="systems-week-4-original-q4-7" name="systems-week-4-original-q4-7" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-8">IP addressing</label><select id="systems-week-4-original-q4-8" name="systems-week-4-original-q4-8" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q4-9">A process sending data on a socket</label><select id="systems-week-4-original-q4-9" name="systems-week-4-original-q4-9" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–B, 3–D, 4–B, 5–C, 6–D, 7–D, 8–C, 9–A</p>
+          <p><strong>Feedback.</strong> Correct! The socket interface and a process sending data though it belong to the application layer. The TCP/UDP protocols relate to the transport layer, while IP addressing and packet routing related to the network layer. MAC addressing, ethernet frame transmission and the NIC driver belong to the link layer.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each vulnerability or attack class with a countermeasure or defense.</p>
+          <ol type="A"><li>Seccomp filter</li><li>Stack canaries, shadow stacks, KASLR</li><li>Avoid exposing addresses to user space, poisoning freed memory, fully initialise or zero out kernel data structures returned to user space</li><li>Kernel copies user data internally and validates it</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q5-1">Privilege escalation via faulty system calls</label><select id="systems-week-4-original-q5-1" name="systems-week-4-original-q5-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q5-2">Time-of-Check to Time-of-Use (TOCTTOU) / double fetch</label><select id="systems-week-4-original-q5-2" name="systems-week-4-original-q5-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q5-3">Kernel pointer leaks</label><select id="systems-week-4-original-q5-3" name="systems-week-4-original-q5-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-4-original-q5-4">Memory corruption e.g. buffer overflow</label><select id="systems-week-4-original-q5-4" name="systems-week-4-original-q5-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–D, 3–C, 4–B</p>
+          <p><strong>Feedback.</strong> Correct! TOCTTOU attacks are prevented by having the kernel copy user data before accessing it. Pointer leaks are avoided by properly initialising data structure returned to user space and poisoning freed memory. Several thecniques tackle memory corruption issue such as shadow stack, stack canaries, or KASLR. Finally, system call filtering trhough seccomp helps to reduce the kernel&#x27;s attack surface in teh presence of bugs on the execution path of certain system calls.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the main purpose of KASLR in modern operating systems?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-original-q6"><span>To disable unused system calls in the kernel</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q6"><span>To inject a large quantity of random data into the system call interface with the hope to trigger and detect bugs</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q6"><span>To encrypt all kernel memory regions at runtime</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q6" data-correct><span>To randomise the kernel’s memory layout and make exploits harder</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q6"><span>To isolate the kernel completely from user space by removing all interfaces</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! KASLR stands for Kernel Address Space Layout Randomisation.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the various components that could realistically be untrusted in a modern operating system trust model.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>Hardware I/O devices</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>Kernel image launched by the bootloader</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7"><span>CPU hardware package (chip)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>Disk and network I/O stacks as well as other I/Os management software</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>Users (non-administrator)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>User space applications</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7"><span>The memory manager and other core services such as process management and scheduling</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q7" data-correct><span>The system administrator</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The CPU chip must generally be trusted: if not there cannot really be any form of security in the system. Same thing for core OS services, for example if the memory manager cannot be trusted, it&#x27;s impossible to enforce memory protection. User space applications are naturally untrusted, so are non-administrator users. Disk/network/other devices management software is generally part of the OS but among the less trustable part of it. Hardware device can be malicious (e.g. bad USB drives). Finally, the system administrator may not be always trusted (see TEEs&#x27; trust model). Same thing for the kernel image (cf. secure boot).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Consider the system call interface being an attack vector for application-to-kernel attacks, and how it can be secured. Select the correct statement(s).</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8" data-correct><span>The syscall interface is designed to be flexible and extensible, accommodating a wide range of operations: this makes it very difficult to fully secure.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8" data-correct><span>System calls are the only entry point for user applications to interact with the kernel, making the system call inteface a primary vector of attacks on the kernel.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8"><span>The system call interface is extensively tested by the Linux Test Project, and as such it is guaranteed to be mostly bug free.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8" data-correct><span>The kernel&#x27;s complexity and size make it challenging to guarantee the absence of bugs, even with rigorous testing.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8"><span>Fuzzing with Syzkaller has proven the absence of bug in the system call interface, making it an unlikely kernel attack vector.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q8" data-correct><span>The kernel is written in a memory-unsafe language, and a bug on the processing path of a system call may allow the application invoking that system call to break the sandboxing enforced by the OS and access the memory of another application.</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The system call interface is the one and only user -&gt; kernel interface and as such it is a primary attack vector. It is very hard to secure properly because of its size and complexity. Testing with LTP cannot guarantee the absence of bugs. Fuzzing with Syzkaller has on the contrary proven the _presence_ of many bugs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each of these kernel vulnerabilities/exploits according to their impact: is each exploit a breach of confidentiality, integrity, or availability?</p>
+          <ol type="A"><li>Breach of confidentialiy</li><li>Breach of integrity</li><li>Breach of availability</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q9-1">A kernel pointer leaking to user space</label><select id="systems-week-4-original-q9-1" name="systems-week-4-original-q9-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-2">A buffer overflow in read mode in the kernel, returning the data read to user space</label><select id="systems-week-4-original-q9-2" name="systems-week-4-original-q9-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-3">A user space program running on behalf of a normal user tampering through a buggy syscall with the kernel data structure indicating the adminstrator/normal user status of the running application to escalate privileges</label><select id="systems-week-4-original-q9-3" name="systems-week-4-original-q9-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-4">A user applicatoin managing to get the kernel to execute an infinite loop through a buggy system call</label><select id="systems-week-4-original-q9-4" name="systems-week-4-original-q9-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-5">A program starving the system of resources by forking many processes with a very high frequency (fork bomb)</label><select id="systems-week-4-original-q9-5" name="systems-week-4-original-q9-5" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-6">A NULL pointer fed to the kernel by a malicious device, which can crash the kernel if it is not checked before being dereferened</label><select id="systems-week-4-original-q9-6" name="systems-week-4-original-q9-6" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-7">A buffer overflow in write mode in the implementation of a system call, letting the user space write in the kernel&#x27;s memory</label><select id="systems-week-4-original-q9-7" name="systems-week-4-original-q9-7" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q9-8">A partially-initialised data structure or buffer returned from kernel to user space</label><select id="systems-week-4-original-q9-8" name="systems-week-4-original-q9-8" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–A, 3–B, 4–C, 5–C, 6–C, 7–B, 8–A</p>
+          <p><strong>Feedback.</strong> Correct! data or pointers leaking from kernel to user space, possibly through a partially initialised data structure, represent a breach of confidentiality. Letting the user space write in the kernel&#x27;s memory, for example to tamper with critical data structures such as the one indicating the administrator status of a running application, is a breach of integrity. Starving the system of resources, blocking it or crashing it represent breaches of availability.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following is not a typical mechanism used by modern operating systems to enforce kernel memory protection?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-original-q10" data-correct><span>Allowing user processes to write directly into kernel stack frames</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q10"><span>Using kernel stack canaries</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q10"><span>Using SMEP/SMAP</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q10"><span>Using KASLR</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q10"><span>Using kernel shadow stacks</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! Letting the user space write into the kernel&#x27;s stack frame or anywhere else in the kernel&#x27;s memory is a huge breach of the kernel integrity so it&#x27;s certainly not a way to protect it. All other approaches are valid and actively used.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In UNIX/Linux systems, which permission bit allows a regular user to run a program with the privileges of the file’s owner?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11"><span>Group bit (g)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11" data-correct><span>Setuid bit</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11"><span>Owner bit (u)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11"><span>Execute bit (x)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11"><span>Write bit (w)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q11"><span>Read bit (r)</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The setuid bit allows regular users to run programs marked as such with the level of privilege of their owner.</p>
+          <p class="technical-note"><strong>Technical clarification.</strong> On an eligible executable, setuid sets the effective user ID to the file owner’s ID. That owner need not be root.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements are true about Discretionary Access Control (DAC) in Linux?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q12"><span>DAC is resistant to malicious software outside the Trusted Computing Base (TCB)</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q12" data-correct><span>Users can change permissions on files they own</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q12" data-correct><span>DAC assumes all users behave correctly.</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q12"><span>Only trusted administrators can modify file security configurations</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! The traditional UNIX file permissions as supported by Linux are a form of DAC. They let users (and not only administrators) update the security configuration of the system by setting the permissions for the files they own. This assumes that users always behave correctly which is not a very strong trust model given modern computer systems. Indeed some users will make mistakes when setting up, while others will be intentionally malicious: DAC cannot prevent the programs running on behalf of such users, which are outside of the TCB, from compromising the system&#x27;s security.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select all statements that correctly describe SELinux.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q13" data-correct><span>It uses contexts that include types assigned to processes and resources</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q13" data-correct><span>It enforces a strict “deny by default” policy unless explicitly allowed</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q13"><span>It replaces traditional file permissions completely</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q13" data-correct><span>It implements Mandatory Access Control (MAC) in Linux</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! SELinux is an implementation of MAC with Linux. It uses context to label objects (files, system resources) and subjects (user and processes), and has a strict &quot;deny by default&quot; policy. It is applied on top of traditional DAC-based UNIX file permissions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each access control model to its correct description.</p>
+          <ol type="A"><li>Access decisions rely on user-assigned permissions, assuming users behave properly</li><li>Permissions are tied directly to unforgeable tokens that combine naming and access rights</li><li>Only trusted administrators can modify system-wide security policies</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q14-1">Mandatory Access Control (MAC)</label><select id="systems-week-4-original-q14-1" name="systems-week-4-original-q14-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q14-2">Capability system</label><select id="systems-week-4-original-q14-2" name="systems-week-4-original-q14-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q14-3">Discretionary Access Control (DAC)</label><select id="systems-week-4-original-q14-3" name="systems-week-4-original-q14-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–A</p>
+          <p><strong>Feedback.</strong> Correct! With DAC users can update the security configuration of the system, something that can only be achieved by a trusted adminstrator when using MAC. Capability systems work quite differently, by giving subjects unforgeable access tokens to objects. These tokens conflate referencess and access permission to these objects.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the following actions according to whether they belong to Discretionary Access Control (DAC) or Mandatory Access Control (MAC).</p>
+          <ol type="A"><li>Discretionary Access Control (DAC)</li><li>Mandatory Access Control (MAC)</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q15-1">A user changes file ownership using chown</label><select id="systems-week-4-original-q15-1" name="systems-week-4-original-q15-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-original-q15-2">A user changes file permissions using chmod</label><select id="systems-week-4-original-q15-2" name="systems-week-4-original-q15-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-original-q15-3">Administrator assigns security labels to processes and files</label><select id="systems-week-4-original-q15-3" name="systems-week-4-original-q15-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-4-original-q15-4">The OS denies access because no matching rule exists in the policy</label><select id="systems-week-4-original-q15-4" name="systems-week-4-original-q15-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–A, 3–B, 4–B</p>
+          <p><strong>Feedback.</strong> Correct! With DAC users can change file permissions and sometimes ownership with commands such as chmod and chown. With MAC only trusted administrators can update the security configuration of the system by labelling subjects and objects. MAC protection systems are also generally stricter, denying access by default when there is no rule matching a particular action to validate.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following best describes the main security goal of a Trusted Execution Environment (TEE)?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-4-original-q16"><span>To accelerate cryptographic operations using dedicated hardware</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q16"><span>To ensure high system availability against denial-of-service attacks</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q16" data-correct><span>To provide hardware-enforced isolation that guarantees confidentiality and integrity even in the presence of malicious privileged layers (e.g. the OS)</span></label>
+          <label class="choice"><input type="radio" name="systems-week-4-original-q16"><span>To protect software only from other user-level processes on the same machine</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! TEEs enforce confidentiality and integrity (but not availability) in the presence of malicious/compromised user-level software but also adversarial privileged layers such as the OS or an hypervisor. They do not accelerate crypto operations.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements correctly describe key characteristics of Trusted Execution Environments (TEEs)?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q17" data-correct><span>TEEs support remote attestation to verify hardware and software integrity</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q17"><span>TEEs allow unrestricted direct access to host I/O devices for performance reasons</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q17" data-correct><span>TEEs provide secure storage where encryption keys never leave the TEE</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q17"><span>TEEs guarantee system availability in the presence of malicious privileged software</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q17" data-correct><span>TEEs isolate code and data from untrusted host software using hardware mechanisms</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Correct! TEEs protect integrity/confidentiality but not availability in the presence of adversarial host software. That include secure storage. TEEs are not concerned with I/O performance (I/Os are actually quite slow due to the need to secure these interface with the host software).</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each Trusted Execution Environment implementation with its main characteristics.</p>
+          <ol type="A"><li>Protects user-space enclaves within applications; memory is encrypted and inaccessible to the OS or hypervisor</li><li>Splits CPU execution between a normal and secure world; used in smartphones for trusted apps like fingerprint checks</li><li>Protects entire virtual machines by encrypting their memory; compatible with existing applications</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-4-original-q18-1">ARM TrustZone</label><select id="systems-week-4-original-q18-1" name="systems-week-4-original-q18-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q18-2">AMD SEV</label><select id="systems-week-4-original-q18-2" name="systems-week-4-original-q18-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-4-original-q18-3">Intel SGX</label><select id="systems-week-4-original-q18-3" name="systems-week-4-original-q18-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–C, 3–A</p>
+          <p><strong>Feedback.</strong> Correct! SGX creates enclaves to protect part of an application. SEV puts an entire virtual machine within the TEE. TrustZone splits the execution between normal and secure (TEE) world.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements correctly describe characteristics of monolithic and microkernel OS designs?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q19" data-correct><span>The microkernel design trades off performance for better isolation and fault containment</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q19" data-correct><span>The microkernel architecture improves security by isolating most OS services in user-space processes</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q19"><span>Both monolithic and microkernel designs avoid security domain crossings to maximize performance</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q19" data-correct><span>In a monolithic kernel, applications and kernel share the same address space, but are separated by CPU privilege levels</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q19"><span>In a monolithic kernel, kernel subsystems are isolated from each other to prevent privilege escalation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> In a monolithic kernel, the application and the kernel share the same address space. There is also no isolation between subsystems within the kernel. With a microkernel, some kernel subsystems are offloaded to user space processes at the cost of slowing down performance due to the need for communications (and the relevant security domain crossings) between these subsystems and the rest of the kernel.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following statements about exokernel and unikernel architectures are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q20" data-correct><span>In an exokernel, each application is linked with its own library OS (libOS) providing OS services</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q20"><span>In a unikernel, applications and OS services are strictly separated using privilege levels</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q20"><span>The exokernel model prioritizes strong isolation over performance</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q20" data-correct><span>A unikernel combines an application with a libOS and runs inside a dedicated virtual machine</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-4-original-q20" data-correct><span>A hypervisor can act as an exokernel in unikernel systems</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> WIth the exokernel model, each application is compiled and linked against a libOS providing many operating system services. A microkernel-like operating system (the exokernel) handle core services such as scheduling and memory management. With a unikernel, each instance of an application + a libOS runs within a virtual machine, with the hypervisor playing the role of the exokernel.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 3 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-3-practice-b" aria-labelledby="systems-week-3-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-3-practice-b-title" tabindex="-1">Quiz 3 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 3 · Operating Systems Part 1 · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the main reason an OS mediates access to devices?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q1"><span>To let every process modify device registers directly</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q1" data-correct><span>To let applications share hardware under controlled conditions</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q1"><span>To replace the compiler</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q1"><span>To prevent concurrent execution</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The kernel arbitrates requests and checks access rights.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term with its description.</p>
+          <ol type="A"><li>Software controlling a peripheral</li><li>Kernel packaged with tools and applications</li><li>Entry point to a kernel service</li><li>Privileged core of the operating system</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q2-1">Kernel</label><select id="systems-week-3-practice-b-q2-1" name="systems-week-3-practice-b-q2-1" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q2-2">Distribution</label><select id="systems-week-3-practice-b-q2-2" name="systems-week-3-practice-b-q2-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q2-3">Device driver</label><select id="systems-week-3-practice-b-q2-3" name="systems-week-3-practice-b-q2-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q2-4">System call</label><select id="systems-week-3-practice-b-q2-4" name="systems-week-3-practice-b-q2-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–D, 2–B, 3–A, 4–C</p>
+          <p><strong>Feedback.</strong> The kernel supplies services to a larger collection of system software.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which changes can affect the threat model of a system?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q3" data-correct><span>Allowing untrusted users to install software</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q3" data-correct><span>Considering physical access by an adversary</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q3" data-correct><span>Treating a previously trusted driver as untrusted</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q3"><span>Changing the colour of the login button</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> These changes affect assumed capabilities or trust.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which operation would normally require supervisor privileges?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q4"><span>Adding two integers</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q4"><span>Reading an accessible stack variable</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q4" data-correct><span>Changing the active page table base</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q4"><span>Calling a local function</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Changing address translation affects the isolation enforced by the CPU.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which of the following distinguish a system call from an ordinary function call in user space?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q5" data-correct><span>A special instruction for entering the kernel</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q5"><span>A separate process for every invocation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q5"><span>A compulsory change of PID</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q5" data-correct><span>A controlled privilege transition</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> An ordinary call stays within the current privilege level.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each operation according to whether it normally requires supervisor mode.</p>
+          <ol type="A"><li>Privileged</li><li>Unprivileged</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q6-1">Comparing two local integers</label><select id="systems-week-3-practice-b-q6-1" name="systems-week-3-practice-b-q6-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q6-2">Adding registers</label><select id="systems-week-3-practice-b-q6-2" name="systems-week-3-practice-b-q6-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q6-3">Changing page table base</label><select id="systems-week-3-practice-b-q6-3" name="systems-week-3-practice-b-q6-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q6-4">Updating the interrupt vector table</label><select id="systems-week-3-practice-b-q6-4" name="systems-week-3-practice-b-q6-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–A, 4–A</p>
+          <p><strong>Feedback.</strong> System control state is protected from ordinary code.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each component with its role.</p>
+          <ol type="A"><li>Chooses a runnable task</li><li>Identifies the requested kernel service</li><li>Translates addresses</li><li>Responds to a device event</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q7-1">MMU</label><select id="systems-week-3-practice-b-q7-1" name="systems-week-3-practice-b-q7-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q7-2">Interrupt handler</label><select id="systems-week-3-practice-b-q7-2" name="systems-week-3-practice-b-q7-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q7-3">Scheduler</label><select id="systems-week-3-practice-b-q7-3" name="systems-week-3-practice-b-q7-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q7-4">System call dispatcher</label><select id="systems-week-3-practice-b-q7-4" name="systems-week-3-practice-b-q7-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–D, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> Translation uses hardware while kernel code dispatches requests and schedules tasks.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What happens to the PID after a successful execve()?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q8"><span>It becomes zero</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q8" data-correct><span>It remains unchanged</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q8"><span>It changes to the parent&#x27;s PID</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q8"><span>Two new PIDs are created</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> execve replaces the program image within the existing process.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements describe a successful fork() without an intervening execve()?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q9"><span>A change to a private local variable in the child changes the parent&#x27;s copy</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q9" data-correct><span>The child inherits open descriptors</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q9" data-correct><span>The child has its own PID</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q9" data-correct><span>Both processes resume after the call</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Private memory is logically copied and descriptors are inherited.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each command or primitive with the information it provides.</p>
+          <ol type="A"><li>Parent process identifier</li><li>Current process identifier</li><li>Hierarchy of processes</li><li>Snapshot listing all processes</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q10-1">pstree</label><select id="systems-week-3-practice-b-q10-1" name="systems-week-3-practice-b-q10-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q10-2">ps -e</label><select id="systems-week-3-practice-b-q10-2" name="systems-week-3-practice-b-q10-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q10-3">getppid()</label><select id="systems-week-3-practice-b-q10-3" name="systems-week-3-practice-b-q10-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q10-4">getpid()</label><select id="systems-week-3-practice-b-q10-4" name="systems-week-3-practice-b-q10-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–D, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> The commands inspect processes while the two functions return identifiers.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Consider the following code in main. Assume both calls to fork() succeed. How many times is ok printed?</p>
+          <pre><code>if (fork() == 0)
+    fork();
+puts(&quot;ok&quot;);</code></pre>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q11"><span>1</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q11" data-correct><span>3</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q11"><span>2</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q11"><span>4</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Only the first child makes a second child. All three processes reach puts.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Select the true statements concerning shared memory.</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q12" data-correct><span>It can reduce copying between processes</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q12" data-correct><span>Two processes can map the same physical pages</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q12" data-correct><span>Concurrent writes may need synchronisation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q12"><span>Sharing requires identical virtual addresses</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Separate mappings expose common data, so access must be coordinated.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two threads increment the same counter. What is the primary purpose of protecting the increment with a mutex?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q13"><span>Making thread priorities identical</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q13"><span>Giving each thread a private counter</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q13" data-correct><span>Preventing concurrent execution of the critical section</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q13"><span>Disabling paging</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Mutual exclusion prevents overlapping read-modify-write operations.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A running thread blocks waiting for disk I/O. Which action does the scheduler normally take if other runnable threads exist?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q14"><span>It suspends every thread</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q14" data-correct><span>It selects another runnable thread</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q14"><span>It keeps the blocked thread on the CPU</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q14"><span>It terminates the blocked thread</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A blocked task must wait for its event before competing for CPU time.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which events may cause the kernel to reconsider which task should run?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q15" data-correct><span>Another thread becoming runnable</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q15"><span>An ordinary addition with no exception or interrupt</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q15" data-correct><span>A timer interrupt</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q15" data-correct><span>The current thread blocking</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The runnable set or the CPU time allocation can change at these events.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each thread state with the corresponding situation.</p>
+          <ol type="A"><li>Finished execution</li><li>Ready and waiting for a CPU</li><li>Executing on a core</li><li>Waiting for a disk operation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q16-1">Running</label><select id="systems-week-3-practice-b-q16-1" name="systems-week-3-practice-b-q16-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q16-2">Runnable</label><select id="systems-week-3-practice-b-q16-2" name="systems-week-3-practice-b-q16-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q16-3">Blocked</label><select id="systems-week-3-practice-b-q16-3" name="systems-week-3-practice-b-q16-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q16-4">Terminated</label><select id="systems-week-3-practice-b-q16-4" name="systems-week-3-practice-b-q16-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–D, 4–A</p>
+          <p><strong>Feedback.</strong> A task waiting for I/O cannot be scheduled until the event occurs.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What keeps two processes using virtual address 0x4000 from necessarily accessing the same data?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q17"><span>Each CPU has private RAM</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q17"><span>The PID is stored in each byte</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q17"><span>The address must refer to the kernel</span></label>
+          <label class="choice"><input type="radio" name="systems-week-3-practice-b-q17" data-correct><span>Their page tables can map it to different frames</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Translation is specific to the active address space.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about virtual memory are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q18" data-correct><span>A page can be present but read-only</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q18"><span>Virtual neighbours must be physical neighbours</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q18" data-correct><span>Several mappings may refer to one frame</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-3-practice-b-q18" data-correct><span>An access to an absent page can cause a fault</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Page mappings specify presence, permissions and physical location separately.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each memory management operation to its description.</p>
+          <ol type="A"><li>Produce two smaller blocks</li><li>Recombine free partners</li><li>Associate a virtual page with a physical frame</li><li>Reuse storage for similar structures</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q19-1">Splitting a buddy block</label><select id="systems-week-3-practice-b-q19-1" name="systems-week-3-practice-b-q19-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q19-2">Coalescing buddies</label><select id="systems-week-3-practice-b-q19-2" name="systems-week-3-practice-b-q19-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q19-3">Object caching</label><select id="systems-week-3-practice-b-q19-3" name="systems-week-3-practice-b-q19-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-3-practice-b-q19-4">Page mapping</label><select id="systems-week-3-practice-b-q19-4" name="systems-week-3-practice-b-q19-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–B, 3–D, 4–C</p>
+          <p><strong>Feedback.</strong> The buddy allocator manages page blocks, while caches reuse objects and page tables describe mappings.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each item as normally private to a thread or shared by threads in a process.</p>
+          <ol type="A"><li>Thread context</li><li>Process resources</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-3-practice-b-q20-1">Heap</label><select id="systems-week-3-practice-b-q20-1" name="systems-week-3-practice-b-q20-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q20-2">Global variables</label><select id="systems-week-3-practice-b-q20-2" name="systems-week-3-practice-b-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q20-3">File descriptor table</label><select id="systems-week-3-practice-b-q20-3" name="systems-week-3-practice-b-q20-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q20-4">Stack pointer</label><select id="systems-week-3-practice-b-q20-4" name="systems-week-3-practice-b-q20-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-3-practice-b-q20-5">Program counter</label><select id="systems-week-3-practice-b-q20-5" name="systems-week-3-practice-b-q20-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–B, 4–A, 5–A</p>
+          <p><strong>Feedback.</strong> Each execution needs separate register state within a shared process.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

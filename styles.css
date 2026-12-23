@@ -134,3 +134,8 @@ html:fullscreen { overflow: auto; background: var(--canvas); }
   padding-block: 10px;
   background: var(--canvas);
 }
+
+.question pre { white-space: pre; overflow-x: auto; }
+.question .memory-layout { width: 100%; height: auto; }
+.question .answer-line { margin-bottom: 12px; max-width: 32em; }
+.question .technical-note { border-left: 3px solid var(--accent); padding-left: 12px; }

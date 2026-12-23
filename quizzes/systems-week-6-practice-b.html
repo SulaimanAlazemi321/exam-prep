@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 6 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-6-practice-b" aria-labelledby="systems-week-6-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-6-practice-b-title" tabindex="-1">Quiz 6 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 6 · Virtualisation · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which component gives each guest OS the illusion of having its own machine?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q1"><span>The guest filesystem</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q1"><span>The dynamic loader</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q1" data-correct><span>The Virtual Machine Monitor</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q1"><span>The guest process scheduler</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The VMM presents virtual hardware and retains control of the physical resources.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A developer uses virtual machines to test OS updates. Which are potential benefits?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q2"><span>Eliminating all software faults</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q2" data-correct><span>Running an experimental kernel separately from the host</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q2" data-correct><span>Restoring a previous VM snapshot</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q2"><span>Removing the need for physical storage</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q2" data-correct><span>Testing several system configurations</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Independent machine state supports repeatable tests and rollback.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which observations are consistent with the classical virtualisation requirements?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q3" data-correct><span>Timing can differ from a physical machine</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q3"><span>A guest can overwrite another guest&#x27;s private memory</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q3" data-correct><span>The VMM mediates changes to protected resources</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q3" data-correct><span>A guest arithmetic instruction executes natively</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q3"><span>Every instruction requires software emulation</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Equivalence permits timing differences while efficiency and resource control restrict execution.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each requirement with its description.</p>
+          <ol type="A"><li>Guest software sees substantially the expected behaviour</li><li>Most instructions run without monitor intervention</li><li>The monitor retains authority over hardware</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q4-1">Equivalence</label><select id="systems-week-6-practice-b-q4-1" name="systems-week-6-practice-b-q4-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-practice-b-q4-2">Resource control</label><select id="systems-week-6-practice-b-q4-2" name="systems-week-6-practice-b-q4-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          <li><label for="systems-week-6-practice-b-q4-3">Efficiency</label><select id="systems-week-6-practice-b-q4-3" name="systems-week-6-practice-b-q4-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–C, 3–B</p>
+          <p><strong>Feedback.</strong> A useful VMM combines compatible behaviour, isolation and direct execution.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each concept by the layer at which it is normally implemented.</p>
+          <ol type="A"><li>OS-level</li><li>System-level</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q5-1">Guest firmware</label><select id="systems-week-6-practice-b-q5-1" name="systems-week-6-practice-b-q5-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q5-2">Container memory limit enforced by cgroups</label><select id="systems-week-6-practice-b-q5-2" name="systems-week-6-practice-b-q5-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q5-3">Virtual motherboard</label><select id="systems-week-6-practice-b-q5-3" name="systems-week-6-practice-b-q5-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q5-4">Virtual CPU presented to a guest</label><select id="systems-week-6-practice-b-q5-4" name="systems-week-6-practice-b-q5-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q5-5">Private PID namespace</label><select id="systems-week-6-practice-b-q5-5" name="systems-week-6-practice-b-q5-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–B, 4–B, 5–A</p>
+          <p><strong>Feedback.</strong> A virtual machine presents hardware. OS isolation changes a process&#x27;s view of kernel resources.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which case violates the standard sufficient condition for classical trap-and-emulate virtualisation?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q6" data-correct><span>A sensitive instruction that does not trap in user mode</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q6"><span>An instruction belonging to both the privileged and sensitive sets</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q6"><span>A sensitive instruction that traps in user mode</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q6"><span>An innocuous instruction that executes directly</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The sufficient condition puts all sensitive instructions inside the privileged set.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each operation with the term that best describes it.</p>
+          <ol type="A"><li>Control-sensitive operation</li><li>Innocuous operation</li><li>Trap</li><li>Behaviour-sensitive operation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q7-1">Changing the active translation configuration</label><select id="systems-week-6-practice-b-q7-1" name="systems-week-6-practice-b-q7-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q7-2">Reading a value that depends on the current privilege mode</label><select id="systems-week-6-practice-b-q7-2" name="systems-week-6-practice-b-q7-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q7-3">Ordinary addition independent of protected state</label><select id="systems-week-6-practice-b-q7-3" name="systems-week-6-practice-b-q7-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q7-4">Transferring control to the monitor for handling</label><select id="systems-week-6-practice-b-q7-4" name="systems-week-6-practice-b-q7-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–A, 2–D, 3–B, 4–C</p>
+          <p><strong>Feedback.</strong> Changing and observing protected state require different treatment from ordinary arithmetic.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about trap-and-emulate are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q8" data-correct><span>A guest can resume after emulation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q8"><span>The guest acquires permanent control of the physical CPU</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q8" data-correct><span>Ordinary instructions can run directly</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q8" data-correct><span>A trap gives the VMM an opportunity to update guest state</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q8"><span>Every instruction must cause a trap</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Only operations needing intervention must leave direct execution.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the purpose of a VM exit on Intel VT-x?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q9"><span>Permanently shut down the virtual machine</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q9" data-correct><span>Transfer control from guest execution to the VMM</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q9"><span>Return from a guest application to its own kernel in every case</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q9"><span>Remove the guest page tables</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> An exit lets root-mode software handle a configured event.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>A guest maps virtual page V to frame G and EPT maps G to frame H. Which statements are correct?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q10" data-correct><span>H is a host physical frame</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q10" data-correct><span>The VMM can change the second mapping</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q10"><span>Changing H always requires editing the guest&#x27;s page table</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q10" data-correct><span>G is a guest physical frame</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q10"><span>V is necessarily a host physical address</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> The second translation is controlled independently of the guest mapping.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each component to its role.</p>
+          <ol type="A"><li>Second stage of translation</li><li>First stage of virtual address translation</li><li>Control data for guest execution</li><li>Cache of recent translations</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q11-1">Guest page tables</label><select id="systems-week-6-practice-b-q11-1" name="systems-week-6-practice-b-q11-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q11-2">EPT</label><select id="systems-week-6-practice-b-q11-2" name="systems-week-6-practice-b-q11-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q11-3">TLB</label><select id="systems-week-6-practice-b-q11-3" name="systems-week-6-practice-b-q11-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q11-4">VMCS</label><select id="systems-week-6-practice-b-q11-4" name="systems-week-6-practice-b-q11-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–D, 4–C</p>
+          <p><strong>Feedback.</strong> Two mapping stages determine the host address and cached results can avoid further walks.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify the addresses according to the translation stage that produces them.</p>
+          <ol type="A"><li>EPT</li><li>Guest page tables</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q12-1">Guest physical address from a guest virtual address</label><select id="systems-week-6-practice-b-q12-1" name="systems-week-6-practice-b-q12-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q12-2">Machine frame backing a guest frame</label><select id="systems-week-6-practice-b-q12-2" name="systems-week-6-practice-b-q12-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q12-3">Frame number seen as physical by the guest OS</label><select id="systems-week-6-practice-b-q12-3" name="systems-week-6-practice-b-q12-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q12-4">Host physical address from a guest physical address</label><select id="systems-week-6-practice-b-q12-4" name="systems-week-6-practice-b-q12-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–A, 3–B, 4–A</p>
+          <p><strong>Feedback.</strong> Guest page tables provide the intermediate result and EPT resolves it to machine memory.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which I/O approach typically requires a guest driver designed for a virtual device such as Virtio?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q13"><span>CPU instruction emulation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q13" data-correct><span>Paravirtualisation</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q13"><span>Direct assignment of the original device</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q13"><span>Full emulation of an existing physical adapter</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> A virtualisation-aware driver exchanges requests through a specialised interface.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which are potential drawbacks of direct device assignment?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q14" data-correct><span>Live migration may become more difficult</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q14"><span>The guest is unable to use native drivers</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q14"><span>All device accesses must be emulated in software</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q14" data-correct><span>DMA needs appropriate isolation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q14" data-correct><span>The assigned device may be unavailable to other guests</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Direct access couples a VM to hardware and requires control over device memory transactions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about SR-IOV are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q15" data-correct><span>A physical device can expose multiple virtual functions</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q15"><span>It requires full software emulation of every I/O operation</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q15" data-correct><span>The device must support this feature</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q15" data-correct><span>Different virtual functions may be assigned to different guests</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q15"><span>It is implemented solely by a guest application</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> SR-IOV partitions a capable device into hardware-backed functions.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each observation with the I/O method.</p>
+          <ol type="A"><li>Direct assignment</li><li>SR-IOV</li><li>Full emulation</li><li>Paravirtualisation</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q16-1">An unmodified driver interacts with a software model</label><select id="systems-week-6-practice-b-q16-1" name="systems-week-6-practice-b-q16-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q16-2">A special driver submits requests through shared queues</label><select id="systems-week-6-practice-b-q16-2" name="systems-week-6-practice-b-q16-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q16-3">One guest directly controls the whole adapter</label><select id="systems-week-6-practice-b-q16-3" name="systems-week-6-practice-b-q16-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q16-4">Several guests each use a virtual function of the adapter</label><select id="systems-week-6-practice-b-q16-4" name="systems-week-6-practice-b-q16-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–D, 3–A, 4–B</p>
+          <p><strong>Feedback.</strong> The guest interface and the degree of hardware sharing distinguish these methods.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which Linux feature is typically used to limit the CPU or memory consumption of a group of container processes?</p>
+          <div class="choices">
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q17"><span>An emulated disk controller</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q17"><span>The VMCS</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q17" data-correct><span>Control groups</span></label>
+          <label class="choice"><input type="radio" name="systems-week-6-practice-b-q17"><span>A mount namespace alone</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> Cgroups account for and constrain resource use.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>Which statements about containers are true?</p>
+          <div class="choices">
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q18" data-correct><span>Several processes may run within one container</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q18"><span>Each container is a single statically linked application</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q18" data-correct><span>The host kernel services their system calls</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q18" data-correct><span>Namespaces can restrict their view of resources</span></label>
+          <label class="choice"><input type="checkbox" name="systems-week-6-practice-b-q18"><span>Each container necessarily boots its own kernel</span></label>
+          </div>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Feedback.</strong> OS-level virtualisation partitions a common kernel&#x27;s resources.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each term with the corresponding function.</p>
+          <ol type="A"><li>Manage virtual machines</li><li>Account for and limit resource usage</li><li>Restrict the visible set of kernel resources</li><li>Provide OS services as linked components</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q19-1">Namespace</label><select id="systems-week-6-practice-b-q19-1" name="systems-week-6-practice-b-q19-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q19-2">Control group</label><select id="systems-week-6-practice-b-q19-2" name="systems-week-6-practice-b-q19-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q19-3">Library OS</label><select id="systems-week-6-practice-b-q19-3" name="systems-week-6-practice-b-q19-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          <li><label for="systems-week-6-practice-b-q19-4">Hypervisor</label><select id="systems-week-6-practice-b-q19-4" name="systems-week-6-practice-b-q19-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–C, 2–B, 3–D, 4–A</p>
+          <p><strong>Feedback.</strong> Namespaces and cgroups operate within an OS while a hypervisor mediates virtual hardware.</p>
+          </div>
+          </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each feature according to whether it normally describes a Linux container or a micro-VM.</p>
+          <ol type="A"><li>Container</li><li>Micro-VM</li></ol>
+          <ol class="matching-prompts">
+          <li><label for="systems-week-6-practice-b-q20-1">Boots a separate stripped-down guest kernel</label><select id="systems-week-6-practice-b-q20-1" name="systems-week-6-practice-b-q20-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q20-2">Uses a minimal virtual hardware model</label><select id="systems-week-6-practice-b-q20-2" name="systems-week-6-practice-b-q20-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q20-3">Makes system calls directly to the host kernel</label><select id="systems-week-6-practice-b-q20-3" name="systems-week-6-practice-b-q20-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          <li><label for="systems-week-6-practice-b-q20-4">Uses host namespaces for its isolated OS view</label><select id="systems-week-6-practice-b-q20-4" name="systems-week-6-practice-b-q20-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden><p class="question-score"></p>
+          <p><strong>Correct answer.</strong> 1–B, 2–B, 3–A, 4–A</p>
+          <p><strong>Feedback.</strong> A micro-VM has its own guest kernel and a container relies on the host&#x27;s kernel.</p>
+          </div>
+          </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
