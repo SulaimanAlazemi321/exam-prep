@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 7 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-7-original" aria-labelledby="systems-week-7-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-7-original-title" tabindex="-1">Quiz 7 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 7 · Hardware Fundamentals · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>According to the von Neumann architecture&#x27;s described flaw, what is the fundamental reason it is considered insecure?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q1"><span>The control unit lacks the ability to execute instructions in a non-sequential order.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q1" data-correct><span>Memory segregation between program instructions and application data is non-existent.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q1"><span>The use of a single, shared bus for data and instructions creates a performance bottleneck.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q1"><span>The reliance on a Program Counter (PC) register creates a single point of failure for program execution.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The architecture&#x27;s &#x27;original sin&#x27; is storing both code and data in the same memory, which allows data to be executed as code and code to modify any data</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Before the invention of index registers, how did programmers on early computers iterate through a list of numbers?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q2"><span>By using a dedicated hardware loop counter that automatically incremented a memory address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q2"><span>By storing the entire list of numbers in the Accumulator and processing them sequentially.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q2"><span>By defining pointers in software which held memory addresses that could be incremented.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q2" data-correct><span>By executing a program that loaded, arithmetically modified, and overwrote its own instructions in memory</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The slow, multi-step sequent of self modifying code was the necessary workaround to the architecturally rigid design of early computers</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What was the crucial innovation of the Manchester B-Line Register that eliminated the need for self-modifying code to create a loop?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q3"><span>It stored a modified copy of the program&#x27;s instructions in a separate, high-speed cache memory</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q3"><span>It introduced the first general-purpose register, which could be used for either integer arithmetic or address storage</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q3"><span>It allowed the compiler to pre-calculate all memory addresses at compile-time, making runtime modification unnecessary</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q3" data-correct><span>It performed address calculations by adding an offset to a base address within the CPU, leaving the original instruction in memory untouched</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> This hardware-level instruction level capability provided a transparent calculation of the effective address was the key breakthrough making it unnecessary to modify code, while increasing the performance of code execution.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the context of C compilers and hardware, how is the pointer arithmetic operation `ptr++` on an integer pointer (e.g., `int*`) ultimately executed at the machine-code level?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q4"><span>As a special hardware instruction that understands data types and adds the size of an integer to the address</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q4"><span>As a system call to the operating system, which manages memory and calculates the new, scaled address</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q4"><span>As a microcoded operation that looks up the size of the &#x27;int&#x27; type from a table before performing the addition</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q4" data-correct><span>As a simple integer addition, where the compiler has replaced `ptr++` with an instruction like `ADD register, 4&#x27;</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Pointer arithmetic is a compile time abstraction. The compiler translates that instruction into a standard hardware level integer addition on the raw address.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What common, fundamental programming error connects the 2014 Heartbleed vulnerability and the 2024 CrowdStrike Falcon outage?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q5"><span>A race condition where the outcome depended on the non-deterministic sequence of operations</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q5"><span>A use-after-free error allowing access to reallocated memory</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q5" data-correct><span>A failure to properly validate user-supplied input, leading to a missing bounds check</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q5"><span>A type confusion error where an object was accessed with a pointer of the wrong type</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Both incidents were caused by a basic logic error in the software implementation that processed input data without verifying that is size or value was within expected limits.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of hardware security features is primarily designed to answer the question: &#x27;Has this pointer been illicitly modified since it was created?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q6"><span>Branch Target Identification (BTI)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q6"><span>CHERI Architecture Extensions</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q6" data-correct><span>Pointer Authentication (PAC)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q6"><span>Memory Tagging Extension (MTE)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> PAC&#x27;s core function is to cryptographically sign a pointer upon creation and verify that signature before use, this detecting any modifications</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What are the three essential inputs used by the hardware to calculate a Pointer Authentication Code (PAC)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q7"><span>The data at the pointer&#x27;s address, the pointer&#x27;s type, and a secret key</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q7"><span>The pointer, the size of the allocated buffer, and a timestamp</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q7"><span>The pointer, the Program Counter, and a random number</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q7" data-correct><span>The pointer, the stack pointer, and a secret key</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The PAC algorithm combines the original pointer value, a 64bit context (such as the stack pointer), and a secret key to generate the signature</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Jump-Oriented Programming (JOP) is an exploit technique that works by chaining together &#x27;gadgets&#x27;. How does ARM&#x27;s Branch Target Identification (BTI) mechanism prevent this?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q8" data-correct><span>By ensuring any indirect branch can only land on a specific `BTI` instruction at the start of a valid code block</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q8"><span>By using Pointer Authentication to validate the target address of every indirect branch before it is taken</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q8"><span>By randomising the location of gadgets in memory, making them impossible for an attacker to find reliably</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q8"><span>By encrypting all indirect branch instructions so they cannot be reused by an attacker</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> BTI marks legitimate targets for indirect branches, and the hardware raises a fault if a branch attempts to land (execute the next instruction) anywhere else, such as the middle of a subroutine or function.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a significant architectural limitation of the Memory Tagging Extension (MTE)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q9"><span>It cannot detect temporal safety violations like use-after-free, only spatial violations</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q9" data-correct><span>Its effectiveness is probabilistic due to the small number of available tags</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q9"><span>It requires a complete rewrite of C/C++ source code to use tagged pointer types</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q9"><span>It introduces a very high performance overhead, making it unsuitable for most applications</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> With only 4 bits used to store a tag, there are only 16 possible values, meaning there is a 1-in-16 change that memory access violation will go undetected simply by random luck (or a skilful attacker)</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A buffer overflow attack writes 6 bytes past the end of a 4-byte buffer. If the total 10 bytes written remain within the same 16-byte memory granule protected by MTE, what will be the outcome?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q10"><span>A fault will be raised, but only in Asynchronous Mode, after a delay</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q10"><span>A fault will be raised immediately because the access exceeded the logical buffer bounds</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q10" data-correct><span>The overflow will not be detected by MTE</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q10"><span>The detection will depend on whether the allocator assigned the same tag to the adjacent memory block</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> MTE&#x27;s protection is at a 16-byte granularity. As long as a overflow does not cross into a granule with a different memory tag, no tag mismatch will occur.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a key vulnerability of Pointer Authentication (PAC) that allows it to be bypassed even if an attacker cannot forge a PAC?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q11"><span>An attacker can trigger a timing side-channel attack to leak the secret key during the authentication process</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q11"><span>An attacker can cause an integer overflow in the context value (e.g., stack pointer) to make the PAC validation succeed incorrectly</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q11" data-correct><span>An attacker can replace a protected pointer with another validly signed pointer copied from a different memory location</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q11"><span>An attacker can brute-force the 128-bit secret key</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p class="technical-note"><strong>Technical clarification.</strong> Authentication also depends on the key and context used for verification.</p>
+            <p><strong>Feedback.</strong> PAC prevents modification but not substitution. An attacker can reuse an existing, legitimately signed pointer (a PAC gadget) to divert control flow</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is Branch Target Identification (BTI) insufficient on its own and requires a complementary technology like Pointer Authentication (PAC)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q12"><span>BTI has a significant performance overhead that PAC helps to mitigate</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q12"><span>BTI instructions are encoded as NOPs, so attackers can simply overwrite them to disable the protection</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q12" data-correct><span>BTI only protects against Jump-Oriented Programming (JOP) and offers no defence against Return-Oriented Programming (ROP)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q12"><span>BTI can be easily bypassed if Address Space Layout Randomization (ASLR) is not also enabled</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> BTI protects forward-edge control flow (indirect jumps/calls) but not backwards-edge flow (returns), which is what PAC is designed to protect</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The decision to represent a pointer as a simple integer was noted as being &#x27;backward compatible&#x27;. What does this likely imply about the transition from early to more advanced computer architectures?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q13"><span>It indicates that all computer architectures since 1949 have used identical instruction sets for memory access</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q13" data-correct><span>It suggests that code written before the invention of index registers, which treated instructions and addresses as numbers, could still run on new hardware</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q13"><span>It means that the C programming language was designed to be incompatible with the earliest computer architectures</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q13"><span>It implies that early programs using self-modifying code would not run on new hardware with index registers</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> By making a pointer just an integer, new hardware could still execute old code that performed arithmetic on instruction addresses, ensuing a smooth transition.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>It is claimed that when BTI and PAC are combined, they provide a 97% reduction in available gadgets. What can be inferred about the remaining 3% of risk?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q14" data-correct><span>A small number of usable gadgets may still exist due to architectural limitations, such as PAC pointer substitution or coarse BTI granularity</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q14"><span>The 3% represents the probability that the PAC cryptographic algorithm can be broken by an attacker</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q14"><span>The effectiveness is limited to 97% because the technologies can only be enabled on newly compiled code, leaving old libraries vulnerable</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q14"><span>The remaining risk is from non-memory-corruption bugs, which these technologies do not address</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Since the reduction is not 100%, it implies some gadgets can survive. The described limitation include reusing validly signed pointers, or redirecting to alternate valid BTI targets, together meaning that an attack surface still exists in the code.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In MTE&#x27;s Asynchronous Mode, a fault is detected but reported later. What is the primary trade-off of using this mode compared to Synchronous Mode?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q15"><span>It can detect a wider range of vulnerabilities but cannot terminate the offending process</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q15" data-correct><span>It achieves lower performance overhead at the cost of less precise fault reporting</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q15"><span>It consumes significantly less power but requires specialised support from the operating system</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q15"><span>It provides stronger security guarantees but is incompatible with older software</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mode is faster because the CPU doesn&#x27;t have to wait for the check before, but the delay between the illegal access and the fault reporting makes debugging harder (which instruction actually failed) and could give an attacker a window in which execute code. (potentially turn off the fault notification and continue)</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the primary role of the 1-bit validity tag associated with capabilities in CHERI&#x27;s tagged memory and registers?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q16"><span>To mark a memory region for garbage collection</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q16"><span>To signal that the pointer&#x27;s bounds have been checked</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q16" data-correct><span>The protect the integrity of a capability and therefore distinguish it from conventional data</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q16"><span>The indicate whether the capability has execute permissions</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The hardware uses this tag to ensure that a word in memory or a register is treated as a unforgeable capability, preventing integer operations from creating an otherwise valid pointer</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which CHERI principle ensures that a capability&#x27;s permissions and bounds cannot be expanded, only restricted, as it is derived from another capability?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q17"><span>Provenance validity</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q17"><span>Intentional Use</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q17" data-correct><span>Monotonicity</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q17"><span>Least Privilege</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Monotonicity allows a derived capability to retain or reduce authority. It cannot gain permissions or expand the parent bounds.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the CHERI compartmentalisation model, what is the specific function of a &#x27;sentry&#x27; capability?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q18"><span>To monitor memory accesses between two compartment for suspicious activity</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q18"><span>To revoke all capability within a compartment after a security violation</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q18"><span>To create a shared memory region that both the caller and callee compartments can access</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q18" data-correct><span>To provide a secure and sealed entry point for making a controller call into another compartment</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A sentry acts as a protected function pointer, enabling a secure context switch to a specific, trusted entry point in a different compartment without exposing its internal state.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How does CHERI adapt the standard CPU architecture to handle legacy code that uses integer-relative memory addressing?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q19"><span>It requires all integer based instructions to be recompiled into capability based instructions</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q19"><span>It automatically converts all integer pointers to full capabilities at runtime</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q19"><span>It generates a hardware exception (fault) for every integer based load or store instruction</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q19" data-correct><span>It uses a Default Data Capabilities ($DCC) to constrain the memory space these instructions can access</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p class="technical-note"><strong>Technical clarification.</strong> The original uses $DCC. Lecture 7 slide 39 gives the standard abbreviation $DDC for Default Data Capability.</p>
+            <p><strong>Feedback.</strong> The $DCC provides the bounds and permissions within which legacy integer-relative loads and stores are permitted to operate, containing their potential impact</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a CHERI-enabled system, which software component is typically responsible for refining the bounds and permissions of capabilities during execution?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-original-q20"><span>The compiler will precalculate all possible bounds before execution</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q20" data-correct><span>Code within the Software Trusted Computing Base (TCB) like the heap allocator and runtime linker</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q20"><span>The application code itself for every pointer it creates.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-original-q20"><span>The hardware when ever it sees a pointer being created</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The heap allocator knows allocation sizes and the runtime linker knows the objects being linked. These trusted components can derive appropriately bounded capabilities.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

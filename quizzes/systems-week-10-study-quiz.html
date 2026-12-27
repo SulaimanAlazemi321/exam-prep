@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 10 · Study quiz | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-10-study-quiz" aria-labelledby="systems-week-10-study-quiz-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-10-study-quiz-title" tabindex="-1">Quiz 10 <span class="quiz-tag">Study quiz</span></h2>
+      <p class="quiz-meta">Week 10 · System Integrity · 12 questions · 12 points</p>
+      <p>Written from the Lecture 10 slides. No original quiz was supplied for this week.</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why does a chain of trust normally start with a hardware Root of Trust (RoT) instead of a verification program stored alongside the operating system?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q1"><span>Only the operating system can read immutable memory.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q1"><span>A software verifier cannot compute a measurement of another program.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q1" data-correct><span>A verifier that can be replaced together with the software it checks cannot establish its own trustworthiness.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q1"><span>The hardware can determine whether a program contains any logic errors before executing it.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A mutable verifier needs a trustworthy predecessor. The design anchors the first verification in protected hardware.</p>
+            <small class="text-muted">Lecture 10, slides 2–3</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the primary security reason for placing the first instructions executed at power-on in Mask ROM?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q2"><span>To allow the operating system to update them independently of the bootloader</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q2" data-correct><span>To prevent software from rewriting the initial verification code</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q2"><span>To give each boot a different initial instruction sequence</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q2"><span>To keep a permanent log of every component loaded during boot</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Mask ROM encodes the initial code during fabrication. Ordinary software writes cannot change that starting point.</p>
+            <small class="text-muted">Lecture 10, slide 3</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following are capabilities of a hardware Root of Trust as described in the lecture? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q3" data-correct><span>Protecting long-term device identity information</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q3"><span>Scheduling user processes according to their priorities</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q3" data-correct><span>Providing an independent source of randomness for security operations</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q3"><span>Translating the virtual addresses of every application load</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q3" data-correct><span>Performing the first verification in the secure boot sequence</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The RoT supplies secure storage, trusted randomness and an initial verification step. Scheduling and application address translation belong elsewhere.</p>
+            <small class="text-muted">Lecture 10, slides 4–7</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An organisation requires a centrally managed service to protect high-value keys and perform signing operations for many servers simultaneously. Which component is designed for this use case?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q4"><span>An individual Platform Configuration Register (PCR)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q4"><span>A Memory Protection Unit (MPU)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q4"><span>A virtual TPM belonging to one guest VM</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q4" data-correct><span>A Hardware Security Module (HSM)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An HSM provides high-throughput key management and cryptographic services for multiple clients. A TPM usually serves one platform.</p>
+            <small class="text-muted">Lecture 10, slides 9–10</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which statements describe the chain of trust in the Secure Boot model presented in the lecture? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q5"><span>The first-stage bootloader verifies itself after it starts executing.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q5" data-correct><span>The Boot ROM checks the first-stage bootloader before transferring control.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q5" data-correct><span>A trusted bootloader verifies the next stage before allowing it to execute.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q5"><span>A signed kernel is guaranteed to be free of runtime memory errors.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q5"><span>Verification of the first bootloader automatically covers any image it loads later.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Trust extends one verified handover at a time. Each new image needs a check, and a correctly signed image may still contain bugs.</p>
+            <small class="text-muted">Lecture 10, slides 11–13</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A device accepts an old firmware image because its manufacturer’s signature is still valid. What additional mechanism would most directly prevent this rollback?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q6" data-correct><span>Enforce a minimum permitted firmware version recorded in eFuses.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q6"><span>Place the old firmware in a different area of flash memory.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q6"><span>Issue a new random challenge whenever the device starts.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q6"><span>Encrypt all communication between the CPU and external DRAM.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A signature establishes who authorised the image. A protected minimum version determines whether that authorised image is still acceptable.</p>
+            <small class="text-muted">Lecture 10, slides 13 and 25</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which statements about extending a Platform Configuration Register (PCR) are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q7"><span>The incoming measurement replaces all evidence of earlier measurements.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q7" data-correct><span>The previous PCR value forms part of the input to the next extension.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q7"><span>The final value is independent of the order of the measured components.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q7" data-correct><span>A different sequence of measurements is expected to produce a different final value.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q7" data-correct><span>An ordinary extension cannot selectively remove a previous measurement.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An extension combines the previous value with the new measurement in order. The resulting digest depends on the entire sequence accumulated so far.</p>
+            <small class="text-muted">Lecture 10, slide 14</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A remote verifier wants evidence of the software state of a particular platform. What role does the Attestation Identity Key (AIK) play in this process?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q8"><span>It selects which version of the operating system should run.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q8"><span>It replaces the initial boot measurements with the verifier’s expected values.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q8" data-correct><span>It signs evidence containing the requested platform measurements and challenge.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q8"><span>It provides the physical address of the Boot ROM.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The attestation signature binds the reported state to the challenge and to the attesting identity.</p>
+            <small class="text-muted">Lecture 10, slides 15–16</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What privacy problem can arise if a device always uses the same public attestation identity with unrelated online services?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q9"><span>The services can modify the device’s boot measurements remotely.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q9" data-correct><span>The services can recognise repeated appearances of the same device across sites.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q9"><span>The device can no longer distinguish one challenge from another.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q9"><span>The platform must reveal its private signing key with each response.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A persistent identity allows reports to be linked even when the user visits different services.</p>
+            <small class="text-muted">Lecture 10, slide 17</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What physical property enables an SRAM-based Physical Unclonable Function (PUF) to distinguish devices manufactured from the same design?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q10"><span>The logical addresses chosen by the operating system at boot</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q10"><span>The firmware version programmed into external flash</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q10"><span>The order in which the bootloader examines the memory cells</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q10" data-correct><span>Small manufacturing variations that bias individual cells toward particular power-on states</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The preferred start-up values form a device-specific pattern. Some readings can vary with temperature or voltage.</p>
+            <small class="text-muted">Lecture 10, slides 20–22</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following illustrate why platform integrity depends on the hardware supply chain? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q11" data-correct><span>A replacement chip may falsely report that verification succeeded.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q11" data-correct><span>An undocumented change can be introduced during chip fabrication.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q11"><span>Successful Secure Boot independently proves that the verification hardware is genuine.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q11" data-correct><span>A device can be intercepted after it leaves the factory and before it reaches its customer.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-study-quiz-q11"><span>A valid firmware signature proves the device has never been physically modified.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Boot checks assume genuine enforcement hardware. Fabrication changes, substitution and interdiction can affect that assumption or the delivered system.</p>
+            <small class="text-muted">Lecture 10, slides 18–20 and 25</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the intended response when a monitored physical mesh over the Root of Trust detects a break in continuity?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q12" data-correct><span>Trigger rapid zeroisation of sensitive keys held in private SRAM.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q12"><span>Grant the main processor read access to the protected storage.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q12"><span>Copy the protected keys to external flash for subsequent recovery.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-study-quiz-q12"><span>Wait for the next operating system boot to check the firmware signature.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mesh detects physical intrusion and triggers an immediate hardware response to remove secrets before they can be exposed.</p>
+            <small class="text-muted">Lecture 10, slide 31</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

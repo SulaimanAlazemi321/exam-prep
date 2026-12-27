@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 9 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-9-practice-b" aria-labelledby="systems-week-9-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-9-practice-b-title" tabindex="-1">Quiz 9 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 9 · Hardware System Protection · 10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A network adapter is to be assigned directly to a guest VM. Which hardware mechanism can ensure that the adapter’s DMA requests reach only the physical memory authorised for that guest?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q1"><span>A CPU-only page table belonging to the application using the network</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q1" data-correct><span>An IOMMU protection domain configured for the device</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q1"><span>A shadow stack for the guest’s interrupt handler</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q1"><span>A virtual processor identifier stored in the CPU’s TLB</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The device initiates independent transactions. An IOMMU domain gives it a restricted set of translations and permissions.</p>
+            <small class="text-muted">Lecture 9, slides 6–8</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which statements about IOMMU address translation are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-b-q2"><span>An IOTLB miss always means that an access is forbidden.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-b-q2" data-correct><span>A valid cached translation can avoid a page table walk.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-b-q2" data-correct><span>The OS can revoke a device’s access when a mapping is no longer needed.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-b-q2" data-correct><span>A request with no valid mapping can be blocked and reported as a fault.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-b-q2"><span>An IOMMU must use the page tables of whichever user process happens to be running.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The device has its own translation context. The IOTLB is a cache of translations, and the OS manages the underlying mappings and invalidations.</p>
+            <small class="text-muted">Lecture 9, slides 8–9</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A designer proposes replacing a programmable IOMMU with a fixed restriction on the number of address lines wired to a peripheral. What flexibility would be lost?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q3"><span>The ability of the device to issue transfers without a CPU copy</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q3"><span>The ability to impose any limit on the device’s physical address range</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q3"><span>The ability to read consecutive bytes of an accessible buffer</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q3" data-correct><span>The ability to grant and revoke mappings to different physical buffers at runtime</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Wiring limits define a fixed address window. They cannot express the changing per-buffer mappings of a programmable IOMMU.</p>
+            <small class="text-muted">Lecture 9, slides 9 and 13</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement correctly distinguishes the SMC instruction from the NS signal in classic ARM TrustZone?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q4"><span>SMC authenticates data in external DRAM, while NS identifies a process.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q4"><span>SMC selects a device page table, while NS records whether its translation is cached.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q4" data-correct><span>SMC requests a monitor-mediated transition, while NS identifies the security attribute of a bus transaction.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q4"><span>SMC is asserted for each Secure memory access, while NS is used only during a world switch.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> World switching is handled through an exception. System-wide memory and peripheral checks need a security attribute on transactions.</p>
+            <small class="text-muted">Lecture 9, slides 16–18</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A fingerprint service keeps raw biometric data in Secure memory and returns only a match result to the Normal World. Why must its Secure World driver still be carefully reviewed?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q5" data-correct><span>The driver has authority over the protected data and must enforce the intended service interface.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q5"><span>TrustZone grants all Normal World applications direct read access to Secure devices.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q5"><span>The NS bit verifies the meaning of every parameter passed to the service.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q5"><span>A successful world switch proves that the requesting application is trustworthy.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Hardware restricts access across the boundary. Trusted software remains responsible for what the service does with requests and what it discloses.</p>
+            <small class="text-muted">Lecture 9, slides 20–21</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A virtualisation product runs as an ordinary application above a conventional host OS. What consequence follows from this architectural choice?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q6"><span>The product is a Type 1 hypervisor with exclusive ownership of the physical machine.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q6" data-correct><span>The product is a Type 2 hypervisor that relies on services of the host OS.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q6"><span>The guest kernel must be recompiled as a library inside the host kernel.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q6"><span>The host OS cannot influence the security of any VM.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A hosted hypervisor depends on the host OS for facilities such as scheduling and device access.</p>
+            <small class="text-muted">Lecture 9, slides 25–26</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In VirtIO, why must the backend validate the requests it receives through a shared queue even when CPU memory isolation is working correctly?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q7"><span>The guest’s frontend driver has to execute at the host’s highest privilege level.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q7"><span>All guest memory is automatically executable by the backend.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q7" data-correct><span>The queue is an intentional communication path carrying descriptions supplied by an untrusted guest.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q7"><span>A shared queue forces the CPU to disable second-stage translation for the entire VM.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Isolation deliberately allows communication through the queue. The backend must validate requests before acting on them.</p>
+            <small class="text-muted">Lecture 9, slides 33–34</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Under ARM CCA, which component is specifically entrusted with creating and managing Realms while the host hypervisor is excluded from their trusted computing base?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q8"><span>The Normal World device driver</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q8"><span>The guest application’s page allocator</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q8"><span>The Memory Encryption Engine</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q8" data-correct><span>The Realm Management Monitor</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The RMM controls Realm lifecycle operations. The GPC separately checks access to physical memory.</p>
+            <small class="text-muted">Lecture 9, slide 39</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An SoC enforces Realm page ownership using a GPC. What additional protection is provided by an optional Memory Encryption Engine at the memory controller?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q9" data-correct><span>Confidentiality of data stored in external DRAM against physical observation</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q9"><span>Validation of a guest kernel’s software version at boot</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q9"><span>Identification of the correct I/O page table for each network adapter</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q9"><span>Enforcement of permissions on individual C array elements</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The GPC checks whether a transaction may proceed. The MEE protects the data as it leaves the processor for external memory.</p>
+            <small class="text-muted">Lecture 9, slides 42–43</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A Realm needs to exchange an I/O buffer with a device managed by an untrusted host. How does the model in the lecture limit what the host may access?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q10"><span>It gives the host permanent access to every physical page belonging to the Realm.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q10" data-correct><span>It arranges a controlled handover of the specific page through the RMM.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q10"><span>It temporarily makes the host part of the Realm’s trusted application code.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-b-q10"><span>It supplies the host with the key used to encrypt all Realm memory.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The lecture’s sharing model coordinates access to a selected page. Private Realm pages remain protected during the transfer.</p>
+            <small class="text-muted">Lecture 9, slide 44</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

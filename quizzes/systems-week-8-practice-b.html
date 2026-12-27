@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 8 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-8-practice-b" aria-labelledby="systems-week-8-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-8-practice-b-title" tabindex="-1">Quiz 8 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 8 · Hardware Memory Protection · 12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An x86 operating system runs its kernel in Ring 0 and its ordinary applications in Ring 3. Why are there no processes shown in Rings 1 and 2 in this example?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q1"><span>Those rings are used only while translating a virtual address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q1"><span>An x86 processor implements only its innermost and outermost rings.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q1" data-correct><span>The architecture provides intermediate privilege levels that mainstream operating systems rarely use.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q1"><span>The processor automatically merges the intermediate rings whenever paging is enabled.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The four-level architecture permits a simpler two-level operating system policy.</p>
+            <small class="text-muted">Lecture 8, slide 3</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A segment starts at linear address 8000. A permitted load uses an offset of 120 in this segment. Before any paging step, which linear address results?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q2" data-correct><span>8120</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q2"><span>8000</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q2"><span>120</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q2"><span>7880</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Having checked permissions and the offset against the segment limit, the CPU adds 120 to the base address of 8000.</p>
+            <small class="text-muted">Lecture 8, slide 6</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following facts can be represented by page table entry flags in the i386 example? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q3"><span>Whether a conditional branch into the page was predicted correctly</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q3" data-correct><span>Whether the page is present in memory</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q3" data-correct><span>Whether user-mode code may access the page</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q3"><span>Whether the data belongs to a live heap allocation</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q3" data-correct><span>Whether the page has been written to</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The present, user/supervisor and dirty bits describe different properties of a mapping. They do not track heap lifetimes or branch predictions.</p>
+            <small class="text-muted">Lecture 8, slides 13–14</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The operating system moves a virtual page to a different physical frame and updates the mapping and cached translations. Why can a program continue to use the same pointer?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q4"><span>The pointer contains both the old and new frame numbers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q4" data-correct><span>The MMU now translates the same virtual page number to the new frame.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q4"><span>The CPU edits all pointer values in the program’s heap.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q4"><span>The page offset determines the physical frame independently of the page tables.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Separating virtual naming from physical placement lets the OS move data while keeping virtual addresses stable.</p>
+            <small class="text-muted">Lecture 8, slides 10–13</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following must be considered when using a small number of MPU regions to isolate unprivileged tasks? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q5" data-correct><span>Whether privileged code installs the appropriate access rules when switching tasks</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q5"><span>Whether each task has a separate hierarchy of virtual page tables for the MPU</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q5" data-correct><span>Whether the available regions can describe the desired memory layout</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q5" data-correct><span>Whether a separate mechanism is required to restrict independent DMA devices</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q5"><span>Whether every protection check requires a page table walk</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The kernel controls a finite set of physical regions. The MPU checks CPU requests directly and has no translation hierarchy.</p>
+            <small class="text-muted">Lecture 8, slides 17–20</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An instruction is waiting for the result of an earlier load. A later arithmetic instruction is independent of both. How can an out-of-order processor reduce the resulting delay?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q6"><span>By committing every following instruction before the load completes</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q6"><span>By treating the missing value as zero in all dependent instructions</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q6"><span>By issuing only one instruction per clock cycle</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q6" data-correct><span>By scheduling ready independent work while the dependent instruction waits</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Dynamic scheduling can keep execution units busy without violating true data dependencies.</p>
+            <small class="text-muted">Lecture 8, slides 22–25</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which statements describe the performance mechanisms of a superscalar, out-of-order processor? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q7" data-correct><span>Multiple execution units may process independent instructions in parallel.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q7" data-correct><span>Register renaming can remove false dependencies caused by reusing a register name.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q7"><span>Register renaming supplies the result of an unfinished computation to its consumers.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q7"><span>Every branch must be resolved before the processor can fetch any predicted path.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q7"><span>The CPU must expose results to software in the order the execution units finish.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Parallel issue improves throughput and renaming separates unrelated uses of the same architectural name. True dependencies and architectural ordering still matter.</p>
+            <small class="text-muted">Lecture 8, slides 24–28</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why does removing most kernel mappings from user page tables fail to address every Spectre Variant 1 concern?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q8" data-correct><span>The incorrectly predicted conditional branch can occur within the victim’s own accessible address space.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q8"><span>Spectre Variant 1 requires a physical bit flip in the kernel page directory.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q8"><span>KPTI changes only the size of each user page.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q8"><span>Spectre Variant 1 arises from a mismatch between the normal and shadow stacks.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Kernel mappings are central to the Meltdown mitigation. Conditional speculation within a victim requires different precautions.</p>
+            <small class="text-muted">Lecture 8, slides 32–35</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A safety-critical processor uses two cores in lock-step. The comparator reports different results for the same instruction. What can the comparator establish from this observation alone?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q9"><span>The first core produced the correct result.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q9"><span>The instruction must have contained an invalid memory address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q9" data-correct><span>The two executions disagree, but the comparison alone cannot identify the correct result.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q9"><span>The disagreement must have been caused by malicious interference.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Redundancy enables detection. Two differing outputs give neither a majority nor enough evidence to identify the cause.</p>
+            <small class="text-muted">Lecture 8, slides 36–37</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What distinguishes the role of error-correcting memory from that of Target Row Refresh in the DRAM example?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q10"><span>ECC modifies page permissions, whereas TRR modifies segment descriptors.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q10" data-correct><span>ECC uses redundant information to correct supported error patterns, whereas TRR refreshes vulnerable rows to prevent disturbances.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q10"><span>ECC and TRR both compare the outputs of synchronised processors.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q10"><span>TRR corrects arbitrary multi-bit errors after a read, whereas ECC prevents row activation.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> ECC has a finite correction capacity. TRR acts on row activity before charge loss produces errors.</p>
+            <small class="text-muted">Lecture 8, slides 38–41</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which hardware features rely on the compiler marking legitimate destinations of indirect branches? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q11"><span>Intel Shadow Stack</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q11" data-correct><span>Intel Indirect Branch Tracking</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q11"><span>ARM Pointer Authentication applied to returns</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-b-q11" data-correct><span>ARM Branch Target Identification</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Intel IBT and ARM BTI rely on landing instructions at permitted destinations. The other two mechanisms address returns in this comparison.</p>
+            <small class="text-muted">Lecture 8, slides 47–49</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An operating system enables an Intel shadow stack for a compatible program. What event directly causes the return check to fail?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q12"><span>A CALL instruction targets a different executable page.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q12"><span>The program allocates a larger stack frame than on the previous call.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q12"><span>The callee changes a local variable before returning.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-b-q12" data-correct><span>The return address taken from the ordinary stack differs from its protected copy.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CALL records a protected return address. A mismatch at RET indicates that the ordinary return address cannot be trusted.</p>
+            <small class="text-muted">Lecture 8, slides 48–49</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

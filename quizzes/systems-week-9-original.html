@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 9 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-9-original" aria-labelledby="systems-week-9-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-9-original-title" tabindex="-1">Quiz 9 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 9 · Hardware System Protection · 10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>From a security perspective, what is the most fundamental danger posed by a peripheral device that uses Direct Memory Access (DMA)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q1"><span>It consumes excessive system bus bandwidth, leading to denial-of-service opportunities.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q1" data-correct><span>It can bypass the CPU&#x27;s privilege rings and memory protection mechanisms to access the entire physical address space.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q1"><span>It requires complex device drivers that are a common source of software bugs.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q1"><span>It generates frequent interrupts, which can be exploited for timing attacks against the CPU.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. A DMA-capable device has access to the entire physical address space and can read or write to any location, &quot;completely bypassing the CPU&#x27;s privilege rings and paging protections&quot;. This is considered a significant security vulnerability</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · Select all that apply · 1 point</p>
+          <p>What are the primary, interdependent functions of an Input/Output Memory Management Unit (IOMMU)?</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-9-original-q2"><span>Caching recent I/O transactions in an IOTLB.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-original-q2" data-correct><span>Translating I/O Virtual Addresses (IOVAs) into Physical Addresses (PAs).</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-original-q2" data-correct><span>Enforcing access control rules to provide memory protection for peripherals</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-original-q2"><span>Performing hardware-accelerated scatter-gather I/O operations.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-original-q2"><span>Mediating transitions between the Secure and Normal worlds</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The IOMMU translates device addresses and checks permissions. The IOTLB accelerates translation. Its cache is an implementation detail rather than a third primary function.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement best describes the role of the I/O Translation Lookaside Buffer (IOTLB) within an IOMMU?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q3"><span>It stores the OS-defined access control rules for all peripherals</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q3"><span>It is a software structure managed by the device driver to request memory mappings.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q3"><span>It initiates a high-latency page table walk for every DMA request.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q3" data-correct><span>It is a high-speed cache that stores recent IOVA-to-PA translations to minimise latency.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. The IOTLB is a &quot;high-speed cache of recent translations&quot;. An IOTLB hit allows the memory access to proceed with minimal latency, avoiding a page table walk.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the fundamental hardware mechanism that enforces the partitioning of the entire System-on-Chip (SoC) in the ARM TrustZone architecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q4"><span>A secure co-processor that validates every transaction</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q4" data-correct><span>The Secure Monitor Call (SMC) instruction</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q4"><span>A Non-Secure (NS) bit that propagates with every transaction on the system bus.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q4"><span>Separate physical memory controllers for Secure and Non-secure worlds</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p class="technical-note"><strong>Technical clarification.</strong> The PDF awards the point for SMC, so this Original follows that marking. Its own feedback and Lecture 9 slide 18 identify the NS bit as the hardware mechanism enforcing partitioning. SMC requests a world switch.</p>
+            <p><strong>Source feedback.</strong> Incorrect. The SMC instruction is the software mechanism used to request a transition between worlds; it does not enforce the partitioning of peripherals and memory across the entire SoC</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The &quot;Law of Leaky Abstractions&quot; suggests that all non-trivial abstractions, to some degree, leak details of their underlying implementation. How does this principle justify the need for hardware-enforced isolation like privilege rings and ARM TrustZone?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q5"><span>It states that simple abstractions are always more secure than complex ones, so hardware must be kept simple.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q5"><span>It proves that all software contains bugs, necessitating hardware backstops.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q5" data-correct><span>It suggests that abstractions can fail or be bypassed through side channels, so isolation is needed to contain the consequences of such a failure.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q5"><span>It mandates that all hardware details must be exposed to the operating system to prevent security assumption violations.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. These leaks can create unintended side channels that bypass the intended security rules. The core purpose of hardware-enforced isolation is to assume the abstract boundary will fail and to contain the consequences, thereby minimising the &quot;blast radius&quot; of a leaky abstraction</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the key architectural difference between a Type 1 (&quot;Bare-Metal&quot;) hypervisor and a Type 2 (&quot;Hosted&quot;) hypervisor?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q6"><span>Type 1 hypervisors can only run one guest OS, whereas Type 2 can run multiple.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q6" data-correct><span>Type 1 hypervisors run directly on the physical hardware, while Type 2 hypervisors run as an application on a host operating system.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q6"><span>Type 1 hypervisors use software emulation for virtualisation, whereas Type 2 use hardware extensions.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q6"><span>Type 1 hypervisors provide weaker isolation than Type 2 because they have a larger attack surface.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. A Type 1 hypervisor runs &quot;directly on the host&#x27;s physical hardware&quot;, while a Type 2 hypervisor &quot;runs as a standard user-space application on top of a conventional Host Operating System&quot;</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a virtualised system, what is the primary performance problem that a two-stage MMU is designed to solve?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q7"><span>The high cost of emulating peripheral devices in software.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q7"><span>The latency of flushing the TLB on every context switch between a VM and the hypervisor.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q7" data-correct><span>The frequent, high-latency VM Exits required when the hypervisor must perform the second stage of address translation (GPA to HPA) in software.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q7"><span>The inability of a guest OS to manage its own page tables.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. On a system without two-stage hardware support, an access to a Guest Physical Address (GPA) would cause a trap (VM Exit) to the hypervisor. The hypervisor would then have to perform a second translation in software. The hardware two-stage MMU eliminates the need for these slow, software-based shadow page tables and their associated traps</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Confidential Computing technologies like AMD SEV, Intel TDX, and ARM CCA are specifically designed to protect &quot;data in use&quot; from which primary threat?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q8"><span>A malicious application running within the same guest virtual machine</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q8"><span>Network-based attackers attempting to intercept data in transit.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q8" data-correct><span>A compromised or malicious cloud infrastructure, including the hypervisor and privileged administrators.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q8"><span>A guest OS that has been compromised by malware.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. Confidential Computing is designed to protect against threats from a privileged attacker with full control of the host platform. The threat model assumes the guest application is trusted, but the cloud infrastructure (hypervisor, host OS, administrators) is not</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How does the ARM Confidential Compute Architecture (CCA) extend the traditional two-state TrustZone security model?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q9"><span>It adds a third state, &quot;Hypervisor&quot;, which is more privileged than the Secure state.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q9"><span>It collapses the Secure and Non-secure states into a single, encrypted state.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q9" data-correct><span>It evolves the model into four states: Root, Realm, Secure, and Non-secure, with memory pages tagged accordingly.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q9"><span>It replaces the NS-bit with a more complex encryption key that travels on the bus.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. ARM CCA evolves the two-state (Secure/Non-secure) TrustZone model into a four-state model. Every physical memory page is tagged with one of four states: Root, Realm, Secure, or Non-secure</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>When a system implements both a Granularity Protection Check (GPC) and a Memory Encryption Engine (MEE), what is the correct operational sequence for a memory write originating from a Realm?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-original-q10"><span>The MEE encrypts the data, and the GPC then validates the encrypted data packet before allowing the write.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q10"><span>The GPC and MEE operate in parallel; the transaction proceeds only if both units approve it.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q10" data-correct><span>The GPC first validates that the Realm is permitted to write to the target memory address. If permitted, the transaction proceeds to the MEE which then encrypts the data.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-original-q10"><span>The transaction is sent to both units, and the first one to respond determines whether the access is granted or denied.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. The operational sequence is strictly defined: a memory transaction &quot;must first be validated by the GPC&quot;. If and only if the GPC permits the access, the transaction proceeds to the memory controller, where the MEE then performs its cryptographic operation (encryption)</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

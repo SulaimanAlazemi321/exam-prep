@@ -139,3 +139,69 @@ html:fullscreen { overflow: auto; background: var(--canvas); }
 .question .memory-layout { width: 100%; height: auto; }
 .question .answer-line { margin-bottom: 12px; max-width: 32em; }
 .question .technical-note { border-left: 3px solid var(--accent); padding-left: 12px; }
+
+.sort-toggle { margin-bottom: 10px; }
+.sort-hint { color: var(--muted); font-size: 14px; }
+.sort-targets { display: grid; gap: 8px; }
+.sort-targets.categories { grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+.sort-zone {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  background: var(--canvas);
+  border: 1px dashed #97aa9e;
+  border-radius: 8px;
+  min-width: 0;
+}
+.sort-zone.drag-over { background: var(--soft); outline: 2px solid var(--accent); }
+.sort-bank { margin-top: 12px; border-style: solid; }
+.sort-destination, .sort-card {
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  min-height: 40px;
+  padding: 8px;
+  border-radius: 6px;
+}
+.sort-destination { background: transparent; border: 0; font-weight: 650; flex-grow: 1; }
+.sort-destination:enabled:only-child::after { content: "Drop here"; display: block; color: var(--muted); font-weight: 400; }
+.sort-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.sort-card::before { content: "⠿"; color: var(--muted); font-size: 18px; }
+.sort-card:disabled, .sort-destination:disabled { cursor: default; }
+.sort-card:hover:enabled, .sort-destination:hover:enabled { background: var(--soft); }
+.sort-card[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.sort-card.placed-correct { background: #e8f4e9; border-color: #84ad8c; }
+.sort-card.placed-correct::before { content: "✓"; color: var(--accent); }
+.sort-card.placed-wrong { background: #fff4f3; border-color: #d58d86; }
+.sort-card.placed-wrong::before { content: "✕"; color: #8b241d; }
+@media (min-width: 768px) {
+  .sort-board.pairs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 10px;
+    align-items: start;
+  }
+  .sort-board.pairs .sort-hint { grid-column: 1 / -1; }
+  .sort-board.pairs .sort-bank { margin-top: 0; }
+}
+.sort-ghost {
+  position: fixed;
+  z-index: 10;
+  width: min(320px, 75vw);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  opacity: .9;
+  box-shadow: 0 4px 14px #1d2b2533;
+}

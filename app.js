@@ -317,6 +317,197 @@ function addQuestionCopyButton(question) {
   });
 }
 
+// Use the original selects as the answer state for both input modes and grading.
+function initializeSorting(question) {
+  const prompts = question.querySelector(".matching-prompts");
+  const options = question.querySelector('ol[type="A"]');
+  const controls = [...prompts.querySelectorAll("select")];
+  const labels = [...prompts.querySelectorAll("label")].map(label => label.textContent);
+  const answers = [...options.children].map(item => item.textContent);
+  // Categorisation has several prompts per category. Matches and positions are one-to-one.
+  const grouped = labels.length > answers.length;
+  const letters = answers.map((_, i) => String.fromCharCode(65 + i));
+  const numbered = labels.map((label, i) => (i + 1) + ". " + label);
+  const lettered = answers.map((answer, i) => letters[i] + ". " + answer);
+
+  function button(className, text) {
+    const element = document.createElement("button");
+    element.type = "button";
+    element.className = className;
+    element.textContent = text;
+    return element;
+  }
+
+  const toggle = button("btn btn-default btn-sm sort-toggle", "Use dropdowns");
+  const board = document.createElement("div");
+  board.className = grouped ? "sort-board" : "sort-board pairs";
+  const hint = document.createElement("p");
+  hint.className = "sort-hint";
+  hint.setAttribute("role", "status");
+  const targets = document.createElement("div");
+  targets.className = grouped ? "sort-targets categories" : "sort-targets";
+  board.append(hint, targets);
+  options.before(toggle, board);
+  options.hidden = prompts.hidden = true;
+
+  let selected;
+  function select(card) {
+    selected = card;
+    for (const item of cards) item.setAttribute("aria-pressed", String(item === card));
+    hint.textContent = card
+      ? "Choose a destination or select Possible answers to put the item back."
+      : "Drag an answer into a box, or select an answer and then a destination.";
+  }
+
+  function zone(title, index) {
+    const container = document.createElement("div");
+    container.className = "sort-zone";
+    const destination = button("sort-destination", title);
+    container.append(destination);
+    container.addEventListener("click", event => {
+      if (selected && !event.target.closest(".sort-card")) place(selected, index);
+    });
+    return container;
+  }
+
+  const zones = (grouped ? lettered : numbered).map(zone);
+  targets.append(...zones);
+  const bank = zone("Possible answers", -1);
+  bank.classList.add("sort-bank");
+  board.append(bank);
+
+  function place(card, index) {
+    if (controls[0].disabled) return;
+    const item = cards.indexOf(card);
+    if (grouped) {
+      controls[item].value = letters[index] ?? "";
+    } else {
+      // Moving onto an occupied position swaps the two answers.
+      const previous = controls.find(control => control.value === letters[item]);
+      if (previous) previous.value = controls[index]?.value ?? "";
+      if (index !== -1) controls[index].value = letters[item];
+    }
+    render();
+    card.focus({ preventScroll: true });
+  }
+
+  const cards = (grouped ? numbered : lettered).map(text => {
+    const card = button("sort-card", text);
+    card.addEventListener("click", () => select(selected === card ? null : card));
+    return card;
+  });
+  board.addEventListener("keydown", event => {
+    if (event.key === "Escape") select(null);
+  });
+
+  function render(reset = false) {
+    if (reset) {
+      // Reset events fire before the browser restores the original select values.
+      for (const control of controls) control.value = "";
+    }
+    const graded = controls[0].disabled;
+    select(null);
+    hint.hidden = graded;
+    for (const destination of board.querySelectorAll(".sort-destination")) destination.disabled = graded;
+    cards.forEach((card, i) => {
+      const index = grouped ? letters.indexOf(controls[i].value)
+        : controls.findIndex(control => control.value === letters[i]);
+      (zones[index] ?? bank).append(card);
+      card.disabled = graded;
+      const control = controls[grouped ? i : index];
+      const correct = control && control.value === control.dataset.answer;
+      card.classList.toggle("placed-correct", graded && Boolean(correct));
+      card.classList.toggle("placed-wrong", graded && !correct);
+    });
+  }
+
+  toggle.addEventListener("click", () => {
+    board.hidden = !board.hidden;
+    options.hidden = prompts.hidden = !board.hidden;
+    toggle.textContent = board.hidden ? "Use drag and drop" : "Use dropdowns";
+    render();
+  });
+  if (!grouped) {
+    for (const control of controls) {
+      control.addEventListener("change", () => {
+        for (const other of controls) {
+          if (other !== control && other.value === control.value) other.value = "";
+        }
+      });
+    }
+  }
+  render();
+  enableCardDragging(board, [bank, ...zones], place);
+  return render;
+}
+
+// Pointer capture keeps mouse, pen and touch drags inside the current question.
+function enableCardDragging(board, zones, place) {
+  let drag;
+  let suppressClick = false;
+  function destinationAt(x, y) {
+    const target = document.elementFromPoint(x, y)?.closest(".sort-zone");
+    return zones.includes(target) ? target : null;
+  }
+  function track() {
+    const { x, y, ghost } = drag;
+    ghost.style.left = x + "px";
+    ghost.style.top = y + "px";
+    const edge = 55;
+    if (y < edge || y > innerHeight - edge) window.scrollBy(0, y < edge ? -10 : 10);
+    const target = destinationAt(x, y);
+    if (drag.target !== target) {
+      drag.target?.classList.remove("drag-over");
+      target?.classList.add("drag-over");
+      drag.target = target;
+    }
+    drag.frame = requestAnimationFrame(track);
+  }
+  board.addEventListener("pointerdown", event => {
+    suppressClick = false;
+    const card = event.target.closest(".sort-card");
+    if (!card || card.disabled || drag || event.button !== 0 || !event.isPrimary) return;
+    card.setPointerCapture(event.pointerId);
+    drag = { card, id: event.pointerId, x: event.clientX, y: event.clientY };
+  });
+  board.addEventListener("pointermove", event => {
+    if (event.pointerId !== drag?.id) return;
+    if (!drag.ghost && Math.hypot(event.clientX - drag.x, event.clientY - drag.y) < 5) return;
+    drag.x = event.clientX;
+    drag.y = event.clientY;
+    if (!drag.ghost) {
+      drag.ghost = drag.card.cloneNode(true);
+      drag.ghost.classList.add("sort-ghost");
+      drag.ghost.setAttribute("aria-hidden", "true");
+      drag.ghost.tabIndex = -1;
+      document.body.append(drag.ghost);
+      track();
+    }
+  });
+  function finish(event) {
+    if (event.pointerId !== drag?.id) return;
+    const { card, ghost, frame, target } = drag;
+    drag = null;
+    if (!ghost) return;
+    suppressClick = true;
+    cancelAnimationFrame(frame);
+    ghost.remove();
+    target?.classList.remove("drag-over");
+    if (event.type === "pointerup") {
+      // The pointer can move again between the last animation frame and release.
+      const destination = destinationAt(event.clientX, event.clientY);
+      if (destination) place(card, zones.indexOf(destination) - 1);
+    }
+  }
+  board.addEventListener("pointerup", finish);
+  board.addEventListener("lostpointercapture", finish);
+  board.addEventListener("pointercancel", finish);
+  board.addEventListener("click", event => {
+    if (suppressClick && event.detail) event.stopPropagation();
+    suppressClick = false;
+  }, true);
+}
+
 function initializeQuiz(panel) {
   const fullscreenButton = panel.querySelector(".quiz-fullscreen");
   fullscreenButton.addEventListener("click", async () => {
@@ -341,7 +532,13 @@ function initializeQuiz(panel) {
 
   const form = panel.querySelector("form");
   const questions = [...form.querySelectorAll(".question")];
-  for (const question of questions) addQuestionCopyButton(question);
+  const sortingBoards = [];
+  for (const question of questions) {
+    addQuestionCopyButton(question);
+    if (panel.dataset.quiz.startsWith("systems-") && question.querySelector(".matching-prompts")) {
+      sortingBoards.push(initializeSorting(question));
+    }
+  }
   const result = form.querySelector(".quiz-result");
   const submitButton = form.querySelector("[type=submit]");
   const resetButton = form.querySelector("[type=reset]");
@@ -350,6 +547,7 @@ function initializeQuiz(panel) {
     event.preventDefault();
     if (submitButton.disabled) return;
     const score = questions.reduce((sum, question) => sum + scoreQuestion(question), 0);
+    for (const render of sortingBoards) render();
     result.textContent = `Score ${points.format(score)} / ${questions.length}`;
     result.hidden = false;
     submitButton.disabled = true;
@@ -359,6 +557,7 @@ function initializeQuiz(panel) {
 
   form.addEventListener("reset", () => {
     for (const control of form.querySelectorAll("input, select")) control.disabled = false;
+    for (const render of sortingBoards) render(true);
     for (const question of questions) question.classList.remove("incorrect-question");
     for (const choice of form.querySelectorAll(".choice")) {
       choice.classList.remove("correct-choice");

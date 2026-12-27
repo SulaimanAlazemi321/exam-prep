@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 8 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-8-practice-a" aria-labelledby="systems-week-8-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-8-practice-a-title" tabindex="-1">Quiz 8 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">Week 8 · Hardware Memory Protection · 12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A time-sharing operating system changes from one application to another on a single CPU. Why is saving and restoring the registers alone insufficient for isolation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q1"><span>The applications would be forced to use the same instruction set.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q1" data-correct><span>An application could still access another application’s memory if the hardware imposed no access restrictions.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q1"><span>The timer could no longer interrupt a user-mode process.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q1"><span>The operating system would have to place every application in Ring 0.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Saving registers preserves execution state. Hardware access checks are needed to protect memory while an application runs.</p>
+            <small class="text-muted">Lecture 8, slides 2–3</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In a segmented memory system, a logical address contains a selector and an offset. How is the segment’s base address obtained?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q2"><span>The selector is multiplied by the page size to give the physical base.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q2"><span>The offset indexes the TLB to retrieve a page frame.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q2"><span>The CPU uses the current privilege ring as the segment base.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q2" data-correct><span>The selector identifies an entry in a descriptor table containing the base.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The descriptor supplies the segment’s base, limit and attributes. The offset specifies a position within that segment.</p>
+            <small class="text-muted">Lecture 8, slides 4–6</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following can be obtained from a segment descriptor in the model described in the lecture? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q3" data-correct><span>The linear address at which the segment begins</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q3"><span>The physical frame number of each page in the segment</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q3" data-correct><span>The limit used to check the segment offset</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q3"><span>The identity of the next process scheduled to run</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q3" data-correct><span>The segment type and access attributes</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A descriptor describes a segment’s location, extent and permitted use. The scheduler and paging structures serve different purposes.</p>
+            <small class="text-muted">Lecture 8, slide 6</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A system has enough free memory in total for a new segment, but no individual free block is large enough. What best explains this situation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q4" data-correct><span>External fragmentation caused by allocating and freeing variable-sized segments</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q4"><span>An increase in the number of privilege rings</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q4"><span>A stale translation remaining in the TLB after a context switch</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q4"><span>An incorrect read/write permission on the new segment</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Scattered holes cannot satisfy a request for one contiguous segment even when their sizes add up to more than the request.</p>
+            <small class="text-muted">Lecture 8, slide 7</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Two processes both refer to virtual address 0x3000. Which statements are consistent with the MMU model? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q5"><span>The two references must identify the same byte in physical memory.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q5" data-correct><span>The active page tables can translate the addresses to different physical frames.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q5"><span>A successful translation guarantees permission to execute instructions on the page.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q5" data-correct><span>The OS can deliberately map the same physical page into both processes.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q5"><span>Each process must occupy a single contiguous block of physical memory.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mapping and permissions come from the active translation context. The OS can arrange either isolation or deliberate sharing.</p>
+            <small class="text-muted">Lecture 8, slides 10–12</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The i386 paging example divides a linear address into a 10-bit directory index, a 10-bit table index and a 12-bit offset. What is the page size on a byte-addressed system?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q6"><span>1 KiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q6"><span>2 KiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q6" data-correct><span>4 KiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q6"><span>8 KiB</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A 12-bit offset selects one of 4096 bytes in the page. The index fields select the page.</p>
+            <small class="text-muted">Lecture 8, slide 13</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A designer chooses an MPU for a small real-time controller. Which properties of a region-based MPU help justify the decision? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q7" data-correct><span>There is no translation table walk on an access.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q7" data-correct><span>Privileged software can configure the regions through registers.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q7"><span>Each task receives an independently translated virtual address space.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q7"><span>The MPU automatically checks every peripheral’s DMA requests.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q7" data-correct><span>The hardware can compare a physical address with configured region boundaries.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Fixed region checks avoid variable translation costs. Conventional CPU-local protection covers CPU accesses and does not supply paging.</p>
+            <small class="text-muted">Lecture 8, slides 15–18</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An RTOS marks a code region readable and executable but denies writes. A task tries to store a byte to that region. What is the expected outcome with the MPU enabled?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q8"><span>The MPU translates the store to a writable alias.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q8"><span>The task gains write access because it can execute from the region.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q8"><span>The write is accepted provided the byte is within the region’s bounds.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q8" data-correct><span>The permission check rejects the store and raises a protection fault.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A region match identifies the applicable policy. The requested operation must also be allowed by that policy.</p>
+            <small class="text-muted">Lecture 8, slides 17–19</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A processor discards all register results produced along a mispredicted path. Why does this alone fail to guarantee that the path left no observable effects?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q9"><span>Every speculative instruction must first be committed in program order.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q9" data-correct><span>A speculative memory access may have changed which cache lines are present.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q9"><span>A mispredicted branch permanently changes the process’s page permissions.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q9"><span>Discarding register results necessarily writes them to main memory.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Architectural rollback can leave microarchitectural state such as cache contents changed.</p>
+            <small class="text-muted">Lecture 8, slides 25–29</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How does Kernel Page Table Isolation (KPTI) change the environment in which a user-mode program executes?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q10" data-correct><span>It removes most kernel mappings from the page tables active in user mode.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q10"><span>It keeps every kernel mapping and only changes the dirty bits.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q10"><span>It disables all conditional branch prediction when the kernel runs.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q10"><span>It stores a second copy of each kernel return address.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> KPTI separates the user and kernel translation contexts so most kernel addresses have no translation in the user context.</p>
+            <small class="text-muted">Lecture 8, slide 32</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which mechanisms specifically protect the backward edge of control flow in the comparison presented in the lecture? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q11" data-correct><span>Intel Shadow Stack</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q11"><span>ARM Branch Target Identification</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q11" data-correct><span>ARM Pointer Authentication used on saved return addresses</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-practice-a-q11"><span>Intel Indirect Branch Tracking</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A protected copy or an authentication check can validate a return. BTI and IBT constrain indirect branch destinations.</p>
+            <small class="text-muted">Lecture 8, slides 47–49</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why does Target Row Refresh (TRR) monitor row activations rather than simply increasing the refresh rate of the entire DRAM array?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q12"><span>To identify which virtual pages belong to the kernel</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q12"><span>To distinguish executable memory from writable memory</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q12" data-correct><span>To refresh rows at risk of disturbance while avoiding the cost of more frequent refresh everywhere</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-practice-a-q12"><span>To correct the result of a faulty CPU instruction by replaying it</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> TRR identifies unusually active rows so vulnerable neighbours can receive extra refreshes selectively.</p>
+            <small class="text-muted">Lecture 8, slide 41</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

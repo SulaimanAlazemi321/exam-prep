@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 7 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-7-practice-b" aria-labelledby="systems-week-7-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-7-practice-b-title" tabindex="-1">Quiz 7 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 7 · Hardware Fundamentals · 20 questions · 20 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which stage of the fetch-decode-execute cycle establishes whether a fetched instruction specifies an arithmetic operation or a memory access?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q1"><span>Fetch, by comparing the address with the size of the current allocation</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q1" data-correct><span>Decode, by interpreting the operation and identifying the operands</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q1"><span>Writeback, by examining the type of the result</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q1"><span>Execution, by first performing both operations and retaining one result</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The Control Unit interprets the instruction during decode and then directs the appropriate units to perform it.</p>
+            <small class="text-muted">Lecture 7, slides 3–4</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two early machines execute a loop over successive memory words. One updates a B-Line Register, while the other has only fixed address fields in its load instructions. Which work does the B-Line remove from the loop?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q2"><span>Reading each successive data word from memory</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q2"><span>Maintaining any state describing the current iteration</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q2"><span>Fetching the load instruction on the next iteration</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q2" data-correct><span>Loading, modifying and writing back the stored load instruction to change its operand address</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An index changes the effective address while leaving the instruction in memory intact.</p>
+            <small class="text-muted">Lecture 7, slides 5–6</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why might a routine that changes its own instructions run more slowly on a pipelined processor than its author originally expected?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q3" data-correct><span>The processor may have to discard work based on instructions already fetched.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q3"><span>Index registers can no longer contain offsets while a pipeline is active.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q3"><span>Pipelining makes unconditional jumps execute a fixed number of times.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q3"><span>The pipeline moves every modified instruction into a separate process.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A processor may already be working on a previous version of the instruction. Discarding that work removes some of the benefit of pipelining.</p>
+            <small class="text-muted">Lecture 7, slide 8</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A char pointer and a pointer to a four-byte int each advance by two elements within their respective arrays. How do the byte displacements compare on the conventional hardware model?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q4"><span>Both advance by two bytes because the pointers have the same representation.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q4"><span>Both advance by sixteen bytes because the machine uses 64-bit pointers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q4" data-correct><span>The char pointer advances by two bytes and the int pointer by eight bytes.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q4"><span>The char pointer advances by one byte and the int pointer by four bytes.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The compiler multiplies the element count by the element size. The size of the pointer itself does not supply the scale.</p>
+            <small class="text-muted">Lecture 7, slides 9–10</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A program retains a pointer after the end of an object’s lifetime. Why might a conventional CPU still regard the address as usable?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q5" data-correct><span>The address is still mapped and the integer pointer carries no record of the object’s lifetime.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q5"><span>Every allocation is assigned a new virtual page when it expires.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q5"><span>The CPU preserves the type of the old object in a dedicated index register.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q5"><span>A pointer automatically changes to NULL when its allocation is released.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A valid mapping establishes page accessibility. It does not establish that the original object is still live.</p>
+            <small class="text-muted">Lecture 7, slides 11–12</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The Heartbleed and CrowdStrike examples had very different visible consequences. Which conclusion is best supported by the comparison in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q6"><span>A buffer over-read can affect confidentiality only.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q6"><span>A program that reads outside its input always raises an immediate hardware exception.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q6" data-correct><span>The same class of missing validation can result in disclosure in one system and loss of availability in another.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q6"><span>A failure affecting availability must involve an out-of-bounds write.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An invalid read may return adjacent data or cause a fault. The impact depends on the surrounding memory and execution context.</p>
+            <small class="text-muted">Lecture 7, slides 17–23</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following is an ISA-level change, as opposed to a different implementation of an existing ISA?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q7"><span>Increasing the number of execution units</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q7" data-correct><span>Defining instructions for signing and authenticating pointer values</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q7"><span>Changing the number of entries in a branch predictor</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q7"><span>Increasing the size of the first-level data cache</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> New operations that compiled code can explicitly request change the software-visible instruction set.</p>
+            <small class="text-muted">Lecture 7, slide 26</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A function uses the stack pointer as the context when signing its return address. What must the compiler arrange for the corresponding authentication operation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q8"><span>The stack pointer must contain the address of the function’s first instruction.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q8"><span>The context must be replaced by the size of the return address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q8"><span>The stack pointer must be different for every authentication of the same signed value.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q8" data-correct><span>The same context value used for signing must be available at authentication.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The context is an input to both operations. Compilers need to account for any change to the stack pointer made by the function.</p>
+            <small class="text-muted">Lecture 7, slide 28</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A program compiled with BTI landing instructions also runs on an older ARM processor that lacks BTI support. Why can the older processor still execute this code?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q9"><span>The loader emulates every indirect branch using a system call.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q9"><span>The processor authenticates the landing instruction as a return address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q9" data-correct><span>The instructions use encodings treated as no-operations on older hardware.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q9"><span>The program obtains BTI enforcement from the memory allocator instead.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The backward-compatible encoding lets legacy hardware continue execution without supplying the newer protection.</p>
+            <small class="text-muted">Lecture 7, slide 29</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A security review distinguishes the transfer made by a call through a function pointer from the later return to the caller. How are these two transfers classified?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q10" data-correct><span>An indirect forward edge followed by a backward edge</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q10"><span>Two backward edges because both involve a saved address</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q10"><span>A backward edge followed by a direct forward edge</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q10"><span>Two direct forward edges because both destinations contain executable code</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The call selects a callee indirectly. The return follows the saved continuation back to the caller.</p>
+            <small class="text-muted">Lecture 7, slides 28–29</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A 32-byte MTE allocation begins at byte offset 8 within a 16-byte granule. How many granules does this byte range intersect, irrespective of the allocator’s normal alignment policy?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q11"><span>Two</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q11" data-correct><span>Three</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q11"><span>Four</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q11"><span>Eight</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The range occupies the last eight bytes of the first granule, all sixteen of the next and eight of the third.</p>
+            <small class="text-muted">Lecture 7, slide 31</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Under the lecture’s simplified MTE model, a released granule is assigned an independently uniform four-bit tag. What is the probability that the new tag differs from the old one?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q12"><span>\(\frac{1}{16}\)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q12"><span>\(\frac{1}{4}\)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q12"><span>\(\frac{3}{4}\)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q12" data-correct><span>\(\frac{15}{16}\)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are sixteen equally likely values. Exactly one is the previous value, leaving fifteen different values.</p>
+            <small class="text-muted">Lecture 7, slide 33</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two valid pointers refer to different offsets within one tagged granule. What information would MTE alone lack when checking which bytes belong to a particular small object?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q13"><span>The memory tag for the granule</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q13"><span>The numerical address supplied by the instruction</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q13" data-correct><span>The object’s exact byte-level lower and upper bounds</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q13"><span>The pointer tag used for the comparison</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> MTE compares tags for the granule as a whole. The tag does not encode the start and end of a smaller object.</p>
+            <small class="text-muted">Lecture 7, slides 31–33</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An application changes from asynchronous to synchronous MTE fault reporting without changing its allocations. Which property stays the same?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q14"><span>The delay allowed before the fault is delivered</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q14" data-correct><span>The comparison of a pointer tag against the memory tag of the addressed granule</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q14"><span>The precision with which a fault can be associated with an instruction</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q14"><span>The requirement to defer all fault reporting until a later exception</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mode governs when the error is reported. The underlying comparison uses the same tags.</p>
+            <small class="text-muted">Lecture 7, slides 31–33</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A byte sequence has the same address, bounds and permission bits as a valid CHERI capability but its validity tag is clear. How will hardware treat it when used for a capability-relative load?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q15" data-correct><span>It lacks the authority required for the load.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q15"><span>It is accepted provided the address is inside the recorded bounds.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q15"><span>It becomes valid when loaded into any general-purpose register.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q15"><span>It is accepted for loads but rejected for stores.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The validity tag records legitimate capability derivation. Matching the visible data bits alone is insufficient.</p>
+            <small class="text-muted">Lecture 7, slides 37–40</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which CHERI property is most directly concerned with whether a pointer was obtained from an existing valid pointer through a permitted sequence of transformations?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q16"><span>Spatial locality</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q16"><span>Least privilege</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q16"><span>Address alignment</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q16" data-correct><span>Provenance validity</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Provenance concerns the origin and derivation of the capability. Monotonicity separately limits how authority can change during derivation.</p>
+            <small class="text-muted">Lecture 7, slide 38</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A legacy routine uses an integer register as the base of a data load on a CHERI system. Which capability supplies the implicit bounds and permissions in the model shown in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q17"><span>The program-counter capability</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q17"><span>A sentry belonging to the caller</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q17" data-correct><span>The default data capability (DDC)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q17"><span>The capability associated with the most recent heap allocation</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The DDC constrains legacy integer-relative data accesses, whereas the PCC governs code execution.</p>
+            <small class="text-muted">Lecture 7, slides 38–39</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is the heap allocator in a good position to refine the bounds of a capability returned by malloc?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q18" data-correct><span>It knows the extent of the object it has just allocated.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q18"><span>It can grant permissions that exceed its own heap authority.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q18"><span>It determines the sizes of all objects when the application is compiled.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q18"><span>It disables capability checking for the duration of the allocation.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The allocator knows the runtime allocation size and can derive narrower authority from its own heap capability.</p>
+            <small class="text-muted">Lecture 7, slides 40–41</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A caller holds only a sealed sentry for a library function in another CHERI compartment. What operation is the caller intended to perform with this capability?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q19"><span>Read the library’s private stack before the call</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q19" data-correct><span>Invoke the designated entry point under the compartment transition rules</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q19"><span>Change the target address to another instruction in the library</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q19"><span>Use the sentry as an ordinary data pointer to inspect the callee’s state</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The sentry makes a particular entry point callable without conferring general data access or authority to alter the entry point.</p>
+            <small class="text-muted">Lecture 7, slides 45–46</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A program places its parser in a separate CHERI compartment and shares only an input buffer with it. What is the main security benefit if the parser contains a programming error?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q20"><span>All inputs accepted by the parser must now satisfy the file format.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q20"><span>The parser no longer needs to validate the contents of the shared buffer.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q20"><span>The processor will repair any corrupted state before the parser returns.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-7-practice-b-q20" data-correct><span>The parser’s reachable capabilities limit which other objects can be affected.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Compartmentalisation limits the impact of faults by limiting authority. It does not establish that the code within a compartment is correct.</p>
+            <small class="text-muted">Lecture 7, slides 47 and 54</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

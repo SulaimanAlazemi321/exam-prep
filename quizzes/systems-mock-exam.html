@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock exam · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-mock-exam" aria-labelledby="systems-mock-exam-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/exam">← All exams</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-mock-exam-title" tabindex="-1">Mock exam <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">COMP60261 · 2 hours · 30 questions · 30 points</p>
+      <p>Answer all questions. Closed book. No calculators or notes. Rough paper is permitted.</p>
+      <p class="technical-note">Original questions from The University of Manchester, 2026. The PDF has no marked answers. This study key and feedback are based on the course material.</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A server program is compiled with both ASLR and a stack canary enabled. It contains a stack buffer over-read vulnerability that lets a remote attacker read arbitrary bytes beyond the end of a stack buffer, including the current function&#x27;s saved canary value and a stack-allocated pointer, before the function returns, without crashing the server. Which of the following statements about the security consequences are correct, according to the course? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q1" data-correct><span>Because a stack pointer is leaked, the attacker can compute the addresses of other variables and code within the same memory segment, since ASLR only randomises the base address of each segment rather than the position of each variable individually.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q1"><span>Leaking the canary and the pointer also automatically defeats the non-executable memory (NX/DEP) protection on the process.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q1" data-correct><span>The over-read vulnerability itself is a spatial memory safety violation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q1"><span>Because ASLR is enabled, the leaked stack pointer&#x27;s value changes with every subsequent request to the same running server, so the leaked information becomes useless after the first request.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q1" data-correct><span>Because the canary value is leaked, the attacker can now defeat the stack canary check for any subsequent stack-smashing attempt against this running server, since the same canary value is used to protect every function call.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The read crosses the buffer boundary. In the course model, offsets within a segment stay fixed and the running process reuses its canary. A disclosure can undermine both checks. It does not change page execute permissions or cause a fresh address layout per request.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>In the context of software compartmentalisation, the course describes three trust models: sandboxing, safeboxing, and mutual distrust. Classify each of the following scenario in the proper category.</p>
+          <ol type="A"><li>Sandbox</li><li>Safebox</li><li>Mutual Distrust</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q2-1">Running an application inside a trusted execution environment enclave that does not trust the host operating system, while the host operating system also does not fully trust the enclave&#x27;s requests.</label><select id="systems-mock-exam-q2-1" name="systems-mock-exam-q2-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-mock-exam-q2-2">Confining untrusted JavaScript code downloaded from a website within the web browser.</label><select id="systems-mock-exam-q2-2" name="systems-mock-exam-q2-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-mock-exam-q2-3">Isolating a security monitor from the application it is observing.</label><select id="systems-mock-exam-q2-3" name="systems-mock-exam-q2-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-mock-exam-q2-4">Isolating two virtual machines belonging to competing cloud tenants who do not trust each other, running on the same physical host.</label><select id="systems-mock-exam-q2-4" name="systems-mock-exam-q2-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-mock-exam-q2-5">Isolating the OS kernel from untrusted user-space applications.</label><select id="systems-mock-exam-q2-5" name="systems-mock-exam-q2-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-mock-exam-q2-6">Running a downloaded, untrusted executable inside a virtual machine in order to observe its behaviour.</label><select id="systems-mock-exam-q2-6" name="systems-mock-exam-q2-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–A, 3–B, 4–C, 5–B, 6–A</p>
+            <p><strong>Feedback.</strong> Look at which side needs protecting. The browser and VM host confine untrusted code. The monitor and kernel are the trusted components being protected. The enclave example and the two tenants require protection in both directions.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each exploitation technique or vulnerability to the mechanism by which it compromises a program, as described in the course.</p>
+          <ol type="A"><li>Stack smashing</li><li>A new memory allocation reuses memory that used to hold a freed object, allowing an attacker to overwrite data that a stale pointer will later access.</li><li>Chains together short, existing instruction sequences that each end in a `ret` instruction, allowing the attacker to perform arbitrary computation without injecting any new code.</li><li>A server trusts a client-supplied length field without checking it against the actual size of the data, causing a heap read overflow that leaks adjacent memory to the attacker.</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q3-1">Return-oriented programming (ROP)</label><select id="systems-mock-exam-q3-1" name="systems-mock-exam-q3-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q3-2">HeartBleed (CVE-2014-0160)</label><select id="systems-mock-exam-q3-2" name="systems-mock-exam-q3-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q3-3">Use-after-free exploitation</label><select id="systems-mock-exam-q3-3" name="systems-mock-exam-q3-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q3-4">Overwrites a function&#x27;s saved return address so that, when the function executes its `ret` instruction, the CPU jumps to an address chosen by the attacker.</label><select id="systems-mock-exam-q3-4" name="systems-mock-exam-q3-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–D, 3–B, 4–A</p>
+            <p><strong>Feedback.</strong> ROP reuses existing instruction sequences. Heartbleed is a length-check failure. A stale pointer outlives its allocation, whereas the last description refers to corruption of a saved return address.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each trusted execution environment (TEE) technology or mechanism to the characteristic that describes it, as covered in the course.</p>
+          <ol type="A"><li>Intel Software Guard Extensions (SGX)</li><li>Remote attestation</li><li>AMD Secure Encrypted Virtualisation (SEV)</li><li>ARM TrustZone</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q4-1">Lets a remote party verify, via a measurement of the loaded software, that a trusted execution environment is running on genuine hardware and executing the expected, untampered code.</label><select id="systems-mock-exam-q4-1" name="systems-mock-exam-q4-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q4-2">Isolates trusted code and data within an encrypted user-space enclave, typically requiring the application to be adapted or run inside a library OS to minimise costly exits to the untrusted host OS.</label><select id="systems-mock-exam-q4-2" name="systems-mock-exam-q4-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q4-3">Separates CPU execution into a normal world and a secure world without using memory encryption, and is used to protect operations such as fingerprint verification on mobile devices.</label><select id="systems-mock-exam-q4-3" name="systems-mock-exam-q4-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q4-4">Places an entire, unmodified virtual machine&#x27;s memory inside an encrypted trusted execution environment, avoiding the need to port the application but resulting in a large trusted computing base that includes the guest OS.</label><select id="systems-mock-exam-q4-4" name="systems-mock-exam-q4-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–B, 2–A, 3–D, 4–C</p>
+            <p><strong>Feedback.</strong> Attestation supplies evidence to a verifier. SGX protects part of an application, TrustZone separates two worlds and SEV protects a whole VM, including its guest OS.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Categorise the following scenarios into the ones that relate to spatial memory safety violations, and the ones that relate to temporal memory safety violations.</p>
+          <ol type="A"><li>Spatial memory safety violations</li><li>Temporal memory safety violation</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q5-1">Reading one element beyond the last valid index of an array.</label><select id="systems-mock-exam-q5-1" name="systems-mock-exam-q5-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-mock-exam-q5-2">Reading a heap buffer&#x27;s contents before the buffer has been initialised.</label><select id="systems-mock-exam-q5-2" name="systems-mock-exam-q5-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-mock-exam-q5-3">Dereferencing a pointer after the memory it referenced has been freed.</label><select id="systems-mock-exam-q5-3" name="systems-mock-exam-q5-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-mock-exam-q5-4">Writing past the end of a 16-byte stack buffer.</label><select id="systems-mock-exam-q5-4" name="systems-mock-exam-q5-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-mock-exam-q5-5">Indexing an array with a negative index.</label><select id="systems-mock-exam-q5-5" name="systems-mock-exam-q5-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-mock-exam-q5-6">Freeing the same pointer twice.</label><select id="systems-mock-exam-q5-6" name="systems-mock-exam-q5-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–A, 2–B, 3–B, 4–A, 5–A, 6–B</p>
+            <p><strong>Feedback.</strong> Spatial violations cross object boundaries. The course groups use before initialisation, use after free and double free under temporal violations because they occur at the wrong stage of the object’s lifetime.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about the security of containers compared to virtual machines (VMs), as covered in the course, are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q6"><span>Studies cited in the course found that containers provide stronger performance isolation between tenants than traditional VMs.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q6"><span>Containers achieve isolation through hardware-assisted virtualisation of the CPU and memory, in the same way that traditional VMs do.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q6" data-correct><span>Containers rely on the host operating system&#x27;s full system call interface for isolation, which is much larger and more complex than the small set of traps a hypervisor must handle for a VM, making containers more prone to isolation-breaking bugs.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q6" data-correct><span>Running containers inside lightweight micro-VMs can improve isolation strength, but it reduces some of the lightweightness benefits that make containers attractive in the first place.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q6" data-correct><span>Unikernels aim to combine the lightweightness of containers with isolation closer to that of traditional VMs by running as a full virtual machine.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Containers share a large host kernel interface. Micro-VMs add a VM boundary and some overhead. A unikernel packages one application with its required OS services in a small VM.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about hardware-assisted CPU and memory virtualisation (VT-x and Extended Page Tables) covered in the course are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q7" data-correct><span>Without EPT, a software technique called shadow paging can be used instead, but it is notoriously slow because it must trap to the hypervisor on every guest page table update.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q7"><span>VT-x&#x27;s root mode and non-root mode correspond directly to supervisor mode (ring 0) and user mode (ring 3) respectively, so a guest operating system&#x27;s kernel must run in ring 3 while in non-root mode.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q7" data-correct><span>Because the TLB can cache the direct translation from guest-virtual to host-physical addresses, the full two-dimensional page table walk is only needed on a TLB miss.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q7" data-correct><span>Extended Page Tables (EPT) add a second level of address translation, mapping guest pseudo-physical addresses to host physical addresses, in addition to the guest&#x27;s own page tables.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q7"><span>The first generation of VT-x hardware was faster than the best contemporary software-only virtualisation techniques such as paravirtualisation.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Shadow paging needs hypervisor intervention to keep mappings consistent. EPT adds guest-physical to host-physical translation and the TLB can cache the combined result. VMX non-root operation still allows a guest kernel to use ring 0. Early VT-x incurred substantial transition costs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Suppose a CPU architecture has an instruction I that is behaviour-sensitive (its effect depends on whether the CPU is in user or supervisor mode) but is not a privileged instruction, meaning it does not trap when executed in user mode. According to the Popek and Goldberg theorem, what is the direct consequence for building a trap-and-emulate virtual machine monitor for this architecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q8"><span>The VMM&#x27;s safety requirement is violated, because the guest could use instruction I to permanently alter the real machine&#x27;s privileged state.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q8"><span>The VMM&#x27;s performance requirement is violated, because instruction I must be emulated on every single execution regardless of the guest&#x27;s mode.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q8" data-correct><span>The VMM&#x27;s equivalence requirement is violated, because the guest OS running unprivileged will silently receive the user-mode behaviour of instruction I instead of the supervisor-mode behaviour it expects, without the VMM ever finding out via a trap.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q8"><span>The architecture remains fully virtualisable, because the theorem only concerns control-sensitive instructions.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Equivalence requires the guest to see the behaviour it would see on real hardware. Without a trap, the VMM cannot supply the expected supervisor-mode result.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about compartmentalisation isolation mechanisms covered in the course are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q9" data-correct><span>Hardware isolation mechanisms are generally favoured in modern compartmentalisation systems because they tend to offer both strong isolation and good performance, largely independently of the programming language used.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q9" data-correct><span>Intel&#x27;s Memory Protection Keys (MPK) allow multiple compartments to coexist within a single address space, but they only support read/write, read-only, or no-access permissions, with no way to prevent execution of a memory region.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q9"><span>Message passing between compartments is generally slower than shared memory, but it is inherently immune to TOCTTOU attacks, because a given piece of exchanged data is never simultaneously accessible from more than one compartment.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q9" data-correct><span>Page-table-based process isolation and Intel MPK provide isolation at the same granularity, since both mechanisms rely on the same underlying hardware feature.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q9"><span>Intel MPK supports an effectively unlimited number of isolated protection domains within a single address space.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Hardware enforcement works across languages. In this key, granularity means the smallest protected memory unit. Both mechanisms work on pages, though MPK groups pages within one address space and limits the number of keys. MPK controls data access only. Copying a message prevents changes to that copy by the sender, but cannot rule out every race involving external state.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The Conffuzz study fuzzed compartment interfaces across a range of real-world applications and libraries to find Compartment Interface Vulnerabilities (CIVs). What did the study find regarding the relationship between the size of an API and the number of CIVs it contained?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q10"><span>Smaller APIs were always the safest option, because they exposed fewer functions to attack.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q10"><span>Larger APIs consistently contained proportionally more CIVs than smaller ones.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q10" data-correct><span>There was no clear correlation between API size and the number of CIVs: some large APIs were nearly free of CIVs, while some small APIs were fully vulnerable.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q10"><span>CIVs were found only in APIs exposing more than 100 functions.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The study found no clear relationship between API size and the number of interface vulnerabilities. The behaviour of the exposed operations matters.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about Linux kernel runtime defences covered in the course are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q11"><span>KASLR randomises the location of every kernel variable and function independently, so leaking a single pointer provides no useful information about the location of anything else.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q11" data-correct><span>SMAP (Supervisor Mode Access Prevention) must be temporarily disabled by the kernel when it legitimately needs to read from or write to user-space memory, for example inside copy_from_user.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q11" data-correct><span>SMEP (Supervisor Mode Execution Prevention) prevents the kernel from executing code located in user-space memory, mitigating ret2usr attacks.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q11" data-correct><span>A Time of Check to Time of Use (TOCTTOU) vulnerability affecting a system call parameter can be mitigated by copying the user-space data into kernel memory before validating and using it, rather than checking it directly in user-space memory.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q11"><span>The kernel uses a distinct, independently randomised stack canary value for every function call, so leaking one canary value does not compromise the protection of any other function.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> SMEP restricts instruction fetches and SMAP restricts data access. The kernel allows controlled user copies and can validate a private copy to avoid a check/use race. Layout randomisation and canaries do not supply independent randomness for every variable or call.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Consider the confused deputy problem described in the course, in which a compiler program (the &#x27;deputy&#x27;) runs with broader filesystem permissions than the user invoking it, and can be tricked by that user into overwriting a sensitive file that the user has no permission to access directly. Which of the following statements about this problem and its capability-based solution are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q12" data-correct><span>In a capability system, the compiler can be given the capability to write to the sensitive statistics file directly by the kernel, rather than receiving it through the normal chain of delegation from the user&#x27;s shell, so that none of the user&#x27;s own file arguments can be substituted for it.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q12"><span>Mandatory access control (MAC) solves the confused deputy problem, because only a trusted administrator can change the security labels involved.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q12" data-correct><span>The problem cannot be solved simply by making the compiler run with the invoking user&#x27;s own permissions, because the compiler genuinely needs access to a resource (such as a shared statistics file) that the user does not have permission to access directly.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q12" data-correct><span>A key property of capability systems is monotonicity: a principal can only delegate capabilities it already holds, and any copy it creates can only have permissions equal to or lower than the original.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q12"><span>Discretionary access control (DAC) solves the confused deputy problem, because file owners can grant and revoke permissions at will.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The compiler needs separate authority for its own statistics file. Delegating capabilities for the user’s files separately keeps these purposes distinct. Delegation may restrict authority. Changing who administers access labels alone does not resolve the confusion.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about Linux&#x27;s Completely Fair Scheduler (CFS) are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q13"><span>Linux uses a single, global runqueue shared by all CPU cores, which every core accesses directly with locking for each scheduling decision.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q13" data-correct><span>CFS is a preemptive scheduler: a running thread can be interrupted before it voluntarily yields, for example when another thread with a smaller vruntime becomes ready to run.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q13" data-correct><span>A thread&#x27;s vruntime is the amount of CPU time it has consumed divided by a weight derived from its nice value.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q13"><span>Round-robin scheduling and CFS are the same algorithm, since both allocate a fixed-length time quantum to every thread.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q13" data-correct><span>CFS organises runnable threads in a red-black tree ordered by vruntime, and selects the leftmost node (the smallest vruntime) to run next.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> In the classic CFS model, a per-CPU runqueue orders runnable tasks by weighted virtual runtime. A task with less virtual runtime can preempt the current one. The smallest value is at the left of the tree.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about inter-process communication (IPC) mechanisms covered in the course are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q14" data-correct><span>A signal sent to a process that has not installed a handler for it typically results in the process being terminated by the OS by default.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q14"><span>Pipes and sockets let processes exchange data without any involvement from the kernel, since data is copied directly between the address spaces of the communicating processes.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q14" data-correct><span>Shared memory allows processes to communicate with fewer system calls and fewer data copies than pipes or sockets, but it requires explicit synchronisation to avoid race conditions.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q14" data-correct><span>Pipes are unidirectional, whereas sockets are bidirectional.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q14"><span>A futex (‘fast user space mutex’) requires a system call every time a process takes or releases the lock, even when there is no contention for it.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Many signals terminate the process by default, though some stop it or are ignored. Ordinary Linux pipes carry data in one direction and connected sockets can carry it both ways. Shared mappings avoid repeated kernel copies but need synchronisation. An uncontended futex can stay in user space.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about the fork() system call and its implementation on Linux, as covered in the course, are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q15"><span>A process created with fork() starts with a completely empty address space, containing none of the parent&#x27;s code or data.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q15" data-correct><span>The parent&#x27;s and child&#x27;s address spaces are not fully duplicated at the moment fork() is called; physical pages are initially shared read-only and are only copied when either process writes to them.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q15" data-correct><span>Immediately after a successful fork(), the call returns 0 in the child process and the child&#x27;s process ID in the parent process.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q15" data-correct><span>fork() is implemented on Linux by having libc invoke the clone() system call.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q15"><span>After fork(), the parent and child continue to share the same physical memory pages for as long as both processes exist, even after either of them writes to a shared page.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Linux normally implements the libc fork wrapper using clone. The child receives zero and the parent receives the child PID. Copy-on-write defers copying private writable pages until a write occurs.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>On x86-64 CPUs, how many CPU privilege levels (protection rings) are actually used by mainstream operating systems such as Linux, and in which one does the kernel run?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q16"><span>Four rings; the kernel runs in ring 3.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q16" data-correct><span>Two rings; the kernel runs in ring 0.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q16"><span>Two rings; the kernel runs in ring 3.</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q16"><span>Four rings; the kernel runs in ring 0.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Mainstream x86-64 operating systems typically use ring 0 for kernel code and ring 3 for user code. The architecture defines two additional intermediate rings.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about detecting memory-safety bugs during development, as covered in the course, are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q17" data-correct><span>Static analysis tools can produce false positives because they lack access to the program&#x27;s actual runtime memory contents and input values.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q17" data-correct><span>AddressSanitizer (ASan) can detect errors such as stack-buffer-overflow and heap-use-after-free at runtime that would otherwise go unnoticed.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q17"><span>Fuzzing is a static analysis technique that inspects source code without ever executing the program.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q17"><span>Compiling with -Wall -Wextra -pedantic guarantees that all memory-safety bugs in a program will be reported at compile time.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q17" data-correct><span>Valgrind&#x27;s main remaining advantage over sanitizers is that it does not require the program to be recompiled, which makes it useful for analysing binaries without source code.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Static analysis approximates runtime behaviour. ASan instruments a build and checks executed paths, while Valgrind can analyse an existing binary. Fuzzing executes tests and warning flags provide no completeness guarantee.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about pointers and arrays in C, as covered in the course, are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q18"><span>Passing a large struct by value to a function is generally faster than passing a pointer to it, because the compiler always optimises away the copy.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q18" data-correct><span>For a pointer ptr and an integer i, the expression ptr[i] is equivalent to *(ptr + i).</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q18" data-correct><span>On a modern 64-bit x86 CPU, a pointer occupies 8 bytes in memory, regardless of the type of data it points to.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q18"><span>Dereferencing an uninitialised pointer in C is guaranteed to make the program crash immediately, so such bugs are always easy to detect.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q18" data-correct><span>When an array is passed as an argument to a function, it decays to a pointer to its first element.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Array indexing uses scaled pointer addition. In the usual x86-64 data model, object pointers occupy eight bytes. An array argument normally converts to a pointer to its first element. Undefined behaviour need not cause an immediate crash.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about the C standard library functions covered in the course are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q19" data-correct><span>Using calloc instead of malloc can help avoid leaking uninitialised memory contents to an untrusted party, because calloc zeroes the memory it allocates.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q19"><span>memcpy automatically checks that the number of bytes copied does not exceed the size of the source or destination buffer.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q19" data-correct><span>strcpy can overflow its destination buffer if the source string is longer than the buffer, because it performs no bounds checking.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q19"><span>strncpy always writes a null terminator into the destination buffer, even when the source string is at least as long as the specified length.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q19" data-correct><span>It is important to check that malloc&#x27;s return value is not NULL before using the allocated memory, because malloc can fail.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> calloc clears the allocated bytes. malloc may return NULL. The caller must ensure enough space for copies, including the string terminator. strncpy can leave the destination unterminated.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the CIA triad covered in the course, which security property is most directly provided by using a digital signature to protect a message?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q20" data-correct><span>Integrity</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q20"><span>Confidentiality</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q20"><span>Availability</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q20"><span>Identity</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A successful signature check against a trusted public key gives evidence that the signed message has not changed. The CIA property is integrity.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 21</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each ARM hardware pointer-protection mechanism (or extension) with the description of its primary function.</p>
+          <ol type="A"><li>Restricts indirect branches to land only on specially marked instructions, protecting the forward edge of control flow</li><li>Cryptographically signs a pointer, such as a return address, using a secret key and context so that illicit modification can be detected before use</li><li>Extends a pointer with unforgeable bounds, permissions, and provenance information that hardware checks on every use to enforce spatial memory safety</li><li>Compares a small tag stored in the upper bits of a pointer against a tag stored for the referenced memory granule to probabilistically detect spatial and temporal errors</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q21-1">Pointer Authentication (PAC)</label><select id="systems-mock-exam-q21-1" name="systems-mock-exam-q21-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q21-2">Branch Target Identification (BTI)</label><select id="systems-mock-exam-q21-2" name="systems-mock-exam-q21-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q21-3">Memory Tagging Extension (MTE)</label><select id="systems-mock-exam-q21-3" name="systems-mock-exam-q21-3" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-mock-exam-q21-4">CHERI capabilities</label><select id="systems-mock-exam-q21-4" name="systems-mock-exam-q21-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–B, 2–A, 3–D, 4–C</p>
+            <p><strong>Feedback.</strong> PAC checks pointer integrity, BTI restricts indirect branch destinations, MTE compares allocation and pointer tags and CHERI carries bounds and permissions with a capability.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 22</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the lecture on Hardware Fundamentals, pointers were described as being represented purely as simple integer values by the hardware. Why is this design considered the root cause of most modern memory-safety vulnerabilities?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q22"><span>Because early Instruction Set Architectures did not support addresses wider than 16 bits</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q22" data-correct><span>Because the CPU has no hardware-enforced way to know the bounds, type, or lifetime of the memory a pointer refers to</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q22"><span>Because compilers cannot perform pointer arithmetic without inserting runtime bounds checks</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q22"><span>Because integer pointers are always stored as signed values, causing arithmetic overflow on every dereference</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A raw address does not describe the object it belongs to or its lifetime. The CPU can translate it successfully even when the program has gone beyond the intended object.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 23</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about the Heartbleed vulnerability (CVE-2014-0160) are correct, according to the lecture? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q23"><span>The exploit left clear traces in standard system logs, making it straightforward to detect</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q23" data-correct><span>It is classified as a buffer over-read vulnerability</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q23" data-correct><span>It resulted from a missing bounds check on the attacker-supplied payload_length field in the TLS Heartbeat extension</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q23"><span>It was caused by a flaw in the design of the TLS Heartbeat protocol itself, rather than in its implementation</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q23" data-correct><span>It allowed an unauthenticated remote attacker to read sensitive data such as private keys and credentials directly from server memory</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Heartbleed was a buffer over-read in the implementation. A missing length check exposed process memory without authentication and ordinary logs did not reliably identify it.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 24</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which of the following correctly distinguishes the Meltdown attack from the Spectre Variant 1 (Bounds Check Bypass) attack?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-mock-exam-q24"><span>Meltdown requires the attacker to first train the branch predictor with valid inputs, whereas Spectre Variant 1 relies solely on a failure of Kernel Page Table Isolation</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q24"><span>Meltdown and Spectre Variant 1 both rely on the victim process explicitly disclosing a secret value through a system call</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q24" data-correct><span>Meltdown exploits a race between out-of-order execution and a delayed hardware privilege check to speculatively read protected kernel memory into the cache, whereas Spectre Variant 1 trains a victim&#x27;s own conditional branch predictor to speculatively bypass a bounds check inside the victim&#x27;s code</span></label>
+            <label class="choice"><input type="radio" name="systems-mock-exam-q24"><span>Meltdown targets indirect branches such as virtual function calls, whereas Spectre Variant 1 targets function return addresses on the stack</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Meltdown concerns a delayed privilege check on affected hardware. Spectre Variant 1 concerns speculative execution of the wrong path through a conditional bounds check in the victim.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 25</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A stack-based buffer overflow vulnerability exists in a program, but the operating system enforces W^X (Write XOR Execute) on all memory pages. Which of the following are valid defences, discussed in the lecture, against an attacker using Return-Oriented Programming (ROP) to exploit this vulnerability? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q25" data-correct><span>Address Space Layout Randomization (ASLR), so the attacker cannot reliably know the addresses of usable gadgets</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q25" data-correct><span>Hardware Control-Flow Integrity mechanisms, such as a shadow stack, that validate a return address before it is used</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q25"><span>W^X on its own is already sufficient to fully stop ROP, since it prevents the stack from being executable</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q25"><span>ARM&#x27;s Branch Target Identification (BTI) alone fully protects against ROP because it is a control-flow integrity mechanism</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q25" data-correct><span>Stack canaries, which are checked for corruption before a function returns, aborting execution if a linear overflow has occurred</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Randomisation reduces address predictability, a shadow stack checks returns and a canary can detect a linear overwrite. W^X still permits existing code to execute. BTI protects indirect jumps and calls.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 26</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about a hardware Root of Trust (RoT) and Secure Boot are correct? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q26"><span>Secure Boot guarantees that runtime software vulnerabilities, such as buffer overflows, cannot occur in the loaded operating system</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q26"><span>Secure Boot on its own guarantees that the physical Root of Trust chip itself has not been substituted with a counterfeit during manufacturing or shipping</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q26" data-correct><span>The RoT&#x27;s initial boot code is stored in immutable Mask ROM, making it electrically unalterable by any software process</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q26" data-correct><span>Platform Configuration Registers (PCRs) are extended using a one-way hash function, so a past measurement cannot be reversed or removed from the resulting value</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q26" data-correct><span>A firmware rollback attack, where a validly signed but outdated and vulnerable firmware image is installed, can be prevented by storing a minimum allowed version number in eFuses</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Mask ROM anchors the chain. PCR extension incorporates earlier measurements and an enforced version floor rejects signed but obsolete images. Boot verification assumes genuine hardware and does not ensure runtime correctness.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 27</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about physical and supply-chain threats to a hardware Root of Trust are correct? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q27" data-correct><span>A counterfeit Root of Trust chip substituted during supply-chain interdiction can still report a valid signature check result if the attacker controls the replacement chip&#x27;s behaviour</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q27"><span>Optical microscopy is described as a practical, reliable way to detect a small hardware Trojan hidden within a multi-billion-transistor chip design</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q27" data-correct><span>A Physical Unclonable Function (PUF) can potentially be compromised by training a machine-learning model to predict its responses to specific challenges</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q27"><span>Secure Boot alone is sufficient to prevent a rollback attack that installs an older, validly signed but vulnerable firmware image</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q27" data-correct><span>A dynamically keyed active physical mesh placed over sensitive silicon can trigger zeroisation of stored keys when a probing attempt breaks continuity in the mesh</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Trust in reports depends on the hardware producing them. A physical fingerprint can be difficult to reproduce yet have predictable responses. A monitored mesh can trigger key erasure. Signature verification alone does not enforce freshness.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 28</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about confidential computing technologies are correct? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q28" data-correct><span>ARM Confidential Compute Architecture (CCA) introduces a Realm Management Monitor (RMM) that removes the host hypervisor from a confidential guest VM&#x27;s trusted computing base</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q28"><span>Confidential computing is primarily concerned with protecting data at rest and data in transit, which were already well-solved problems before its introduction</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q28" data-correct><span>AMD Secure Encrypted Virtualization (SEV) encrypts the entire memory of a virtual machine using a key managed by an on-chip secure processor, so that the hypervisor cannot read the guest&#x27;s memory</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q28"><span>The Memory Encryption Engine (MEE) enforces access-control decisions about which security state may access a page, making the Granularity Protection Check (GPC) unnecessary</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q28" data-correct><span>Intel Software Guard Extensions (SGX) creates an isolated enclave within an application&#x27;s own address space, protecting specific sensitive code and data rather than an entire virtual machine</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> CCA delegates Realm management to the RMM. SEV encrypts guest memory and SGX narrows the protected unit to an enclave. These address data in use. Memory encryption and access control serve different purposes.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 29</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following statements about ARM TrustZone are correct? Select all that apply.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q29" data-correct><span>A transition from the Normal World to the Secure World is performed by executing a Secure Monitor Call (SMC) instruction, which is handled by software running at EL3</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q29"><span>Software running in the Normal World can read memory mapped to the Secure World as long as it knows the correct physical address</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q29" data-correct><span>A single Non-secure (NS) bit travels alongside every bus transaction to indicate whether it originated from the Normal World or the Secure World</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q29"><span>Exception Level 3 (EL3) can operate in either the Secure or Non-secure state, depending on the value of the SCR_EL3.NS bit</span></label>
+            <label class="choice"><input type="checkbox" name="systems-mock-exam-q29" data-correct><span>A vulnerability inside the Secure World&#x27;s own trusted operating system can still allow Normal World software to extract protected secrets, because TrustZone&#x27;s guarantee depends on the correctness of that trusted software</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> In classic TrustZone, EL3 stays Secure. An SMC invokes the monitor, while the NS signal identifies the security attribute of bus transactions. Secure services still need to handle requests correctly.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 30</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each hardware protection component with the description of its primary security function.</p>
+          <ol type="A"><li>Monitors DRAM row activation rates and issues extra refresh commands to adjacent rows to counteract Rowhammer-induced bit flips</li><li>Translates I/O Virtual Addresses generated by DMA-capable peripherals into physical addresses and restricts each device to only its explicitly authorised memory regions</li><li>Enforces read/write/execute permissions directly on physical addresses for a small number of regions, without address translation, giving deterministic access latency</li><li>Derives a unique, unclonable device identity or &quot;fingerprint&quot; from random physical variations introduced during silicon manufacturing</li><li>Validates every system bus transaction&#x27;s security state against a tag on the target physical page to enforce isolation between ARM CCA&#x27;s Root, Realm, Secure, and Non-secure states</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-mock-exam-q30-1">MPU / PMP (Memory Protection Unit / Physical Memory Protection)</label><select id="systems-mock-exam-q30-1" name="systems-mock-exam-q30-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-mock-exam-q30-2">IOMMU</label><select id="systems-mock-exam-q30-2" name="systems-mock-exam-q30-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-mock-exam-q30-3">Target Row Refresh (TRR)</label><select id="systems-mock-exam-q30-3" name="systems-mock-exam-q30-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-mock-exam-q30-4">Granularity Protection Check (GPC)</label><select id="systems-mock-exam-q30-4" name="systems-mock-exam-q30-4" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-mock-exam-q30-5">Physical Unclonable Function (PUF)</label><select id="systems-mock-exam-q30-5" name="systems-mock-exam-q30-5" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–B, 3–A, 4–E, 5–D</p>
+            <p><strong>Feedback.</strong> Physical CPU regions, device translations, DRAM refresh, CCA page access and silicon identity each require a different mechanism. TRR protects neighbouring rows and the GPC checks the security state of a transaction.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit exam</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

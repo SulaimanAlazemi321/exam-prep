@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 9 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-9-practice-a" aria-labelledby="systems-week-9-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-9-practice-a-title" tabindex="-1">Quiz 9 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">Week 9 · Hardware System Protection · 10 questions · 10 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A storage controller transfers a block into RAM while the CPU executes another process. What accounts for the performance benefit of Direct Memory Access (DMA) in this example?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q1"><span>The CPU no longer needs to initialise the transfer.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q1"><span>The controller stores the block permanently in the CPU’s registers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q1"><span>DMA converts the disk into an extension of the CPU’s instruction cache.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q1" data-correct><span>The controller moves the data without requiring the CPU to copy each word.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The CPU supplies transfer parameters and can perform other work during the transfer. The device can signal completion afterwards.</p>
+            <small class="text-muted">Lecture 9, slides 2–4</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which actions form part of the map-use-unmap protocol for a DMA transfer through an IOMMU? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-a-q2" data-correct><span>The driver requests a mapping for the buffer from the OS.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-a-q2"><span>The peripheral installs a mapping directly in the current user process’s CPU page table.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-a-q2" data-correct><span>The driver supplies the device with the returned I/O Virtual Address.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-a-q2"><span>The driver releases the buffer for reuse before the device has finished accessing it.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-9-practice-a-q2" data-correct><span>After completion, the driver asks the OS to revoke the mapping.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The mapping framework grants device access for the transfer. Completion must precede revocation and reuse of the buffer.</p>
+            <small class="text-muted">Lecture 9, slide 9</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A device initiates an authorised DMA read. The IOTLB contains no entry for its IOVA, but the IOMMU page tables do. What happens next?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q3"><span>The IOMMU reports a protection violation as soon as it detects the miss.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q3" data-correct><span>The IOMMU walks the page tables, caches the translation and allows the read.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q3"><span>The CPU repeats the operation as a user-mode load.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q3"><span>The device uses the IOVA as an untranslated physical address.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An IOTLB miss means that the translation is absent from the cache. The page tables can still supply a valid mapping.</p>
+            <small class="text-muted">Lecture 9, slide 8</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A peripheral on a byte-addressed SoC is connected only to address lines A0 through A23. The higher address bits are fixed at zero. What is the size of its directly addressable region?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q4"><span>8 MiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q4"><span>24 MiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q4" data-correct><span>16 MiB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q4"><span>256 MiB</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> There are 24 variable bits, so the peripheral can select \(2^{24}\) bytes, or 16 MiB.</p>
+            <small class="text-muted">Lecture 9, slide 13</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A Normal World kernel knows the physical address of a Secure fingerprint buffer. Why is this knowledge insufficient to read it in a correctly configured TrustZone system?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q5" data-correct><span>The transaction carries a Non-secure attribute which the memory controller checks against the region’s policy.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q5"><span>The buffer’s address is automatically changed after each fingerprint scan.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q5"><span>An SMC instruction is appended to every ordinary load by the compiler.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q5"><span>The kernel’s page table entries automatically decrypt all Secure traffic.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> TrustZone propagates the security attribute across the interconnect. Knowing an address does not grant authority to access a Secure region.</p>
+            <small class="text-muted">Lecture 9, slides 15–18</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A Normal World driver requests a service using an SMC instruction. Which software is responsible for saving the current context and arranging entry to the other world?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q6"><span>The ordinary application running at EL0</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q6"><span>The IOMMU driver handling DMA mappings</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q6"><span>The Normal World process scheduler at EL1</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q6" data-correct><span>The Secure Monitor running at EL3</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> SMC causes an exception to EL3. The monitor manages the switch and restores the appropriate target context.</p>
+            <small class="text-muted">Lecture 9, slide 16</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A guest application uses a virtual address which its guest OS maps to a Guest Physical Address (GPA). What does the second stage of translation do?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q7"><span>Translate a device IOVA into a guest virtual address</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q7"><span>Find the offset within a guest segment descriptor</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q7" data-correct><span>Map the GPA to a Host Physical Address under hypervisor control</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q7"><span>Convert the host physical address into a guest process identifier</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The guest controls the first mapping. The hypervisor controls which host frames back the guest’s physical address space.</p>
+            <small class="text-muted">Lecture 9, slide 28</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why can a TLB tagged with virtual processor identifiers retain entries belonging to different VMs across a switch?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q8" data-correct><span>The identifier distinguishes otherwise identical virtual addresses belonging to different contexts.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q8"><span>It makes all VMs use the same translation tables.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q8"><span>It ensures that all guest memory is encrypted under one common key.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q8"><span>It disables second-stage translation for entries belonging to inactive guests.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A lookup includes the relevant context tag. This allows valid entries to coexist without a full flush on every VM switch.</p>
+            <small class="text-muted">Lecture 9, slide 29</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A tenant wants to protect an entire guest OS and its applications from inspection by the host while keeping the guest software largely unchanged. Which technology most directly matches this requirement?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q9"><span>Intel SGX with a single application enclave</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q9" data-correct><span>AMD Secure Encrypted Virtualisation (SEV)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q9"><span>An ordinary hosted hypervisor with disk encryption</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q9"><span>A device-specific IOMMU domain</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> SEV protects the VM’s private memory using a key managed on the processor. An SGX enclave protects a smaller portion of an application.</p>
+            <small class="text-muted">Lecture 9, slides 35–36</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Before sending confidential input to a new Realm, a tenant wants evidence that its intended initial image was loaded. What should the tenant examine?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q10"><span>The hit rate of the host’s IOTLB</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q10"><span>The host’s list of assigned virtual processor identifiers</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q10"><span>The amount of physical memory allocated to the Realm</span></label>
+            <label class="choice"><input type="radio" name="systems-week-9-practice-a-q10" data-correct><span>A verified attestation token containing the measurement of the initial image</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The verifier checks the signed evidence against an expected measurement before entrusting data to the Realm.</p>
+            <small class="text-muted">Lecture 9, slides 39–41</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

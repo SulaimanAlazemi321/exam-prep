@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 10 · Practice A | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-10-practice-a" aria-labelledby="systems-week-10-practice-a-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-10-practice-a-title" tabindex="-1">Quiz 10 <span class="quiz-tag">Practice A</span></h2>
+      <p class="quiz-meta">Week 10 · System Integrity · 12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An SoC integrates its Root of Trust on the same die as the main application processor. What allows the two components to have different trust levels?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q1" data-correct><span>A physically partitioned block with restricted interfaces separates the RoT from ordinary software.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q1"><span>Both components execute the same writable firmware image at startup.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q1"><span>The OS scheduler assigns the RoT the highest application priority.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q1"><span>The application processor can overwrite the RoT’s initial instructions only in kernel mode.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Physical separation and a restricted interface can be implemented within one chip. The main processor need not have unrestricted access to the trust anchor.</p>
+            <small class="text-muted">Lecture 10, slides 2–3</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why should a Root of Trust have its own trusted random number generator when the main operating system already offers a randomness service?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q2"><span>A hardware generator must produce the same sequence after every reset.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q2"><span>The operating system’s generator can only return values suitable for memory addresses.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q2" data-correct><span>Depending on an untrusted OS for unpredictable values would undermine the RoT’s independence.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q2"><span>Random values generated outside the CPU require no environmental testing.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The RoT needs an independently trustworthy source for operations such as key generation and fresh challenges.</p>
+            <small class="text-muted">Lecture 10, slide 7</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which implementations of a Trusted Platform Module (TPM) were described in the lecture? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q3" data-correct><span>A separate chip on the motherboard</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q3"><span>An ordinary user application with unrestricted access to the TPM’s secrets</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q3" data-correct><span>Firmware executing in a trusted execution environment</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q3" data-correct><span>A virtual TPM associated with a virtual machine</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q3"><span>A single PCR used as a substitute for all TPM commands</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The TPM interface can be provided by discrete hardware, firmware in a protected environment, or a virtual implementation. A PCR is just one part of a TPM.</p>
+            <small class="text-muted">Lecture 10, slide 9</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The immutable Boot ROM successfully validates the first-stage bootloader, but the next image fails its signature check. What should happen in the strict Secure Boot sequence described in the lecture?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q4"><span>The next image executes with reduced CPU priority.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q4" data-correct><span>The bootloader stops the handover to the unverified image.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q4"><span>The Boot ROM signs the image using the device’s attestation key.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q4"><span>The kernel starts and performs the missing verification after login.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The chain extends only after successful validation. An earlier successful check cannot authorise a different image.</p>
+            <small class="text-muted">Lecture 10, slides 11–12</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A device enforces a minimum firmware version of 8 in addition to checking the vendor signature. Which decisions follow from these two checks alone? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q5"><span>Accept correctly signed version 7 because it was once authorised.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q5" data-correct><span>Reject version 10 if its signature is invalid.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q5"><span>Accept unsigned version 11 because its version is higher than the minimum.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q5" data-correct><span>Allow correctly signed version 8.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q5" data-correct><span>Reject correctly signed version 6.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A permitted image must pass both checks. A version equal to the minimum meets the version requirement.</p>
+            <small class="text-muted">Lecture 10, slides 13 and 25</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Two identical machines start from the same PCR value. One measures component X followed by Y, while the other measures Y followed by X. Why are their final PCR values expected to differ?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q6"><span>A PCR stores only the size of the last component.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q6"><span>Measuring the first component disables all later measurements.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q6"><span>A PCR sorts the component names before extending its value.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q6" data-correct><span>Each extension uses the result of the preceding extension, making the sequence significant.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The second operation starts from a different intermediate value on each machine. The result records the ordered history.</p>
+            <small class="text-muted">Lecture 10, slide 14</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A verifier receives a signed attestation report. Which checks help establish that the report is both fresh and consistent with an approved boot state? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q7" data-correct><span>Check that the signed response contains the newly issued challenge.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q7"><span>Accept the response if it was generated for a different verifier last week.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q7" data-correct><span>Compare the authenticated measurements with the expected values.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q7"><span>Use the time taken to transmit the report as the only indication of freshness.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q7"><span>Assume a valid signature means that every reported configuration is approved.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The challenge binds the report to this exchange. The verifier’s comparison against reference measurements determines whether the reported state is acceptable.</p>
+            <small class="text-muted">Lecture 10, slides 7 and 15–16</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A service needs to verify that a platform belongs to an approved group without identifying which member contacted it. Which approach was suggested to reduce the privacy impact of attestation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q8"><span>Publishing a permanent device serial number with every report</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q8" data-correct><span>Using a group signature that proves membership without naming the member</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q8"><span>Replacing each measurement with a fixed public constant</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q8"><span>Asking every service to share its list of recognised device identities</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Group-based attestation can establish membership while reducing the use of persistent, linkable device identifiers.</p>
+            <small class="text-muted">Lecture 10, slide 17</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An SRAM PUF gives slightly different readings on the same board at different temperatures. What is the role of fuzzy extraction and error correction in this setting?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q9" data-correct><span>Recover a stable value from measurements containing a small number of variations.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q9"><span>Assign identical start-up patterns to every chip of the same model.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q9"><span>Force every SRAM cell to initialise to zero on each power cycle.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q9"><span>Discard the device-specific variation and use the firmware version as the identity.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The device has a characteristic pattern with some noisy bits. Reconstruction tolerates a limited amount of variation between readings.</p>
+            <small class="text-muted">Lecture 10, slides 21–22</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>How does an Arbiter PUF generate a response to a challenge?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q10"><span>By measuring the size of the installed bootloader</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q10"><span>By reading the contents of a PCR after each memory access</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q10" data-correct><span>By comparing arrival times along two paths configured by the challenge</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q10"><span>By testing which of two processors verifies a digital signature first</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Manufacturing variation affects propagation delays. An arbiter records which of the selected signal paths completes first.</p>
+            <small class="text-muted">Lecture 10, slide 23</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which design features can make physical observation of sensitive PCB connections more difficult or help detect intrusion? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q11" data-correct><span>Routing sensitive traces on inner layers of the board</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q11" data-correct><span>Covering critical connections with opaque epoxy</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q11"><span>Adding a privilege ring to the application processor</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q11"><span>Increasing the size of the operating system’s virtual address space</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-a-q11" data-correct><span>Monitoring a conductive mesh for changes in continuity</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Buried traces and encapsulation hinder access. A monitored mesh can detect interference. CPU privilege and translation rules govern logical accesses.</p>
+            <small class="text-muted">Lecture 10, slides 28–31</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Why is routine optical inspection alone considered insufficient to establish that a modern integrated circuit contains no hardware Trojan?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q12"><span>The Boot ROM automatically removes any undocumented circuitry before inspection.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q12"><span>All chips fabricated from the same design have identical physical characteristics.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q12"><span>A Trojan must always occupy a separate, visible package.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-a-q12" data-correct><span>A very small undocumented circuit may be difficult to distinguish within billions of transistors.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A tiny modification is hard to locate reliably at the scale of a modern design. Visual similarity alone supplies limited assurance.</p>
+            <small class="text-muted">Lecture 10, slides 19–20</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

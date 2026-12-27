@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 10 · Practice B | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-10-practice-b" aria-labelledby="systems-week-10-practice-b-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-10-practice-b-title" tabindex="-1">Quiz 10 <span class="quiz-tag">Practice B</span></h2>
+      <p class="quiz-meta">Week 10 · System Integrity · 12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A vendor proposes storing both the first verifier and the image it verifies in flash that the main OS can rewrite. Which assumption of the Secure Boot design is most directly affected?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q1"><span>All software components must have identical version numbers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q1"><span>The operating system must run before the first verifier.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q1"><span>All boot measurements must fit into a single register.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q1" data-correct><span>There must be a trusted starting point outside the control of the software under examination.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Allowing the same software to replace the checker and its input leaves the initial verification without an independent anchor.</p>
+            <small class="text-muted">Lecture 10, slides 3 and 11</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A laptop’s operating system needs the platform security component to perform an operation using a protected key. How is a TPM normally used for this purpose?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q2"><span>The OS maps the TPM’s private key storage into user memory.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q2" data-correct><span>The host sends a command and the TPM performs the operation and returns a response.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q2"><span>The host replaces the TPM firmware with the application making the request.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q2"><span>The TPM transfers its entire internal state to the host before processing each command.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The TPM exposes a command-response interface. Supported key operations can take place inside the component.</p>
+            <small class="text-muted">Lecture 10, slides 9–10</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which requirements apply to the protection of sensitive material inside a Root of Trust? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q3"><span>All long-term identity information must disappear during a normal power cycle.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q3" data-correct><span>Long-term secrets that must survive a normal shutdown need protected persistent storage.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q3" data-correct><span>Temporary keys held in private SRAM may need rapid erasure following tamper detection.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q3"><span>The main OS must supply all entropy used to create device keys.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q3" data-correct><span>Environmental conditions outside safe limits can trigger a protective response.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Different secrets have different lifetimes. Protected storage, independent randomness and hardware tamper responses support those requirements.</p>
+            <small class="text-muted">Lecture 10, slides 6–7 and 31</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement best distinguishes verifying an image during Secure Boot from extending a PCR with a measurement of that image?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q4" data-correct><span>Verification can prevent an unauthorised handover, whereas extension records evidence of the image in the measurement history.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q4"><span>PCR extension decides whether a vendor signature is valid, whereas verification merely records the boot order.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q4"><span>Both operations automatically prevent the use of every outdated image.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q4"><span>Both operations require a remote party to approve each instruction before execution.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Verification enforces a local decision. Recording a measurement supplies evidence that can be compared with an expected state later.</p>
+            <small class="text-muted">Lecture 10, slides 11–15</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A workstation has just completed Secure Boot successfully. Assuming its hardware anchor is genuine and its verification policy was enforced, which conclusions are justified? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q5" data-correct><span>The checked stages passed the configured authenticity and integrity checks.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q5"><span>The operating system will remain free from memory corruption throughout execution.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q5"><span>No component could have been substituted before delivery of the workstation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q5" data-correct><span>The checked kernel image was accepted by the preceding trusted stage.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q5"><span>Every signed component must be the latest version available from its vendor.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Boot establishes what was accepted at each verified handover. Runtime behaviour, hardware provenance and version freshness require additional safeguards.</p>
+            <small class="text-muted">Lecture 10, slides 13 and 18–19</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A boot component has already been measured into a PCR. The next component is measured into the same PCR. What does the register now represent?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q6"><span>The second component’s version number in clear text</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q6"><span>A list from which the first component’s bytes can be read directly</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q6" data-correct><span>A cumulative digest that incorporates the previous state and the new measurement</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q6"><span>The public key used to authorise the most recently loaded component</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Extension combines the existing digest and new evidence. A PCR contains a digest of the measurement history. The event log records the individual measurements.</p>
+            <small class="text-muted">Lecture 10, slide 14</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which examples illustrate the broader use of attestation beyond a static list of boot components? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q7" data-correct><span>Reporting the configuration of an IOMMU</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q7"><span>Automatically fixing a faulty device driver after a crash</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q7" data-correct><span>Providing evidence of the identity of a running confidential VM</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q7"><span>Preventing every change in power consumption during execution</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q7" data-correct><span>Providing authenticated evidence about a platform’s hardware manifest</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Attestation can cover runtime configuration, workloads and component provenance. The report supplies evidence for a verifier to evaluate.</p>
+            <small class="text-muted">Lecture 10, slide 15</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>The measurements of a machine remain unchanged over two consecutive verification sessions. Why should the verifier issue a new random challenge in the second session?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q8"><span>To cause the machine to load a different firmware image</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q8" data-correct><span>To distinguish a response generated for this session from a previously recorded response</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q8"><span>To change the physical identity of the processor</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q8"><span>To remove earlier measurements from the machine’s PCRs</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Fresh challenges make the signed response specific to the current exchange even when the measured state is unchanged.</p>
+            <small class="text-muted">Lecture 10, slides 7 and 16</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which statement correctly compares a memory-based PUF and an Arbiter PUF?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q9"><span>Both depend on the order in which the firmware measures the CPU registers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q9"><span>Both require the manufacturer to program the same secret response into every device.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q9"><span>A memory PUF measures signal path delays and an Arbiter PUF reads the SRAM start-up pattern.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q9" data-correct><span>A memory PUF uses preferred power-on states, while an Arbiter PUF uses differences in propagation delay.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The two designs observe different physical manifestations of manufacturing variability.</p>
+            <small class="text-muted">Lecture 10, slides 20–23</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A genuine board leaves the factory with current firmware. At delivery it contains an earlier, correctly signed release. Which description best fits this situation?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q10" data-correct><span>Supply-chain interdiction involving a firmware rollback</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q10"><span>A fabrication-time modification of the silicon design</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q10"><span>An ordinary variation in the power-on state of SRAM cells</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q10"><span>A failure of a PCR to distinguish the order of measurements</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The hardware can remain authentic while installed software changes during distribution. A version floor can reject an obsolete release.</p>
+            <small class="text-muted">Lecture 10, slides 18–19 and 25</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following distinguish active tamper response from passive physical hardening? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q11"><span>Opaque epoxy actively authenticates every signal crossing a trace.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q11" data-correct><span>A monitoring circuit can detect a broken mesh conductor.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q11" data-correct><span>A sensor can signal an abnormal operating voltage.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q11" data-correct><span>A tamper alarm can initiate hardware zeroisation of volatile secrets.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-10-practice-b-q11"><span>A buried trace automatically erases the data passing through it if exposed.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Active mechanisms sense a condition or respond to it. Encapsulation and buried routing provide physical obstacles without necessarily sensing interference.</p>
+            <small class="text-muted">Lecture 10, slides 28–31</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A system designer has isolated a security processor from the main CPU, but the two devices exchange sensitive data over exposed board traces. Why is further protection needed?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q12"><span>The main processor’s page tables must translate every electrical signal into a virtual address.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q12"><span>An isolated processor cannot implement a hardware Root of Trust.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q12" data-correct><span>The CPU’s access checks do not protect the physical connection between components from observation.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-10-practice-b-q12"><span>Secure Boot automatically disables all external communication unless the traces are covered.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Security boundaries must extend to the board and interconnect. A CPU privilege check covers a different part of the system.</p>
+            <small class="text-muted">Lecture 10, slides 27–30 and 48</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

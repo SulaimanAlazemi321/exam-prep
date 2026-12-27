@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz 8 · Original | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-week-8-original" aria-labelledby="systems-week-8-original-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-week-8-original-title" tabindex="-1">Quiz 8 <span class="quiz-tag">Original</span></h2>
+      <p class="quiz-meta">Week 8 · Hardware Memory Protection · 12 questions · 12 points</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What was the primary motivation for extending the Instruction Set Architecture (ISA) to support operating systems in the mid-1950s?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q1"><span>To increase the clock speed of the central processing unit (CPU)</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q1"><span>To allow for more complex mathematical calculations</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q1" data-correct><span>To isolate multiple process contexts and protect the operating system code</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q1"><span>To reduce the physical size of computer hardware</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. The historical context for ISA extensions in early operating systems was the need for protection. To support multiple processes (&quot;time-slicing&quot;), the hardware had to provide a mechanism to isolate these processes from each other and from the core operating system, preventing errant application code from corrupting the kernel.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>In the traditional x86 protection ring model, what is the intended purpose of Ring 0?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q2"><span>To run user applications with the lowest level of privilege</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q2"><span>To host device drivers and other intermediate system services.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q2" data-correct><span>To provide an execution environment for the operating system kernel with unrestricted hardware access.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q2"><span>A legacy feature that is no longer used in any modern operating systems</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. In the x86 privilege model, Ring 0 is the innermost and most privileged level. It is reserved for the operating system kernel, granting it direct and unrestricted access to all hardware resources</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following are key data structures introduced for segment translation in early ring-supporting processors like the Intel 80286? (Select all that apply)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q3" data-correct><span>Selectors</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q3" data-correct><span>Descriptors</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q3"><span>Translation Lookaside Buffers (TLBs)</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q3" data-correct><span>Segment Registers</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q3"><span>Page Tables</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A selector identifies an entry in a descriptor table. Segment registers hold selectors and cache descriptor information. Page tables and TLBs belong to paging.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What was a significant security vulnerability of the Protected Virtual Address Mode (PVAM) in processors that also supported a &quot;Real Mode&quot;?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q4"><span>The 16MB address space was too small for modern applications.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q4"><span>It was impossible to prevent user applications from directly accessing I/O devices.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q4"><span>Memory fragmentation slowed down the system to an unusable degree.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q4" data-correct><span>A program could switch back to Real Mode, cache a 32-bit descriptor, and use it to bypass memory protections.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p class="technical-note"><strong>Technical clarification.</strong> The marked option compresses the sequence. The descriptor is cached in protected mode, before the return to Real Mode.</p>
+            <p><strong>Feedback.</strong> Correct. A design flaw allowed a program to enter the protected mode, load a segment descriptor into the CPU&#x27;s cache, and then switch back to the unprotected &quot;Real Mode.&quot; The cached descriptor, however, was not invalidated, creating a hybrid &quot;Unreal Mode&quot; that allowed access to a larger memory space without the corresponding protection checks.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>What are the primary functions performed by a Memory Management Unit (MMU) on every memory access? (Select all that apply)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q5"><span>Instruction decoding</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q5" data-correct><span>Permission enforcement</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q5" data-correct><span>Address translation</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q5"><span>Register renaming</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q5"><span>Clock cycle synchronisation</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The MMU translates addresses and checks access rights. Instruction decoding and register renaming are pipeline operations.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the fundamental architectural difference between a Memory Protection Unit (MPU)/Physical Memory Protection (PMP) unit and a Memory Management Unit (MMU)?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q6"><span>An MMU is implemented in software, whereas an MPU/PMP is a hardware module.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q6" data-correct><span>An MPU/PMP operates directly on physical addresses without translation, whereas an MMU translates virtual addresses to physical addresses</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q6"><span>An MPU/PMP can only define 8 memory regions, whereas an MMU supports thousands</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q6"><span>An MMU is only found in x86 processors, while an MPU/PMP is specific to ARM and RISC-V</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. The defining architectural difference is the presence of address translation. An MMU translates a virtual address space into a physical one. An MPU/PMP does not perform translation; it applies access control rules directly to the physical address space.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Which of the following security guarantees are provided by a correctly configured MPU or PMP for CPU-initiated transactions? (Select all that apply)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q7"><span>Protection against DMA attacks from peripheral devices</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q7" data-correct><span>Enforcement of a Write-XOR-Execute (W^X) policy for code integrity.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q7" data-correct><span>Isolation of memory between different unprivileged tasks.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q7"><span>Prevention of all physical fault injection attacks.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q7" data-correct><span>Protection of the trusted kernel&#x27;s memory space from unprivileged tasks.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Privileged code can configure separate task regions, kernel protection and write-or-execute permissions. A CPU-local unit does not govern independent DMA or stop physical faults.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is a primary architectural limitation of the protection provided by a standard MPU/PMP unit?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q8"><span>It introduces non-deterministic memory access latency, making it unsuitable for real-time systems.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q8"><span>Its configuration registers are writable by unprivileged software, allowing easy bypass.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q8" data-correct><span>It only polices memory accesses originating from the CPU core, not from other bus masters like DMA controllers.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q8"><span>It cannot prevent code injection attacks due to its inability to enforce a W^X policy.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. The protection scope of a standard MPU/PMP is limited to the CPU core it is part of. This creates a significant security gap, as it offers no protection against other system components (bus masters) like a DMA controller that can access memory independently.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the operational principle of Lock-Step Execution for protecting a CPU pipeline from transient errors?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q9"><span>It uses error-correcting codes (ECC) on all internal CPU registers to detect and correct bit flips.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q9"><span>It executes every instruction twice on a single core and compares the results before committing.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q9" data-correct><span>It uses two identical, synchronised CPU cores executing the same instruction stream, with a hardware comparator checking for any mismatch in their outputs.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q9"><span>It periodically saves the processor state and rolls back to a known-good state if a fault is detected.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Correct. This fault-tolerance technique involves hardware redundancy. Two identical CPU cores are driven by the same clock and execute the same instruction stream in perfect synchrony. A hardware comparator circuit continuously compares the outputs of both cores, and any mismatch indicates a transient hardware error.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Which physical phenomenon is the root cause of the Rowhammer vulnerability in modern DRAM?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q10"><span>Single-Event Upsets caused by cosmic rays striking the silicon die.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q10"><span>The inherent need to periodically refresh all DRAM cells, which can be interrupted by an attacker.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q10" data-correct><span>Electromagnetic coupling between physically adjacent memory cells due to extreme cell density, causing electrical disturbances.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q10"><span>Voltage and clock glitching introduced maliciously by an attacker to induce miscalculations.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Disturbance between densely packed DRAM cells can change the charge in neighbouring rows. Voltage and clock glitching are a separate class of fault injection.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Based on common implementations of control flow integrity, which of the listed Intel and ARM features require recompilation of software to be effective? (Select all that apply)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q11"><span>Intel Shadow Stack (SS)</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q11" data-correct><span>ARM Pointer Authentication (PAC)</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q11" data-correct><span>Intel Indirect Branch Tracking (IBT)</span></label>
+            <label class="choice"><input type="checkbox" name="systems-week-8-original-q11" data-correct><span>ARM Branch Target Identification (BTI)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The compiler inserts PAC authentication and signing operations, IBT landing instructions and BTI targets. Intel shadow stacks can use existing CALL and RET instructions with OS support.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>What is the core mechanism exploited by the Meltdown vulnerability?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-week-8-original-q12"><span>It tricks the branch predictor into speculatively executing incorrect code paths.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q12"><span>It causes bit flips in adjacent DRAM rows by repeatedly accessing a single memory location.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q12" data-correct><span>It leverages out-of-order execution to read protected kernel memory, with the side effect of altering the cache state before a fault is raised.</span></label>
+            <label class="choice"><input type="radio" name="systems-week-8-original-q12"><span>It overwrites a function&#x27;s return address on the stack to redirect control flow to malicious code.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> On affected processors the privilege check can complete too late to prevent transient cache effects. Branch misprediction describes Spectre.</p>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit quiz</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
