@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 5 · First-order logic and substitutions | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-5" data-written aria-labelledby="formal-lecture-5-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-5-title" tabindex="-1">Lecture 5 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">First-order logic and substitutions · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Consider the formula</p>
+        <p>\[\forall x\big(P(f(x),a)\to\exists y\,(Q(g(x,y))\land R(y,z))\big).\]</p>
+        <p>Write down its signature, specifying the arity of each predicate and function symbol. Here \(x,y,z\) denote variables and \(a\) denotes a constant. Is this formula a sentence?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following first-order formula.</p>
+        <p>\[(\forall x\,(P(x,y)\to\exists y\,Q(x,y)))\lor R(x,f(y)).\]</p>
+        <p>For each occurrence of a variable in an atom indicate whether it is free or bound. Rename the bound variables so that no variable occurs both free and bound. Write down the universal closure of the resulting formula.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Let \(\sigma=\{x/f(y),\,y/a,\,z/g(x,y)\}\) and let</p>
+        <p>\[F=P(x,g(y,z))\land Q(z,x).\]</p>
+        <p>Compute \(F\sigma\), applying the substitution simultaneously. Compute \((F\sigma)\sigma\). Explain any difference between the two formulae.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(\sigma=\{x/h(y),\,y/f(x)\}\) and</p>
+        <p>\[F=(\forall x\,P(x,y))\to\exists y\,(Q(x,y)\land R(y)).\]</p>
+        <p>Compute \(F\sigma\). Show the renaming of bound variables required to avoid variable capture.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(F=R(x,y)\), \(\sigma=\{x/f(y)\}\) and \(\theta=\{y/g(z)\}\).</p>
+        <p>Write down the substitutions \(\sigma\theta\) and \(\theta\sigma\), using the convention \(F(\sigma\theta)=(F\sigma)\theta\). Determine whether these substitutions have the same effect on \(F\). Justify your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the predicates \(S(x)\), \(M(y)\) and \(E(x,y)\) representing, respectively, that \(x\) is a student, \(y\) is a module and \(x\) is enrolled on \(y\).</p>
+        <p>Write down first-order formulae representing the following statements.</p>
+        <ol>
+          <li>Every student is enrolled on some module.</li>
+          <li>There is a module on which every student is enrolled.</li>
+        </ol>
+        <p>Does the first statement imply the second? Explain your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following predicates in first-order logic. \(L(l)\) represents that \(l\) is a line, \(P(x)\) that \(x\) is a point and \(I(x,l)\) that \(x\) lies on \(l\).</p>
+        <p>Write down a first-order formula representing the statement “For any two distinct points there exists exactly one line on which both points lie.” Use equality and the usual quantifiers \(\forall,\exists\).</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(B(x)\) stand for “\(x\) is a book”, \(A(x)\) for “\(x\) is an author” and \(W(x,y)\) for “\(x\) wrote \(y\)”.</p>
+        <p>Translate the following formula into English.</p>
+        <p>\[\neg\exists x\,(A(x)\land\forall y\,(B(y)\to W(x,y))).\]</p>
+        <p>Give a first-order formula stating that some book was written by no author. Explain whether the two formulae are equivalent.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>For each of the following sentences determine whether it is true in the natural numbers \(\{0,1,\ldots\}\) and whether it is true in the integers. Interpret \(&lt;\) and \(+\) in the usual way.</p>
+        <ol>
+          <li>\(\forall x\,\exists y\,(y&lt;x)\)</li>
+          <li>\(\exists x\,\forall y\,\neg(y&lt;x)\)</li>
+          <li>\(\forall x\,\exists y\,(x+y=0)\)</li>
+        </ol>
+        <p>Justify your answers.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the first-order sentence</p>
+        <p>\[F=(\forall x\,(P(x)\lor Q(x)))\to ((\forall x\,P(x))\lor(\forall x\,Q(x))).\]</p>
+        <p>Is \(F\) valid? Is \(F\) satisfiable? Give interpretations justifying your answers. What is the smallest possible cardinality of a domain on which \(F\) can be false?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

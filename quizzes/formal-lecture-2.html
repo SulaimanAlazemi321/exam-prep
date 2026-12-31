@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 2 · Clausal normal form and propositional resolution | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-2" data-written aria-labelledby="formal-lecture-2-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-2-title" tabindex="-1">Lecture 2 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Clausal normal form and propositional resolution · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(S=\{p\to q,\ r\to q,\ p\lor r\}\). We want to show that \(q\) is a logical consequence of \(S\) using a refutational reasoning method.</p>
+        <p>Which set of formulae has to be shown to be unsatisfiable? Write it down in clausal form and explain why this suffices.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Apply syntactic CNF transformation to the formula</p>
+        <p>\[\neg(p\leftrightarrow q)\to(r\land\neg s).\]</p>
+        <p>Show the intermediate steps. Write down the resulting set of clauses. Do not introduce new propositional variables.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Transform the following formula into clausal normal form using definitional transformation.</p>
+        <p>\[((p\lor\neg q)\to r)\leftrightarrow s.\]</p>
+        <p>Write down the definitions and the corresponding clauses below each definition. Indicate the clause asserting the truth of the whole formula.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the formula</p>
+        <p>\[F=((p\land q)\lor r)\to((p\land q)\land s).\]</p>
+        <p>Apply structural CNF transformation to \(F\), using one and the same new variable for both occurrences of \(p\land q\). Give the definitions and the resulting clauses. How many new variables did you use?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider \(F=p\lor q\) and the following set of clauses over the extended signature \(\{p,q,u\}\).</p>
+        <p>\[N=\{u,\ \neg u\lor p\lor q,\ u\lor\neg p,\ u\lor\neg q\}.\]</p>
+        <p>Is \(F\) equivalent to the conjunction of the clauses in \(N\) over this signature? Is it equisatisfiable with it? Explain both answers in terms of interpretations.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(F_n=(p_1\land q_1)\lor\cdots\lor(p_n\land q_n)\), where all variables are different and \(n\geq1\).</p>
+        <p>Write down the clauses obtained by syntactic CNF transformation for \(n=3\). How many clauses are obtained for arbitrary \(n\)? Explain how the use of definitions affects the size of the transformation.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Check using the resolution inference system BR whether the following set of clauses is satisfiable.</p>
+        <ol>
+          <li>\(p\lor q\)</li>
+          <li>\(\neg p\lor r\)</li>
+          <li>\(\neg q\lor r\)</li>
+          <li>\(\neg r\)</li>
+        </ol>
+        <p>If unsatisfiable, give a resolution proof in tree form. Otherwise give a satisfying interpretation.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the following clauses.</p>
+        <ol>
+          <li>\(p\lor q\)</li>
+          <li>\(\neg p\lor q\)</li>
+          <li>\(p\lor\neg q\)</li>
+          <li>\(\neg p\lor\neg q\)</li>
+        </ol>
+        <p>Give a derivation of the empty clause using binary resolution and binary factoring. Use the linear representation of proofs. Indicate the inference rule and the numbers of the premises at each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Apply BR with subsumption elimination (SE) and tautology deletion to the following set of clauses.</p>
+        <ol>
+          <li>\(p\lor q\)</li>
+          <li>\(p\lor q\lor r\)</li>
+          <li>\(\neg p\lor r\)</li>
+          <li>\(r\lor\neg r\lor s\)</li>
+          <li>\(\neg q\)</li>
+          <li>\(\neg r\)</li>
+        </ol>
+        <p>Use linear representation of proofs. Apply simplifications whenever possible and indicate which clauses are deleted and why.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(N=\{p\lor q,\ \neg p\lor r,\ \neg q\lor r\}\). A resolution derivation from \(N\) has produced the unit clause \(r\).</p>
+        <p>Does this show that \(N\) is unsatisfiable? Determine whether \(N\) is satisfiable and whether \(N\models r\). Give a resolution derivation of \(r\) and justify your answers.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

@@ -91,9 +91,27 @@ h2 { font-size: 25px; font-weight: 700; letter-spacing: -.03em; }
 .matching-prompts li { margin-bottom: 9px; }
 .matching-prompts label { margin-right: 8px; font-weight: 500; }
 .matching-prompts select { display: inline-block; width: auto; }
-.question-copy { display: flex; align-items: center; gap: 8px; margin-top: 11px; }
+.question-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 11px; }
 .question-copy [role="status"] { color: var(--muted); font-size: 13px; }
 .question-copy-text { margin-top: 8px; }
+.written-answer { margin-top: 14px; }
+.written-answer summary { display: list-item; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 14px; }
+.written-answer textarea { margin-top: 8px; resize: vertical; font: 16px/1.5 monospace; }
+[data-written] > .question-copy,
+[data-written] > .question-copy-text { margin-bottom: 16px; }
+[data-written] .question { overflow-wrap: anywhere; }
+[data-written] .question p { overflow-x: auto; }
+[data-written] .question ol { padding-left: 1.7em; }
+[data-written] .question li + li { margin-top: 4px; }
+.exam-instructions { margin-bottom: 16px; }
+.exam-instructions summary { cursor: pointer; display: list-item; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
+.written-blank { display: inline-block; width: auto; max-width: 100%; margin: 3px 4px; }
+.written-bank { display: flex; flex-wrap: wrap; column-gap: 2.5em; margin-top: 8px; }
+[data-written] .written-bank li + li { margin-top: 0; }
+[data-written] .sort-card,
+[data-written] .sort-destination { overflow-x: auto; }
+[data-written] .sort-card mjx-container { flex-shrink: 0; }
+
 .question-feedback { margin-top: 13px; }
 .question-feedback p:last-child { margin-bottom: 0; }
 .quiz-actions { display: flex; align-items: center; gap: 10px; }

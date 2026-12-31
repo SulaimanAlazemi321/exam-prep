@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 4 · Propositional formalisation and SAT encodings | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-4" data-written aria-labelledby="formal-lecture-4-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-4-title" tabindex="-1">Lecture 4 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Propositional formalisation and SAT encodings · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(q_{ij}\) stand for “there is a queen on square \((i,j)\)” of a \(4\times4\) chess board.</p>
+        <p>Write down a set of clauses expressing that there is exactly one queen in the second row. How many of these clauses would be needed if the board had \(n\) columns? Use pairwise exclusions.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the \(5\)-Queens problem. Let \(q_{ij}\) be true iff the square \((i,j)\) is occupied by a queen, where \(1\leq i,j\leq5\).</p>
+        <p>Write down all binary clauses expressing that a queen on \((2,3)\) does not attack any other queen along either of its two diagonals. Consider both directions on each diagonal.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Formalise the \(n\)-Queens problem in propositional logic using the variables \(q_{ij}\), \(1\leq i,j\leq n\). Exactly \(n\) queens are to be placed on the board and no two are to attack each other.</p>
+        <p>Give separate formulae for rows, columns and diagonals. Specify the ranges of the indices. Explain why every satisfying interpretation places exactly \(n\) queens.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(G\) be the undirected graph with vertices \(a,b,c,d\) and edges \(ab,bc,ca,cd,da\). We want to colour \(G\) with three colours so that adjacent vertices have different colours.</p>
+        <p>Give a propositional variable for each vertex and colour. Write down a CNF encoding of the problem, including the condition that each vertex has exactly one colour. Give a satisfying interpretation or explain why none exists.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the graph with vertices \(1,2,3\) and edges \(12,23,31\). Let \(r_i,b_i\) denote the statements “vertex \(i\) is red” and “vertex \(i\) is blue”, respectively. A proposed encoding contains only the clauses \(\neg r_i\lor\neg r_j\) and \(\neg b_i\lor\neg b_j\) for every edge \(ij\).</p>
+        <p>Give a model of the encoding which does not represent a colouring. Add clauses so that the models correspond exactly to proper two-colourings. Is the resulting clause set satisfiable?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(x\) be a natural number of bit-width 4 represented by \(x_3,x_2,x_1,x_0\), where \(x_0\) is the least significant bit.</p>
+        <p>Formalise in propositional logic the condition \(5\leq x&lt;12\). Give a formula which does not enumerate all the possible values of \(x\). Explain your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Formalise in propositional logic the relation \(x&lt;y\) over natural numbers of bit-width \(n\). Let \(x_i,y_i\) be the bits at position \(i\), where position 0 is the least significant one.</p>
+        <p>State how your formula expresses that position \(i\) is the most significant position at which the two numbers differ. What value does the formula have when \(x=y\)?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Suppose \(x_i,y_i\) are the bits of two natural numbers at position \(i\) and \(c_i\) is the incoming carry in binary addition.</p>
+        <p>Write down propositional definitions of the sum bit \(z_i\) and of the outgoing carry \(c_{i+1}\) in terms of \(x_i,y_i,c_i\). Justify both definitions by means of a truth table.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(x,y,z\) be natural numbers of bit-width 3. Formalise the relation \(x+y=z\) in propositional logic. Use auxiliary variables for the carries. Addition is over the natural numbers.</p>
+        <p>Give the constraints on the first and last carry. Which of these constraints would have to be changed to represent addition modulo 8? Illustrate the difference with an example.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>We want to use a SAT solver to determine whether the system</p>
+        <p>\[x+y=9,\qquad x&lt;y,\qquad y\leq6\]</p>
+        <p>has a solution over natural numbers of bit-width 3.</p>
+        <p>Explain how to encode the system. In particular, state the width of the sum and how the constant 9 is represented. Give the values of the input bits of one model, if there is one.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

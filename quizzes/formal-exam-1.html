@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COMP63101 Practice Exam 1 | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-exam-1" data-written aria-labelledby="formal-exam-1-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/exam">← All exams</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-exam-1-title" tabindex="-1">COMP63101 Practice Exam 1 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Formal Methods · 2 hours · 12 questions · 60 points</p>
+      <p>Answer <strong>ALL</strong> questions. The use of calculators is <strong>NOT</strong> permitted. You may use ASCII notation in free text answers.</p>
+      <p>This paper is ungraded. Copy your selections and written drafts before leaving the page.</p>
+      <!-- Lecture 1, Quiz 1 Q6, CW1 Q4 on multi-sets -->
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Fill in the Blank · 2 points</p>
+        <p>Consider the order \(u&gt;v&gt;w\).</p>
+        <p>Order the following multi-sets in the multi-set extension of this order.</p>
+        <ol class="matching-prompts">
+          <li><label for="formal-exam-1-q1-1">Largest</label><select class="form-control input-sm" id="formal-exam-1-q1-1" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q1-2">Second largest</label><select class="form-control input-sm" id="formal-exam-1-q1-2" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q1-3">Third largest</label><select class="form-control input-sm" id="formal-exam-1-q1-3" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q1-4">Smallest</label><select class="form-control input-sm" id="formal-exam-1-q1-4" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+        </ol>
+        <ol type="A">
+          <li>\(\{u,w,w,w\}\)</li>
+          <li>\(\{u,v,w\}\)</li>
+          <li>\(\{v,v,v,v,v\}\)</li>
+          <li>\(\{w,u,v,w\}\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 1, Quiz 1 Q1–3, CW1 Q1–2 -->
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Matching · 4 points</p>
+        <p>Match the following statements with true/false.</p>
+        <ol class="matching-prompts">
+          <li><label for="formal-exam-1-q2-1">Every strict ordering on a finite set is well-founded.</label><select class="form-control input-sm" id="formal-exam-1-q2-1" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q2-2">If an ordering has precisely one minimal element, then this element is the smallest element.</label><select class="form-control input-sm" id="formal-exam-1-q2-2" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q2-3">An element of a partially ordered set can be both minimal and maximal.</label><select class="form-control input-sm" id="formal-exam-1-q2-3" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q2-4">A well-founded ordering cannot have an infinite ascending chain.</label><select class="form-control input-sm" id="formal-exam-1-q2-4" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+        </ol>
+        <ol type="A">
+          <li>true</li>
+          <li>false</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 1, Quiz 1 Q6–7, course notes §4.3 -->
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Fill in the Blank · 4 points</p>
+        <p>Fill in the missing parts in the definition of the multi-set extension of an ordering.</p>
+        <p>Let \(M,N\) be finite multi-sets over \((X,\succ)\). Remove all common occurrences of elements from \(M\) and \(N\), giving \(M^\prime\) and \(N^\prime\), respectively.</p>
+        <p>Then \(M\succ_{\mathrm{mul}}N\) iff \(M\) and \(N\) are <label for="formal-exam-1-q3-1">[1]</label><select class="form-control input-sm written-blank" id="formal-exam-1-q3-1" autocomplete="off"><option value="">—</option><option value="A">equal</option><option value="B">different</option><option value="C">every</option><option value="D">some</option><option value="E">exactly one</option><option value="F">≻</option><option value="G">≺</option><option value="H">=</option></select> and for <label for="formal-exam-1-q3-2">[2]</label><select class="form-control input-sm written-blank" id="formal-exam-1-q3-2" autocomplete="off"><option value="">—</option><option value="A">equal</option><option value="B">different</option><option value="C">every</option><option value="D">some</option><option value="E">exactly one</option><option value="F">≻</option><option value="G">≺</option><option value="H">=</option></select> \(x\in N^\prime\) there exists <label for="formal-exam-1-q3-3">[3]</label><select class="form-control input-sm written-blank" id="formal-exam-1-q3-3" autocomplete="off"><option value="">—</option><option value="A">equal</option><option value="B">different</option><option value="C">every</option><option value="D">some</option><option value="E">exactly one</option><option value="F">≻</option><option value="G">≺</option><option value="H">=</option></select> \(y\in M^\prime\) such that \(y\) <label for="formal-exam-1-q3-4">[4]</label><select class="form-control input-sm written-blank" id="formal-exam-1-q3-4" autocomplete="off"><option value="">—</option><option value="A">equal</option><option value="B">different</option><option value="C">every</option><option value="D">some</option><option value="E">exactly one</option><option value="F">≻</option><option value="G">≺</option><option value="H">=</option></select> \(x\).</p>
+        <ol type="A" class="written-bank">
+          <li>equal</li>
+          <li>different</li>
+          <li>every</li>
+          <li>some</li>
+          <li>exactly one</li>
+          <li>≻</li>
+          <li>≺</li>
+          <li>=</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 2, Quiz 2 Q3–4, CW1 Q6 -->
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Apply structural (definitional) CNF transformation to the formula below.</p>
+        <p>\[((p\to\neg q)\leftrightarrow r)\lor q\]</p>
+        <p>Write down the definitions and the corresponding clauses below each definition. Indicate which clause asserts the truth of the formula.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 3, Quiz 3 Q7–8, CW2 Q2 and Q4 -->
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the following CDCL state.</p>
+        <p>\[\begin{array}{l}p^d\ r[p]\ \neg q^d\ s[r\,\neg q]\ t[\neg q\,s]\\ \hline \neg p\lor r\\ \neg r\lor q\lor s\\ q\lor\neg s\lor t\\ \neg r\lor\neg s\lor\neg t\\ \hline\end{array}\]</p>
+        <ol>
+          <li>Write down the conflict clause.</li>
+          <li>Give a resolution proof of the lemma obtained by eliminating the propagated literals from this conflict.</li>
+        </ol>
+        <p>Use the linear representation of proofs and indicate the inference rules used at each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 10, Quiz 10 Q6 and Q9, SMT slides on verification conditions -->
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 8 points</p>
+        <p>Consider the program below.</p>
+        <p>The initial values of the array \(a\) at indices \(0,1,2\) are integers between 0 and 9 inclusive (pre-condition).</p>
+        <p>On termination the value of \(a[2]\) is to be the largest of the three initial values (post-condition).</p>
+        <p>Explain how to use an SMT solver to check whether the program satisfies the post-condition for all eligible inputs. Write down the corresponding formulae in the language of arrays and arithmetic.</p>
+        <pre><code>if (a[0] ≤ a[1])
+then
+    a[0] := a[1]
+else
+    a[1] := a[0]
+if (a[2] &lt; a[0])
+then
+    a[2] := a[1]</code></pre>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 5, Quiz 5 Q6–7, CW2 Q6–9 -->
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following predicates in first-order logic.</p>
+        <p>\(P(x)\) represents that \(x\) is a paper, \(R(y,x)\) that \(y\) reviews \(x\), and \(A(y,x)\) that \(y\) is an author of \(x\).</p>
+        <p>Write down a first-order formula, using equality, representing the following statement.</p>
+        <p>“For each paper there exists exactly one reviewer of the paper who is not an author of that paper.”</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 6, Quiz 6 Q4 and Q7, CW3 Q1–2 -->
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Transform the following first-order formula into clausal normal form.</p>
+        <p>\[\forall x\,\big((\exists y\,P(x,y))\to\exists y\,(Q(y)\land R(x,y))\big)\]</p>
+        <p>Write each step of the transformation. Indicate the variables on which each Skolem term depends.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 7, Quiz 7 Q3–4, CW3 Q3–4 -->
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Fill in the Blank · 5 points</p>
+        <p>Consider the following Herbrand model over the signature \(\Sigma = \{P/2,f/1,a/0,b/0\}\)</p>
+        <p>\[I = \{P(a,f(a)),P(f(a),f(f(a))),\ldots,P(f^n(a),f^{n+1}(a)),\ldots\},\quad f^0(a)=a.\]</p>
+        <p>Evaluate the following clauses in this interpretation, select true/false as appropriate.</p>
+        <ol class="matching-prompts">
+          <li><label for="formal-exam-1-q9-1">\(P(b,f(b))\lor P(f(a),a)\)</label><select class="form-control input-sm" id="formal-exam-1-q9-1" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q9-2">\(\neg P(a,a)\lor P(b,b)\)</label><select class="form-control input-sm" id="formal-exam-1-q9-2" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q9-3">\(P(x,f(x))\)</label><select class="form-control input-sm" id="formal-exam-1-q9-3" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q9-4">\(\neg P(x,y)\lor P(f(x),f(y))\)</label><select class="form-control input-sm" id="formal-exam-1-q9-4" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+          <li><label for="formal-exam-1-q9-5">\(\neg P(f(x),y)\lor P(x,y)\)</label><select class="form-control input-sm" id="formal-exam-1-q9-5" autocomplete="off"><option value="">—</option><option value="A">true</option><option value="B">false</option></select></li>
+        </ol>
+        <ol type="A">
+          <li>true</li>
+          <li>false</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 8, Quiz 8 Q1–3, CW4 Q1 -->
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Matching · 6 points</p>
+        <p>Consider the signature \(\Sigma = \{P/3,f/1,g/1,a/0\}\). Apply the unification algorithm to the following problems in order to determine whether they are unifiable. If unifiable, match with the most general unifier, if not match with "not unifiable".</p>
+        <ol class="matching-prompts">
+          <li><label for="formal-exam-1-q10-1">\(\{P(f(x),g(y),y)=P(f(g(a)),g(a),z)\}\)</label><select class="form-control input-sm" id="formal-exam-1-q10-1" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></li>
+          <li><label for="formal-exam-1-q10-2">\(\{P(x,f(y),y)=P(g(y),x,a)\}\)</label><select class="form-control input-sm" id="formal-exam-1-q10-2" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></li>
+          <li><label for="formal-exam-1-q10-3">\(\{P(x,x,g(y))=P(f(z),f(a),g(z))\}\)</label><select class="form-control input-sm" id="formal-exam-1-q10-3" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></li>
+        </ol>
+        <ol type="A">
+          <li>\(\{x/f(a),z/a\}\)</li>
+          <li>\(\{x/g(a),y/a,z/a\}\)</li>
+          <li>\(\{x/g(y),y/a\}\)</li>
+          <li>\(\{x/f(a),y/a,z/a\}\)</li>
+          <li>not unifiable</li>
+          <li>\(\{x/g(a),y/a\}\)</li>
+          <li>\(\{x/f(z),y/z\}\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 9, Quiz 9 Q2, course notes §4.3 -->
+      <fieldset class="question">
+        <legend>Question 11</legend>
+        <p class="question-type">Fill in the Blank · 4 points</p>
+        <p>Let the order on atoms be given by</p>
+        <p>\[A_3\succ A_1\succ A_4\succ A_2.\]</p>
+        <p>Order the following clauses in the corresponding clause ordering.</p>
+        <ol class="matching-prompts">
+          <li><label for="formal-exam-1-q11-1">Largest</label><select class="form-control input-sm" id="formal-exam-1-q11-1" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q11-2">Second largest</label><select class="form-control input-sm" id="formal-exam-1-q11-2" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q11-3">Third largest</label><select class="form-control input-sm" id="formal-exam-1-q11-3" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+          <li><label for="formal-exam-1-q11-4">Smallest</label><select class="form-control input-sm" id="formal-exam-1-q11-4" autocomplete="off"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></li>
+        </ol>
+        <ol type="A">
+          <li>\(A_3\lor A_1\lor A_1\)</li>
+          <li>\(\neg A_1\lor\neg A_4\)</li>
+          <li>\(A_3\lor\neg A_1\)</li>
+          <li>\(A_3\lor A_1\lor\neg A_2\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="3" aria-label="Draft answer to question 11" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <!-- Lecture 9, Quiz 9 Q8–9, CW4 Q8 -->
+      <fieldset class="question">
+        <legend>Question 12</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(\succ\) be a total and well-founded ordering on ground atoms such that, if the atom \(A\) contains more symbols than \(B\) (not counting brackets), then \(A\succ B\).</p>
+        <p>Use ordered resolution with this ordering to check satisfiability of the following set of clauses. No literal is selected.</p>
+        <ol>
+          <li>\(P(x)\lor Q(f(x))\)</li>
+          <li>\(P(g(y))\lor\neg Q(f(g(y)))\)</li>
+          <li>\(\neg P(g(a))\lor\neg P(g(g(a)))\)</li>
+        </ol>
+        <p>Write down your derivation in linear format. Give the relevant most general unifiers and indicate any applications of factoring.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="7" aria-label="Draft answer to question 12" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

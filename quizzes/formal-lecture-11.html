@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 11 · Equality, term orderings and superposition | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-11" data-written aria-labelledby="formal-lecture-11-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-11-title" tabindex="-1">Lecture 11 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Equality, term orderings and superposition · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider a signature containing equality \(\simeq\), a binary function symbol \(f\), a unary predicate symbol \(P\) and constants \(a,b\).</p>
+        <p>Write down the axioms for reflexivity, symmetry and transitivity of equality. Write down the function and predicate congruence axioms for this signature.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Determine whether the following set of ground literals is satisfiable modulo the theory of equality.</p>
+        <p>\[\{a\simeq b,\ b\simeq c,\ P(f(a,b)),\ \neg P(f(c,a))\}.\]</p>
+        <p>Give a derivation using the axioms of equality, indicating the axiom used in each step, or give a model.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(f\) be an uninterpreted unary function symbol. Consider</p>
+        <p>\[F=(f(a)\simeq f(b))\to a\simeq b.\]</p>
+        <p>Is \(F\) valid in the theory of equality? Give a proof or a countermodel specifying the domain and the interpretations of \(a,b,f\). Is the converse valid?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the following ground unit clauses.</p>
+        <ol>
+          <li>\(a\simeq b\)</li>
+          <li>\(g(b)\simeq c\)</li>
+          <li>\(f(g(a),a)\not\simeq f(c,b)\)</li>
+        </ol>
+        <p>Use ground paramodulation (PA) and equality resolution (ER) to derive \(\bot\). Write down a linear proof and indicate the occurrence replaced at each application of PA.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the equality \(f(a)\simeq a\) and the literal \(P(a)\).</p>
+        <p>Give the first three conclusions obtained by repeatedly applying ground paramodulation to a positive \(P\)-literal, replacing \(a\) by \(f(a)\). Explain why this can lead to an infinite derivation. How does orienting the equality by a simplification ordering prevent these particular inferences?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let the precedence on function symbols and constants be \(f\succ_s g\succ_s b\succ_s a\), where \(f\) is binary and \(g\) is unary. All symbols have weight 1.</p>
+        <p>Order the following ground terms using the Knuth–Bendix ordering, starting with the largest.</p>
+        <p>\[g(f(a,b)),\quad f(g(a),b),\quad f(a,g(b)),\quad f(b,a),\quad g(g(a)).\]</p>
+        <p>Give the size of each term. Indicate where the precedence and the lexicographic comparison of arguments are used.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(\succ\) be the ground Knuth–Bendix ordering with precedence \(f\succ_s g\succ_s a\succ_s b\) and unit weights. Consider the following equalities.</p>
+        <ol>
+          <li>\(f(g(b))\simeq g(f(a))\)</li>
+          <li>\(g(a)\simeq f(f(b))\)</li>
+          <li>\(a\simeq b\)</li>
+        </ol>
+        <p>Orient each equality from the greater to the smaller term. Use the oriented equalities to simplify \(f(g(b))\) as far as possible, stating the rule used at each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(\succ\) be the ground Knuth–Bendix ordering induced by \(h\succ_s g\succ_s f\succ_s a\succ_s b\succ_s c\), with all weights 1. Consider the clauses</p>
+        <ol>
+          <li>\(a\simeq b\)</li>
+          <li>\(f(b)\simeq c\)</li>
+          <li>\(g(f(a))\simeq b\)</li>
+          <li>\(h(g(c))\not\simeq h(b)\)</li>
+        </ol>
+        <p>Use ground superposition (SUP) and equality resolution (ER) to check satisfiability. Give a linear derivation, indicating the premises and the ordering comparisons used in each inference.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(f(a)\succ a\succ b\succ c\) in a simplification ordering. Consider the clause</p>
+        <p>\[f(a)\simeq b\lor f(a)\simeq c\lor a\simeq c.\]</p>
+        <p>Apply equality factoring (EF) to the first two literals, retaining \(f(a)\simeq b\). Give the resulting clause. Explain why the maximality condition is satisfied and why simply deleting the second literal would in general be unsound.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider a finite set \(N\) of ground equality clauses over a finite signature. Let \(n\) be the maximum size of a term occurring in \(N\). Use the Knuth–Bendix ordering with unit weights.</p>
+        <p>Explain why ground superposition cannot introduce a term of size greater than \(n\). Why are there only finitely many different clauses if repeated literals are removed? Explain how this observation is used to obtain a decision procedure for the quantifier-free theory of equality with uninterpreted functions.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

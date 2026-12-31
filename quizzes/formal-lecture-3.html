@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 3 · DPLL and CDCL | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-3" data-written aria-labelledby="formal-lecture-3-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-3-title" tabindex="-1">Lecture 3 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">DPLL and CDCL · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following set of clauses.</p>
+        <ol>
+          <li>\(p\)</li>
+          <li>\(\neg p\lor q\)</li>
+          <li>\(\neg p\lor\neg q\lor r\)</li>
+          <li>\(\neg r\lor s\)</li>
+          <li>\(\neg q\lor\neg s\)</li>
+        </ol>
+        <p>Apply unit propagation (UP) to check satisfiability. Indicate the clause used for each propagation and the clause giving rise to a conflict, if any.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following set \(S\) of clauses.</p>
+        <ol>
+          <li>\(p\)</li>
+          <li>\(\neg p\lor q\)</li>
+          <li>\(\neg q\lor\neg r\lor s\)</li>
+          <li>\(\neg s\lor t\)</li>
+          <li>\(\neg r\lor\neg t\)</li>
+        </ol>
+        <p>Is \(S\) a set of Horn clauses? Apply UP exhaustively. Explain how to obtain a satisfying interpretation from the final propagation stack, if one exists.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Check using DPLL with eager UP whether the following set of clauses is satisfiable. Make \(p\) the first decision literal.</p>
+        <ol>
+          <li>\(\neg p\lor q\)</li>
+          <li>\(\neg p\lor\neg q\)</li>
+          <li>\(p\lor r\)</li>
+          <li>\(\neg r\lor s\)</li>
+        </ol>
+        <p>Write down the successive states and indicate the rules used. Give a satisfying interpretation if there is one.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Apply DPLL with eager UP to the set of clauses</p>
+        <p>\[S=\{p\lor q,\ p\lor\neg q,\ \neg p\lor r,\ \neg p\lor\neg r\}.\]</p>
+        <p>Start by deciding \(\neg p\). Use the notation \(U\parallel S\) and mark decision literals by a superscript \(d\). Explain why the last rule in your derivation is applicable.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Give an example of an unsatisfiable set of clauses over \(p,q\) to which UP cannot be applied in the initial state. Do not use the empty clause.</p>
+        <p>How does DPLL establish unsatisfiability of your example? Write down a run.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the DPLL state \(p^d\,q\,\neg r^d\parallel S\), where</p>
+        <p>\[S=\{\neg p\lor q,\ \neg q\lor r\lor s,\ r\lor\neg s,\ \neg r\lor t\}.\]</p>
+        <p>Which applications of UP are possible in this state? Choose one and continue the derivation up to and including the next application of Backtrack. Write down the resulting stack.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the following CDCL propagation stack. A superscript \(d\) denotes a decision literal.</p>
+        <p>\[p^d\ q^d\ r[p,q]\ s[r]\]</p>
+        <p>The clauses are given below.</p>
+        <ol>
+          <li>\(\neg p\lor\neg q\lor r\)</li>
+          <li>\(\neg r\lor s\)</li>
+          <li>\(\neg r\lor\neg s\)</li>
+        </ol>
+        <p>Write down the conflict clause. Give a resolution proof of the lemma obtained by eliminating the propagated literals from the conflict. Use linear representation and indicate any factoring steps.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the following CDCL state. The decision literals are marked by \(d\).</p>
+        <p>\[\neg a^d\ b[\neg a]\ c^d\ \neg u[b,c]\ v[\neg u]\parallel S.\]</p>
+        <p>The set \(S\) consists of the clauses</p>
+        <ol>
+          <li>\(a\lor b\)</li>
+          <li>\(\neg b\lor\neg c\lor\neg u\)</li>
+          <li>\(u\lor v\)</li>
+          <li>\(u\lor\neg v\)</li>
+        </ol>
+        <p>Identify the conflict clause. Derive a lemma containing only complements of decision literals. Write down the propagation stack immediately after backjumping using this lemma.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(S\) consist of the following clauses.</p>
+        <ol>
+          <li>\(\neg p\lor q\)</li>
+          <li>\(\neg r\lor u\)</li>
+          <li>\(\neg q\lor\neg t\lor v\)</li>
+          <li>\(\neg t\lor\neg v\)</li>
+        </ol>
+        <p>Consider the stack \(p^d\,q[p]\,r^d\,u[r]\,t^d\,v[q,t]\). Write down a linear resolution proof of a backjump lemma involving only the decisions responsible for the conflict. Which decision level can be skipped? Give the new stack and the clause added by Lemma Learn.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(S\) consist of the following clauses.</p>
+        <ol>
+          <li>\(\neg a\lor b\)</li>
+          <li>\(\neg b\lor c\)</li>
+          <li>\(\neg c\lor\neg a\)</li>
+          <li>\(a\lor d\)</li>
+        </ol>
+        <p>A CDCL run starts by deciding \(a\).</p>
+        <ol>
+          <li>Give a conflict analysis resulting in a unit lemma. Justify the lemma by resolution.</li>
+          <li>Apply the lemma at decision level 0 and continue with eager UP. Is \(S\) satisfiable? Explain your answer.</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

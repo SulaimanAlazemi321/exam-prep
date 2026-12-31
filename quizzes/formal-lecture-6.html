@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 6 · Equivalence, prenex form and Skolemisation | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-6" data-written aria-labelledby="formal-lecture-6-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-6-title" tabindex="-1">Lecture 6 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Equivalence, prenex form and Skolemisation · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Use semantic equivalences of first-order logic and propositional logic to show that</p>
+        <p>\[\neg\forall x\,(P(x)\to\exists y\,(Q(y)\land R(x,y)))\]</p>
+        <p>is equivalent to</p>
+        <p>\[\exists x\,\forall y\,(P(x)\land(\neg Q(y)\lor\neg R(x,y))).\]</p>
+        <p>State which equivalence you use in each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(F=\forall x\,(P(x)\to Q(x))\) and \(G=(\exists x\,P(x))\to(\exists x\,Q(x))\).</p>
+        <p>Determine whether \(F\models G\) and whether \(G\models F\). Give a proof or a counterinterpretation for each answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>A proposed transformation replaces</p>
+        <p>\[(\exists x\,P(x))\land Q(x)\quad\text{by}\quad\exists x\,(P(x)\land Q(x)).\]</p>
+        <p>Is this transformation equivalence preserving? Give an interpretation and a variable assignment justifying your answer. Write down a correct prenex normal form of the first formula.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Transform the following formula into prenex normal form.</p>
+        <p>\[\neg\big((\forall x\,\exists y\,R(x,y))\to\exists x\,(P(x)\land\forall z\,Q(x,z))\big).\]</p>
+        <p>Rename bound variables where necessary. Show each transformation and give the quantifier-free matrix.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the formula in prenex normal form</p>
+        <p>\[\exists u\,\forall x\,\exists y\,\forall z\,\exists v\,P(u,x,y,z,v).\]</p>
+        <p>Apply Skolemisation from the outside in. Write down the successive formulae. Give the arity and arguments of each new Skolem symbol.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the set of formulae</p>
+        <p>\[\{\forall x\,\exists y\,R(x,y),\quad\forall x\,\neg R(x,x)\}.\]</p>
+        <p>A student replaces the first formula by \(\forall x\,R(x,a)\), where \(a\) is a new constant. Does this transformation preserve satisfiability of the set? Justify your answer and give the correct Skolemisation.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Transform the following first-order formula into clausal normal form.</p>
+        <p>\[\forall x\big(P(x)\to\exists y\,(R(x,y)\land\forall z\,(R(y,z)\to Q(x,z)))\big).\]</p>
+        <p>Show the transformation to prenex normal form, Skolemisation and the resulting clauses. Justify each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Convert the following formula to clause form.</p>
+        <p>\[\neg\exists x\,\big(P(x)\land\forall y\,(R(x,y)\to\exists z\,(Q(z)\land S(y,z)))\big).\]</p>
+        <p>Write down each intermediate formula. Indicate which transformations preserve equivalence and which preserve satisfiability only.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the formula</p>
+        <p>\[(\forall x\,(P(x)\to Q(x)))\to ((\exists y\,P(y))\to\exists z\,Q(z)).\]</p>
+        <p>We want to check validity by refutation. Transform the appropriate formula into clausal normal form. Explain what has to be shown about the resulting set of clauses and determine whether the formula is valid.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(F=(\forall x\,P(x))\lor(\exists y\,Q(y))\).</p>
+        <p>Give two prenex normal forms of \(F\), one starting with a universal and the other with an existential quantifier. Apply Skolemisation to both. Explain why the arities of the newly introduced symbols differ and which transformation introduces fewer arguments.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

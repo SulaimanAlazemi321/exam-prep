@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 9 · Ordered resolution with selection | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-9" data-written aria-labelledby="formal-lecture-9-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-9-title" tabindex="-1">Lecture 9 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Ordered resolution with selection · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Let \(A_3\succ A_1\succ A_4\succ A_2\) be an ordering on ground atoms. Order the following literals in the corresponding literal ordering, starting with the largest.</p>
+        <p>\[A_1,\quad\neg A_4,\quad A_3,\quad\neg A_2,\quad\neg A_1,\quad A_4.\]</p>
+        <p>Explain how the sign of a literal is taken into account.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the ordering \(A\succ B\succ C\) on ground atoms. Order the following clauses in the corresponding clause ordering. Treat clauses as multi-sets of literals.</p>
+        <ol>
+          <li>\(A\lor C\)</li>
+          <li>\(\neg B\lor\neg B\)</li>
+          <li>\(A\lor\neg C\)</li>
+          <li>\(\neg A\)</li>
+          <li>\(A\lor C\lor C\)</li>
+        </ol>
+        <p>Show the comparisons involving the first clause.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Find a total ordering \(\succ\) on the ground atoms \(A_1,A_2,A_3,A_4\) which gives rise to the following clause ordering.</p>
+        <p>\[\begin{aligned} A_2\lor A_2&amp;\succ \neg A_4\lor A_1\\ &amp;\succ \neg A_4\lor A_3\\ &amp;\succ A_1\lor A_1\\ &amp;\succ \neg A_3.\end{aligned}\]</p>
+        <p>Justify the inequalities. Is the ordering on the atoms uniquely determined?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(\succ\) be a total, well-founded ordering on ground atoms such that \(A\succ B\) if \(A\) contains more symbols than \(B\), not counting brackets and commas.</p>
+        <p>For each of the following clauses indicate the maximal and the strictly maximal literal occurrences. Explain your answers.</p>
+        <ol>
+          <li>\(\neg P(a)\lor Q(f(a),b)\lor P(f(a))\)</li>
+          <li>\(\neg P(f(a))\lor P(f(a))\lor Q(a,b)\), where \(P(f(a))\succ Q(a,b)\)</li>
+          <li>\(Q(a,b)\lor Q(a,b)\lor\neg P(b)\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(\Sigma=\{P/1,f/1,a/0\}\). Order the ground atoms by the number of symbols, the larger atom being greater.</p>
+        <p>Determine which literals in the following clauses are strictly maximal. For each such literal give a ground substitution making it strictly maximal in the corresponding instance.</p>
+        <ol>
+          <li>\(P(x)\lor P(f(x))\)</li>
+          <li>\(P(f(x))\lor P(f(y))\)</li>
+          <li>\(\neg P(x)\lor P(x)\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(A\succ B\succ C\) be an ordering of ground atoms. Consider \(D_1=B\lor C\) and \(D_2=\neg B\lor A\).</p>
+        <p>Is resolution of \(D_1\) and \(D_2\) on \(B\) permitted in ordered resolution if no literals are selected? What if \(\neg B\) is selected in \(D_2\)? State the conditions on the two premises and give the conclusion whenever the inference is permitted.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(P(f(f(a)))\succ P(f(a))\succ P(a)\). Consider the following set \(N\) of ground clauses.</p>
+        <ol>
+          <li>\(\neg P(a)\lor P(f(a))\)</li>
+          <li>\(\neg P(f(a))\lor P(f(f(a)))\)</li>
+          <li>\(\neg P(f(f(a)))\)</li>
+        </ol>
+        <p>Define a selection function \(S\) such that no ordered resolution or ordered factoring inference is possible from \(N\). Select as few negative literal occurrences as possible. Show why each selection is needed.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(\succ\) be a total and well-founded ordering on ground atoms such that atoms with more symbols are greater. No literal is selected.</p>
+        <p>Use ordered resolution to check satisfiability of the following set of clauses.</p>
+        <ol>
+          <li>\(P(a)\)</li>
+          <li>\(\neg P(x)\lor P(f(x))\)</li>
+          <li>\(\neg P(f(f(a)))\)</li>
+        </ol>
+        <p>Give a linear derivation and the unifiers used. Explain whether resolution between clauses 1 and 2 is permitted in the first step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the following set of clauses.</p>
+        <ol>
+          <li>\(P(x)\lor P(f(x))\)</li>
+          <li>\(P(y)\lor\neg P(f(y))\)</li>
+          <li>\(\neg P(a)\)</li>
+        </ol>
+        <p>Let \(\succ\) be a total and well-founded ordering on ground atoms in which \(P(f(t))\succ P(t)\) for every ground term \(t\). No literals are selected.</p>
+        <p>Use ordered resolution and ordered factoring to derive \(\bot\). Annotate each step with the inference and the most general unifier. Use \(i.j\) to denote literal \(j\) of clause \(i\).</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(\succ\) order ground atoms by symbol count, larger atoms being greater, with ties broken by a fixed total ordering. Consider the clauses</p>
+        <ol>
+          <li>\(P(a)\)</li>
+          <li>\(\neg P(x)\lor Q(f(x))\)</li>
+          <li>\(\neg Q(y)\lor R(g(y))\)</li>
+          <li>\(\neg R(g(f(a)))\)</li>
+        </ol>
+        <p>The selection function selects the negative literal in each of clauses 2 and 3 and selects nothing in any other clause. Give an ordered resolution refutation with this selection function. State why each of your inferences is allowed and indicate the unifiers.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

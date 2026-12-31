@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 10 · SMT and program verification | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-10" data-written aria-labelledby="formal-lecture-10-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-10-title" tabindex="-1">Lecture 10 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">SMT and program verification · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(T\) be a theory and let \(F(\bar x)\) and \(G(\bar x)\) be quantifier-free formulae. Consider the verification condition</p>
+        <p>\[T\models\forall\bar x\,(F(\bar x)\to G(\bar x)).\]</p>
+        <p>Write down a quantifier-free satisfiability problem modulo \(T\) which can be used to check this condition. Explain the use of fresh constants. What do the answers SAT and UNSAT mean for the original condition?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the following validity problem in the theory of linear integer arithmetic.</p>
+        <p>\[T_{\mathrm{lin}}\models\forall i\,\forall j\,\forall k\,((i+2\leq j\land j\leq k+1)\to i&lt;k).\]</p>
+        <p>Write down the corresponding satisfiability problem. Determine the answer an SMT solver should return and justify it.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(x,y\) range over the integers. Consider the formula</p>
+        <p>\[(x&lt;y\lor x=y)\land y\leq x\land x\neq y.\]</p>
+        <p>Replace the distinct atomic comparisons \(x&lt;y,\ x=y,\ y\leq x\) by propositional variables, treating \(x\neq y\) as \(\neg(x=y)\). Give a satisfying assignment of the propositional abstraction. Is it consistent with linear integer arithmetic? Explain the role of the theory solver in this example.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(a\) be an integer array with integer indices and let \(b=\operatorname{store}(a,i,v)\).</p>
+        <p>Write down the axioms for reading an array after an update. Use them to simplify \(\operatorname{select}(b,j)\) in the cases \(i=j\) and \(i\neq j\). Is \(\operatorname{select}(b,j)=v\) sufficient to conclude that \(i=j\)? Justify your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(a,b\) be arrays of integers indexed by integers and let \(i,j,v\) be integers. Consider the assertion</p>
+        <p>\[(j=i+1\land b=\operatorname{store}(a,i+j,v))\to\operatorname{select}(b,2i+1)=v.\]</p>
+        <p>Explain how to check validity of its universal closure using an SMT solver. Write down the formula to be checked, identify the theories required and give the expected result.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the program below. The variables \(x,y\) range over the integers. Initially \(x\geq0\) and \(y\geq0\).</p>
+        <pre><code>x := x + y
+y := x - y
+x := x - y</code></pre>
+        <p>The post-condition is that the final values of \(x\) and \(y\) are the initial values of \(y\) and \(x\), respectively.</p>
+        <p>Write down formulae for the pre-condition, the assignments and the post-condition, using fresh variables for the intermediate values. How would you use an SMT solver to check the post-condition for all eligible inputs?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the program below. The array \(a\) has integer entries and length at least 2.</p>
+        <pre><code>if a[0] &gt; a[1] then
+  a[0] := a[1]
+  a[1] := a[0]</code></pre>
+        <p>The post-condition states that \(a[0]\leq a[1]\) and that the sum of the two entries has not changed.</p>
+        <p>Write down the formula describing the program in the language of arrays and arithmetic. Assignments are executed in sequence. Give the SMT query for a violation of the post-condition and, if possible, an input witnessing a violation.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 8 points</p>
+        <p>Consider the program below. The initial values of the array \(a\) at indices 0, 1 and 2 are either 0 or 1.</p>
+        <pre><code>if a[0] &gt; a[1] then
+  t := a[0]
+  a[0] := a[1]
+  a[1] := t
+if a[1] &gt; a[2] then
+  t := a[1]
+  a[1] := a[2]
+  a[2] := t</code></pre>
+        <p>The post-condition is \(a[0]\leq a[1]\land a[1]\leq a[2]\).</p>
+        <p>Explain how to use an SMT solver to check whether the program satisfies the post-condition for all eligible inputs. Write down the corresponding formulae in the language of arrays and arithmetic. If the post-condition can fail, give an input and the final array entries.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Let \(a\) be an array of integers of length 3. Consider the following program.</p>
+        <pre><code>m := a[0]
+if m &lt; a[1] then
+  m := a[1]
+if m &lt; a[2] then
+  m := a[2]</code></pre>
+        <p>Write down a quantifier-free formula expressing that the final value of \(m\) is the maximum of the three entries. Is it sufficient to state that every entry is less than or equal to \(m\)? Explain your answer. Give a verification condition for the program.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 7 points</p>
+        <p>Consider the following program, where \(a\) is an integer array of length \(n&gt;0\) and \(0\leq i,j&lt;n\).</p>
+        <pre><code>a[i] := a[i] + 1
+a[j] := a[j] + 1</code></pre>
+        <p>We want to show that the final value of \(a[i]\) is its initial value plus one.</p>
+        <p>Give the formula to be checked for satisfiability in the theories of arrays and arithmetic. Does the program satisfy the post-condition for all eligible inputs? If necessary, strengthen the pre-condition by a condition on the indices and justify it.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

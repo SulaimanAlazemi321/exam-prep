@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 1 · Orderings and propositional logic | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-1" data-written aria-labelledby="formal-lecture-1-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-1-title" tabindex="-1">Lecture 1 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Orderings and propositional logic · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Consider the set \(X=\{a,b,c,d,e\}\). Let \(\succ\) be the smallest transitive relation on \(X\) containing the pairs \((a,b),(a,c),(b,d),(c,d),(c,e)\).</p>
+        <p>Write down all minimal and all maximal elements of \(X\). Does \(X\) have a smallest element? Explain your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>For each of the following statements determine whether it is true or false. Give a proof or a counterexample in each case.</p>
+        <ol>
+          <li>Every strict ordering on a non-empty finite set has a minimal element.</li>
+          <li>If a strict ordering on an infinite set has a smallest element, then it is well-founded.</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Let \(\mathbb N=\{0,1,\ldots\}\). For \(m,n\in\mathbb N\) define \(m\succ n\) iff \(m\geq n+2\).</p>
+        <p>Is \(\succ\) a strict ordering? Is it total? Is it well-founded? Justify your answers.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>State the Noetherian induction theorem for an ordering \((X,\succ)\) and a property \(Q\) of elements of \(X\).</p>
+        <p>Explain where the assumption on \(\succ\) is used in a proof of the theorem by contradiction.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(&gt;_{\mathrm{lex}}\) be the lexicographic extension of the usual ordering \(&gt;\) on \(\mathbb N\) to pairs, comparing the first components first.</p>
+        <p>Write down three different pairs smaller than \((1,0)\). Are there infinitely many such pairs? Does this contradict well-foundedness of \(&gt;_{\mathrm{lex}}\)? Explain your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 3 points</p>
+        <p>Consider the order \(a&gt;b&gt;c&gt;d\). Order the following multi-sets in the multi-set extension of this order, starting with the largest.</p>
+        <p>\[\{b,b,b\},\quad\{a,d\},\quad\{a,c,c\},\quad\{a\},\quad\{b,b,c,d\}.\]</p>
+        <p>Show how you compare \(\{a,d\}\) and \(\{b,b,b\}\) using the cancellation method.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(a\succ c\) and \(b\succ c\) be the only pairs of a strict ordering on \(\{a,b,c\}\). Consider the following multi-sets.</p>
+        <p>\[M=\{a,c,c\},\quad N=\{b,c\},\quad K=\{a,b\}.\]</p>
+        <p>Determine which of \(M,N,K\) are comparable under \(\succ_{\mathrm{mul}}\). Does the set \(\{M,N,K\}\) have a smallest element?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the propositional formula</p>
+        <p>\[F=(p\to(q\lor r))\land(q\to\neg r)\land p.\]</p>
+        <p>Write down all interpretations of \(p,q,r\) satisfying \(F\). Is \(F\to(q\leftrightarrow\neg r)\) valid? Explain your answer.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Determine whether the following formulae are logically equivalent. Justify your answer.</p>
+        <p>\[F=(p\to q)\lor(p\to r),\qquad G=p\to(q\lor r).\]</p>
+        <p>Does your answer change if the occurrence of \(\lor\) in \(G\) is replaced by \(\land\) and \(F\) is left unchanged?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(h\) be the Boolean function of three arguments which takes the value 1 iff exactly two of the arguments have value 1.</p>
+        <p>Write down the truth table of \(h\). Give a propositional formula representing \(h\) using only \(\neg,\land,\lor\). Explain how the formula is obtained from the table.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

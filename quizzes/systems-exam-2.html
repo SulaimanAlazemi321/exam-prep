@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exam 2 · Practice | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="systems-exam-2" aria-labelledby="systems-exam-2-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#secure-architecture/exam">← All exams</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="systems-exam-2-title" tabindex="-1">Exam 2 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">COMP60261 · 2 hours · 30 questions · 30 points</p>
+      <p>Answer all questions. Closed book. No calculators or notes. Rough paper is permitted.</p>
+      <p class="technical-note">Adapted from the weekly quizzes and Lecture 10. Submit the exam to review explanations and sources.</p>
+      <form autocomplete="off">
+        <p class="quiz-result" role="status" tabindex="-1" hidden></p>
+        <!-- Quiz 4 Original · Question 8 -->
+        <fieldset class="question">
+          <legend>Question 1</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A kernel exposes many system calls taking variable-length structures from user processes. Which statements about the security of this interface are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q1"><span>Entering the kernel establishes that the caller’s pointers refer to kernel-owned memory.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q1" data-correct><span>The number of operations and combinations of arguments makes complete testing difficult.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q1" data-correct><span>Testing can reveal faulty paths without proving that every path is correct.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q1" data-correct><span>A memory error in a system call handler can undermine isolation between applications.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q1"><span>A valid system call number guarantees that its arguments are safe.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The kernel must check untrusted arguments even after a legitimate transition. Complex handlers can contain errors that test suites have never exercised.</p>
+            <small class="text-muted">Quiz 4 Original · Question 8</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 5 Original · Question 20 -->
+        <fieldset class="question">
+          <legend>Question 2</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each mechanism by where its principal enforcement occurs. Assume conventional compiler-managed fat pointers and software-based language checks.</p>
+          <ol type="A"><li>Software mechanism</li><li>Hardware mechanism</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q2-1">FAT pointers</label><select id="systems-exam-2-q2-1" name="systems-exam-2-q2-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-2">Memory protection keys</label><select id="systems-exam-2-q2-2" name="systems-exam-2-q2-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-3">Trusted Execution Environments</label><select id="systems-exam-2-q2-3" name="systems-exam-2-q2-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-4">Supervisor/user isolation</label><select id="systems-exam-2-q2-4" name="systems-exam-2-q2-4" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-5">Memory safe languages</label><select id="systems-exam-2-q2-5" name="systems-exam-2-q2-5" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-6">Software fault isolation</label><select id="systems-exam-2-q2-6" name="systems-exam-2-q2-6" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option></select></li>
+            <li><label for="systems-exam-2-q2-7">Page tables</label><select id="systems-exam-2-q2-7" name="systems-exam-2-q2-7" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–A, 2–B, 3–B, 4–B, 5–A, 6–A, 7–B</p>
+            <p><strong>Feedback.</strong> The processor enforces privilege, translation permissions and hardware keys. Instrumentation and language checks can enforce restrictions in software.</p>
+            <small class="text-muted">Quiz 5 Original · Question 20</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 6 Original · Question 17 -->
+        <fieldset class="question">
+          <legend>Question 3</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A hosting company runs unrelated tenants in ordinary Linux containers and is considering moving them to separate virtual machines. Which statements explain the isolation concerns discussed in the course? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q3" data-correct><span>The containers share a host kernel.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q3" data-correct><span>A kernel defect reachable through a permitted system call could affect more than one container.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q3"><span>Namespaces make the host system call implementation irrelevant to container isolation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q3" data-correct><span>Conventional VMs place separate guest kernels behind a hypervisor boundary.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q3"><span>Each container necessarily has its own kernel and hardware page-table virtualisation layer.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Containers depend on one shared kernel with a large application-facing interface. A VM adds a distinct guest kernel and a different isolation boundary.</p>
+            <small class="text-muted">Quiz 6 Original · Question 17</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 2 Original · Question 17 -->
+        <fieldset class="question">
+          <legend>Question 4</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each development tool or technique to the activity that most directly characterises it in the memory-safety workflow discussed in the course.</p>
+          <ol type="A"><li>Checks instrumented memory accesses for errors such as a heap use after free.</li><li>Can report signed integer overflow in an instrumented computation.</li><li>Exercises a program with varied and malformed inputs.</li><li>Reasons about potential errors without executing the program.</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q4-1">AddressSanitizer</label><select id="systems-exam-2-q4-1" name="systems-exam-2-q4-1" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q4-2">Static analysis</label><select id="systems-exam-2-q4-2" name="systems-exam-2-q4-2" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q4-3">UndefinedBehaviorSanitizer</label><select id="systems-exam-2-q4-3" name="systems-exam-2-q4-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q4-4">Fuzzing</label><select id="systems-exam-2-q4-4" name="systems-exam-2-q4-4" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–A, 2–D, 3–B, 4–C</p>
+            <p><strong>Feedback.</strong> Fuzzing supplies test cases and static analysis reasons about code without running it. ASan and UBSan check different properties on executed paths.</p>
+            <small class="text-muted">Quiz 2 Original · Question 17</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 6 Original · Question 9 -->
+        <fieldset class="question">
+          <legend>Question 5</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A guest OS needs to run its kernel at ring 0 without displacing the host monitor. Which properties of Intel VT-x make this possible? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q5" data-correct><span>VMX operation distinguishes root from non-root execution.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q5" data-correct><span>The processor can switch between guest and host execution state on controlled transitions.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q5"><span>A guest kernel must be rewritten to issue every instruction as a system call.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q5" data-correct><span>The guest may execute ring 0 code in non-root operation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q5"><span>Non-root operation removes the distinction between a guest application and its kernel.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The VMX distinction is separate from the ordinary privilege rings. Hardware maintains the information needed to transfer control between guest and monitor.</p>
+            <small class="text-muted">Quiz 6 Original · Question 9</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 4 Original · Question 13 -->
+        <fieldset class="question">
+          <legend>Question 6</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A Linux process is denied access to a file even though the ordinary file mode permits reading. SELinux is enforcing its policy. Which statements could explain the decision? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q6"><span>An owner’s chmod always overrides an SELinux denial.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q6"><span>SELinux authorises access solely by comparing the file and process names.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q6" data-correct><span>An operation with no applicable allow rule can be denied by default.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q6" data-correct><span>The process domain and file type can influence whether access is allowed.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q6" data-correct><span>SELinux can impose mandatory restrictions in addition to ordinary file permissions.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> SELinux evaluates policy over security contexts. An ordinary discretionary grant alone may be insufficient.</p>
+            <small class="text-muted">Quiz 4 Original · Question 13</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 1 Original · Question 16 -->
+        <fieldset class="question">
+          <legend>Question 7</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A reviewer claims that the following program leaks memory because f1 never calls free. Which statements are correct? (Select all that apply.)</p>
+          <pre><code>#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+char *f1() {
+    char *str = malloc(10 * sizeof(char));
+    return str;
+}
+void f2(char *param) {
+    memset(param, 0x0, 10);
+    free(param);
+}
+int main(int argc, char **argv) {
+    char *str = f1();
+    if(str != NULL)
+        f2(str);
+    return 0;
+}</code></pre>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q7" data-correct><span>On success, main receives a pointer to the allocation made by f1.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q7" data-correct><span>If allocation fails, the guard in main skips f2.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q7" data-correct><span>The call to f2 releases the successful allocation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q7"><span>Returning from f1 ends the lifetime of the allocated buffer.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q7"><span>main must also free str after f2 returns.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A heap allocation can outlive the function that requested it. The successful path releases it once in f2, and the failure path has nothing to release.</p>
+            <small class="text-muted">Quiz 1 Original · Question 16</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 3 Original · Question 16 -->
+        <fieldset class="question">
+          <legend>Question 8</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Using the classic Linux Completely Fair Scheduler model covered in the course, match each scheduling term to its meaning.</p>
+          <ol type="A"><li>The per-CPU structure holding runnable work.</li><li>The interval of CPU time allocated to a task in a scheduling period.</li><li>The scheduler taking the processor from a task before it blocks or yields.</li><li>The weighted measure of CPU time used to compare runnable tasks.</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q8-1">Timeslice</label><select id="systems-exam-2-q8-1" name="systems-exam-2-q8-1" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q8-2">Preemption</label><select id="systems-exam-2-q8-2" name="systems-exam-2-q8-2" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q8-3">Runqueue</label><select id="systems-exam-2-q8-3" name="systems-exam-2-q8-3" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+            <li><label for="systems-exam-2-q8-4">Virtual runtime</label><select id="systems-exam-2-q8-4" name="systems-exam-2-q8-4" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–B, 2–C, 3–A, 4–D</p>
+            <p><strong>Feedback.</strong> The runqueue contains runnable work, vruntime measures weighted service, the timeslice describes a CPU allocation and preemption lets the kernel interrupt a running task.</p>
+            <small class="text-muted">Quiz 3 Original · Question 16</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 2 Original · Question 8 -->
+        <fieldset class="question">
+          <legend>Question 9</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An image cache and its client hold pointers to the same heap-allocated Image. The client frees the pixels and then the Image. During eviction the cache first reads image-&gt;pixels through its retained pointer. Which error occurs at that first read?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q9"><span>A buffer over-read of a live pixel array</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q9"><span>A leak of the original image</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q9" data-correct><span>A use after free of the Image object</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q9"><span>A second call to free on the pixel array</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The cache accesses a field of an object whose lifetime has ended. A later attempt to release it again would be a separate error.</p>
+            <small class="text-muted">Quiz 2 Original · Question 8</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 5 Original · Question 7 -->
+        <fieldset class="question">
+          <legend>Question 10</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A code review is limited to compartment interface vulnerabilities (CIVs). Which findings fall within the classes of CIVs discussed in the course? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q10" data-correct><span>A reply includes private bytes in a field that should have been cleared.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q10" data-correct><span>A service accepts an operation after the session to which it belongs has ended.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q10" data-correct><span>A reply inadvertently contains a private object address.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q10"><span>A switch outside the system drops packets because its queue is full.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q10" data-correct><span>A permitted call can corrupt another compartment’s records through an unchecked argument.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Interfaces can expose data or addresses, permit unintended modification or violate the required order and lifetime of operations.</p>
+            <small class="text-muted">Quiz 5 Original · Question 7</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 1 Original · Question 10 -->
+        <fieldset class="question">
+          <legend>Question 11</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A programmer expects the following call to halve x. Which statements correctly explain what happens? (Select all that apply.)</p>
+          <pre><code>#include &lt;stdio.h&gt;
+void divide_by_two(int param) {
+    param = param / 2;
+}
+int main(int argc, char **argv) {
+    int x = 20;
+    divide_by_two(x);
+    printf(&quot;%d\n&quot;, x);
+    return 0;
+}</code></pre>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q11"><span>The C language requires the compiler to discard the assignment at compile time.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q11" data-correct><span>The value of param becomes 10 during the call.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q11" data-correct><span>The value printed by main is 20.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q11"><span>The assignment changes x as long as the function is inlined.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q11"><span>The parameter and x refer to the same C object because they have the same type.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The argument is passed by value. Changing the parameter affects the local copy. Inlining must preserve that behaviour.</p>
+            <small class="text-muted">Quiz 1 Original · Question 10</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 2 Original · Question 20 -->
+        <fieldset class="question">
+          <legend>Question 12</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>Match each protection to the security property it most directly enforces or supports.</p>
+          <ol type="A"><li>Varies the placement of regions such as libraries between executions.</li><li>Marks a specific memory page as ineligible for instruction fetch.</li><li>Checks a guard value for corruption when a function exits.</li><li>Forbids simultaneous write and execute permission on the same page.</li><li>Restricts transfers to a permitted set of destinations.</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q12-1">Stack canary</label><select id="systems-exam-2-q12-1" name="systems-exam-2-q12-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-exam-2-q12-2">NX bit</label><select id="systems-exam-2-q12-2" name="systems-exam-2-q12-2" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-exam-2-q12-3">Control-flow integrity</label><select id="systems-exam-2-q12-3" name="systems-exam-2-q12-3" class="form-control input-sm" data-answer="E"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-exam-2-q12-4">ASLR</label><select id="systems-exam-2-q12-4" name="systems-exam-2-q12-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+            <li><label for="systems-exam-2-q12-5">W^X</label><select id="systems-exam-2-q12-5" name="systems-exam-2-q12-5" class="form-control input-sm" data-answer="D"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–B, 3–E, 4–A, 5–D</p>
+            <p><strong>Feedback.</strong> Layout, control-flow policy, permission combinations, stack corruption detection and per-page execution permission address different risks.</p>
+            <small class="text-muted">Quiz 2 Original · Question 20</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 5 Original · Question 14 -->
+        <fieldset class="question">
+          <legend>Question 13</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Two mutually distrustful components share a process. Which responsibilities belong to the CALL/RETURN transition machinery in the compartmentalisation model covered in the course? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q13" data-correct><span>They must clear registers and switch stacks to prevent data leaks</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q13"><span>They always execute asynchronously using message passing</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q13"><span>They can only be implemented at the kernel level</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q13" data-correct><span>They must enforce cross-compartment control flow integrity</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q13" data-correct><span>They perform protection domain switches between compartments</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> A transition changes the active protection domain, restricts control flow and prevents private state from leaking through registers or stacks. It can be implemented in user space when suitable mechanisms exist.</p>
+            <small class="text-muted">Quiz 5 Original · Question 14</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 3 Original · Question 17 -->
+        <fieldset class="question">
+          <legend>Question 14</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A process issues a load from a virtual address. Which component performs the processor’s address translation using a cached entry or the mapping information supplied by the OS?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q14"><span>The block I/O scheduler</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q14"><span>The C heap allocator</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q14"><span>The executable’s dynamic linker</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q14" data-correct><span>The Memory Management Unit</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The MMU performs translation in hardware. The OS sets up the mappings and handles faults that require software intervention.</p>
+            <small class="text-muted">Quiz 3 Original · Question 17</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 4 Original · Question 9 -->
+        <fieldset class="question">
+          <legend>Question 15</legend>
+          <p class="question-type">Categorisation · 1 point</p>
+          <p>Classify each incident according to its most direct impact on the confidentiality, integrity or availability of the kernel or its services.</p>
+          <ol type="A"><li>Integrity</li><li>Availability</li><li>Confidentiality</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q15-1">A user sees an internal kernel address in a reply.</label><select id="systems-exam-2-q15-1" name="systems-exam-2-q15-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q15-2">A request changes a credential field without authorisation.</label><select id="systems-exam-2-q15-2" name="systems-exam-2-q15-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q15-3">An output buffer exposes another user’s data.</label><select id="systems-exam-2-q15-3" name="systems-exam-2-q15-3" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q15-4">A faulty driver modifies a protected kernel table.</label><select id="systems-exam-2-q15-4" name="systems-exam-2-q15-4" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q15-5">A fault prevents the kernel from servicing any further requests.</label><select id="systems-exam-2-q15-5" name="systems-exam-2-q15-5" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q15-6">Resource exhaustion leaves no capacity to serve legitimate processes.</label><select id="systems-exam-2-q15-6" name="systems-exam-2-q15-6" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–A, 3–C, 4–A, 5–B, 6–B</p>
+            <p><strong>Feedback.</strong> Disclosure reveals state, unauthorised modification changes state and loss of service prevents legitimate use.</p>
+            <small class="text-muted">Quiz 4 Original · Question 9</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 6 Original · Question 8 -->
+        <fieldset class="question">
+          <legend>Question 16</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Several guest operating systems share a host whose processors support hardware virtualisation. Which statements describe the virtual machine monitor’s role and design objectives? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q16" data-correct><span>It multiplexes physical resources between virtual machines</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q16" data-correct><span>It ensures strong isolation between virtual machines</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q16"><span>It emulates all CPU instructions in software for performance reasons</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q16" data-correct><span>It provides near-native performance for guest operating systems</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q16"><span>It allows guest operating systems to bypass hardware control for efficiency</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The monitor distributes resources and enforces isolation while allowing ordinary instructions to run efficiently. Emulating all instructions would undermine that performance goal.</p>
+            <small class="text-muted">Quiz 6 Original · Question 8</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 1 Original · Question 2 -->
+        <fieldset class="question">
+          <legend>Question 17</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>Assume the standard I/O declarations are visible and both calls succeed. What appears on standard output when the following program terminates? Ignore any prompt printed by the shell.</p>
+          <pre><code>#include &lt;stdio.h&gt;
+int main() {
+    printf(&quot;hello, world&quot;);
+    printf(&quot;hello, world&quot;);
+}</code></pre>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q17"><span>Two separate lines containing hello, world</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q17" data-correct><span>hello, worldhello, world on one line</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q17"><span>hello, world hello, world with an extra space between the calls</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q17"><span>Only the second occurrence of hello, world</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Neither format string contains a newline or trailing space. The second call continues immediately after the first.</p>
+            <small class="text-muted">Quiz 1 Original · Question 2</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 4 Original · Question 11 -->
+        <fieldset class="question">
+          <legend>Question 18</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A regular user executes a root-owned binary on a Linux filesystem that honours special permission bits. Assuming the usual privilege transition is permitted, which bit makes the effective user ID become the file owner’s ID?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q18" data-correct><span>The set-user-ID bit</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q18"><span>The sticky bit</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q18"><span>The group execute bit</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q18"><span>The set-group-ID bit</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Setuid changes the effective user identity on execution under the stated conditions. Setgid concerns group identity, and the sticky bit has a different role on directories.</p>
+            <small class="text-muted">Quiz 4 Original · Question 11</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 3 Original · Question 3 -->
+        <fieldset class="question">
+          <legend>Question 19</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A system originally designed for a single trusted user is to run applications supplied by unrelated tenants. Which statements about revising its threat model are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q19"><span>A threat model assumes that all components of the OS are always trusted and cannot fail.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q19"><span>The threat model only concerns physical attacks and not software-based threats.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q19" data-correct><span>The threat model helps determine which parts of the OS must be within the Trusted Computing Base (TCB).</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q19" data-correct><span>Changing the assumed attacker capabilities can affect the design and complexity of security mechanisms.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q19" data-correct><span>The threat model defines what types of attackers or actions the system is designed to defend against.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Changing who can supply code changes the assumptions that the security design must support. The model identifies the threats and helps determine which components must be trusted.</p>
+            <small class="text-muted">Quiz 3 Original · Question 3</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 5 Original · Question 12 -->
+        <fieldset class="question">
+          <legend>Question 20</legend>
+          <p class="question-type">Matching · 1 point</p>
+          <p>An automated tool must identify data that two compartments need to share. Match each analysis approach to its characteristic trade-off.</p>
+          <ol type="A"><li>Combines program reasoning with observed behaviour and can inherit limitations of both.</li><li>May omit required objects on paths that were never exercised.</li><li>May include objects that no real execution shares.</li></ol>
+          <ol class="matching-prompts">
+            <li><label for="systems-exam-2-q20-1">Conservative static analysis</label><select id="systems-exam-2-q20-1" name="systems-exam-2-q20-1" class="form-control input-sm" data-answer="C"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q20-2">Hybrid analysis</label><select id="systems-exam-2-q20-2" name="systems-exam-2-q20-2" class="form-control input-sm" data-answer="A"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+            <li><label for="systems-exam-2-q20-3">Dynamic analysis over a test workload</label><select id="systems-exam-2-q20-3" name="systems-exam-2-q20-3" class="form-control input-sm" data-answer="B"><option value="">—</option><option>A</option><option>B</option><option>C</option></select></li>
+          </ol>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Correct answer.</strong> 1–C, 2–A, 3–B</p>
+            <p><strong>Feedback.</strong> A conservative static estimate may share too much. A trace may miss a legitimate path. Using both types of evidence still requires a policy for reconciling them.</p>
+            <small class="text-muted">Quiz 5 Original · Question 12</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 7 Original · Question 4 -->
+        <fieldset class="question">
+          <legend>Question 21</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A pointer p of type int * refers to the second element of a ten-element array on a byte-addressed processor with four-byte ints and eight-byte pointers. Which statements about p++ are correct? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q21"><span>The displacement is eight bytes because that is the width of a pointer.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q21" data-correct><span>The numerical address increases by four in the conventional flat-address model.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q21" data-correct><span>The compiler can implement the operation with ordinary integer address arithmetic.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q21"><span>The processor must read the length of the array from metadata stored in p.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q21" data-correct><span>After the increment p refers to the third element.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Pointer arithmetic is scaled by the size of the pointed-to object. The compiler knows that size even when the machine representation is a plain address.</p>
+            <small class="text-muted">Quiz 7 Original · Question 4</small>
+          </div>
+        </fieldset>
+
+        <!-- Lecture 10 · Slide 23 -->
+        <fieldset class="question">
+          <legend>Question 22</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A manufacturer evaluates an Arbiter PUF built from pairs of nominally identical signal paths. Which statements describe its operation? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q22" data-correct><span>Small differences in propagation time can arise during fabrication.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q22"><span>The response is determined by the amount of physical memory installed.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q22" data-correct><span>The input challenge can select connections through multiplexers.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q22"><span>The response is the digest of the most recently installed firmware.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q22" data-correct><span>An arbiter records which signal reaches its destination first.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The selected paths carry a signal whose relative arrival times reflect physical variation. The arbiter turns that timing comparison into a response bit.</p>
+            <small class="text-muted">Lecture 10 · Slide 23</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 7 Original · Question 19 -->
+        <fieldset class="question">
+          <legend>Question 23</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>A CHERI system must constrain a legacy integer-relative load that supplies no explicit capability operand. Which component provides the implicit data authority in the lecture’s model?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q23"><span>A four-bit MTE allocation tag</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q23" data-correct><span>The Default Data Capability (DDC)</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q23"><span>The sentry of the last library called</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q23"><span>The Program Counter Capability (PCC)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The DDC supplies bounds and permissions for legacy integer-relative data accesses. The PCC governs instruction execution.</p>
+            <small class="text-muted">Quiz 7 Original · Question 19</small>
+          </div>
+        </fieldset>
+
+        <!-- Week 10 study quiz · Question 5 -->
+        <fieldset class="question">
+          <legend>Question 24</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Consider a system that must halt when a boot stage fails authentication. Which statements describe how its chain of trust is extended from power-on to the operating system? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q24" data-correct><span>A trusted bootloader verifies the next stage before allowing it to execute.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q24"><span>The first-stage bootloader verifies itself after it starts executing.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q24" data-correct><span>The Boot ROM checks the first-stage bootloader before transferring control.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q24"><span>Verification of the first bootloader automatically covers any image it loads later.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q24"><span>A signed kernel is guaranteed to be free of runtime memory errors.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The ROM checks the first stage and each accepted stage checks its successor before transfer. Authorising one stage does not automatically authorise everything it might load.</p>
+            <small class="text-muted">Week 10 study quiz · Question 5</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 8 Original · Question 6 -->
+        <fieldset class="question">
+          <legend>Question 25</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>An embedded designer considers an MPU or a RISC-V PMP unit instead of a paging MMU. Which statements describe the architectural distinction in the course model? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q25"><span>A region-based MPU must perform a page table walk whenever the current process changes.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q25" data-correct><span>Privileged software configures region boundaries and access permissions.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q25" data-correct><span>Avoiding address translation removes the variability due to translation cache misses.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q25"><span>A region-based MPU gives each task a separately translated virtual address space by default.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q25" data-correct><span>The region-based unit checks CPU-generated physical addresses.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An MPU or PMP checks physical regions directly. A paging MMU translates through mappings and may incur variable translation costs.</p>
+            <small class="text-muted">Quiz 8 Original · Question 6</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 7 Original · Question 1 -->
+        <fieldset class="question">
+          <legend>Question 26</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>Consider the original von Neumann model before the addition of modern memory protections. Which statements explain the security concern associated with the stored-program design? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q26" data-correct><span>The processor can interpret a word as an instruction if it is fetched as one.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q26" data-correct><span>A store can change a word that the processor will later fetch as an instruction.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q26" data-correct><span>A common memory holds instructions and application data.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q26"><span>The insecurity arises solely because a shared bus limits memory bandwidth.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q26"><span>A memory word carries a permanent hardware type identifying it as either code or data.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The basic model allows the same storage to supply instructions and data. Separate write and execute restrictions require additional enforcement.</p>
+            <small class="text-muted">Quiz 7 Original · Question 1</small>
+          </div>
+        </fieldset>
+
+        <!-- Week 10 study quiz · Question 4 -->
+        <fieldset class="question">
+          <legend>Question 27</legend>
+          <p class="question-type">Multiple choice · 1 point</p>
+          <p>An organisation needs to manage the lifecycle of high-value keys and serve simultaneous signing requests from a fleet of servers. Which of the following components is intended for this role?</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="systems-exam-2-q27"><span>A Memory Protection Unit (MPU)</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q27"><span>A virtual TPM belonging to one guest VM</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q27"><span>An individual Platform Configuration Register (PCR)</span></label>
+            <label class="choice"><input type="radio" name="systems-exam-2-q27" data-correct><span>A Hardware Security Module (HSM)</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> An HSM is designed for high-throughput operations and managed access to keys across multiple clients. A TPM is normally associated with a particular platform.</p>
+            <small class="text-muted">Week 10 study quiz · Question 4</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 9 Original · Question 7 -->
+        <fieldset class="question">
+          <legend>Question 28</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>A guest OS frequently changes its page mappings. Why can a two-stage MMU reduce the cost of virtualisation compared with maintaining shadow translations in software? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q28" data-correct><span>The processor can perform the second translation without entering the monitor on each such translation.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q28" data-correct><span>Fewer traps may be needed to keep a software copy of guest translations synchronised.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q28"><span>All translation misses, including those involving missing mappings, cease to cause faults.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q28"><span>Guest virtual addresses can now be used directly as host physical addresses.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q28" data-correct><span>The guest can manage its own mappings while the hypervisor controls the backing host frames.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> Hardware composes the two mappings, reducing the need for shadow page-table maintenance. Invalid mappings and permission failures still require handling.</p>
+            <small class="text-muted">Quiz 9 Original · Question 7</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 8 Original · Question 12 -->
+        <fieldset class="question">
+          <legend>Question 29</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>On a processor affected by Meltdown, a prohibited read eventually raises a fault. Which statements explain why architectural fault handling alone was insufficient? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q29" data-correct><span>Removing most kernel mappings from the active user page tables addresses the specific exposure described in the lecture.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q29" data-correct><span>Squashing the architectural result could leave a change in cache state.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q29" data-correct><span>Out-of-order execution could allow transient work before the permission failure took effect.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q29"><span>The essential error was a DRAM cell losing charge in an adjacent row.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q29"><span>The CPU permanently granted user-mode read access to the kernel page.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The permission check still fails, but transient execution can leave microarchitectural effects. Kernel Page Table Isolation limits the mappings present during user execution.</p>
+            <small class="text-muted">Quiz 8 Original · Question 12</small>
+          </div>
+        </fieldset>
+
+        <!-- Quiz 7 Original · Question 8 -->
+        <fieldset class="question">
+          <legend>Question 30</legend>
+          <p class="question-type">Multiple answer · 1 point</p>
+          <p>An executable includes ARM Branch Target Identification (BTI) instructions. Which statements describe how BTI constrains indirect control transfers? (Select all that apply.)</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q30" data-correct><span>The system can enable enforcement on selected guarded pages.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q30" data-correct><span>A checked transfer to a location without an acceptable landing instruction can fault.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q30"><span>Each landing instruction records the unique address of the only call site allowed to reach it.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q30" data-correct><span>The compiler marks permissible indirect branch destinations.</span></label>
+            <label class="choice"><input type="checkbox" name="systems-exam-2-q30"><span>The processor chooses a destination by scanning forward from the supplied address.</span></label>
+          </div>
+          <div class="question-feedback" hidden>
+            <p class="question-score"></p>
+            <p><strong>Feedback.</strong> The compiler supplies landing instructions and the system enables guarded mappings. BTI checks the target class rather than encoding a unique caller for each destination.</p>
+            <small class="text-muted">Quiz 7 Original · Question 8</small>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Submit exam</button>
+          <button type="reset" class="btn btn-default" hidden>Try again</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

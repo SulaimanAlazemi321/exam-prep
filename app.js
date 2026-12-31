@@ -276,23 +276,15 @@ function questionCopyText(question) {
   return parts.join("\n\n");
 }
 
-function addQuestionCopyButton(question) {
-  // Capture the source before MathJax replaces it with rendered equations.
-  const text = questionCopyText(question);
+function copyToolbar(label, getText, draftLabel, getDraftText) {
   const toolbar = document.createElement("div");
   toolbar.className = "question-copy";
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "btn btn-default btn-xs";
-  button.textContent = "Copy question";
   const status = document.createElement("span");
   status.setAttribute("role", "status");
-  toolbar.append(button, status);
-  question.querySelector(".question-feedback").before(toolbar);
-
   let manualCopy;
   let statusTimeout;
-  button.addEventListener("click", async () => {
+
+  async function copy(text) {
     window.clearTimeout(statusTimeout);
     try {
       await navigator.clipboard.writeText(text);
@@ -305,16 +297,62 @@ function addQuestionCopyButton(question) {
         manualCopy.className = "form-control question-copy-text";
         manualCopy.readOnly = true;
         manualCopy.rows = 4;
-        manualCopy.setAttribute("aria-label", "Question and answer choices");
-        manualCopy.value = text;
+        manualCopy.setAttribute("aria-label", "Text to copy");
         toolbar.after(manualCopy);
       }
+      manualCopy.value = text;
       manualCopy.hidden = false;
       status.textContent = "Text selected for manual copy.";
       manualCopy.focus();
       manualCopy.select();
     }
+  }
+
+  function addButton(title, read) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn btn-default btn-xs";
+    button.textContent = title;
+    button.addEventListener("click", () => copy(read()));
+    toolbar.append(button);
+  }
+  addButton(label, getText);
+  if (getDraftText) addButton(draftLabel, getDraftText);
+  toolbar.append(status);
+  return toolbar;
+}
+
+function addQuestionCopyButton(question) {
+  // Capture the source before MathJax replaces it with rendered equations.
+  const text = questionCopyText(question);
+  question.querySelector(".question-feedback").before(copyToolbar("Copy question", () => text));
+}
+
+function initializeWrittenQuiz(panel) {
+  const questions = [...panel.querySelectorAll(".question")];
+  const items = questions.map(question => {
+    const text = questionCopyText(question);
+    const draft = question.querySelector(".written-answer textarea");
+    // Keep the original maths for copying, including choices moved on a sorting board.
+    const bank = question.querySelector('ol[type="A"]');
+    const options = bank ? [...bank.children].map(sourceText) : [];
+    const controls = [...question.querySelectorAll("select")];
+    if (question.querySelector(".matching-prompts")) initializeSorting(question);
+    const withDraft = () => {
+      const lines = [];
+      controls.forEach((control, index) => {
+        if (control.value) lines.push((index + 1) + ". " + options[control.selectedIndex - 1]);
+      });
+      if (draft.value.trim()) lines.push(draft.value);
+      return lines.length ? text + "\n\nMy answer:\n" + lines.join("\n") : text;
+    };
+    question.append(copyToolbar("Copy question", () => text, "Copy question and my draft", withDraft));
+    return { text, withDraft };
   });
+  questions[0].before(copyToolbar(
+    "Copy all questions", () => items.map(item => item.text).join("\n\n"),
+    "Copy all with my drafts", () => items.map(item => item.withDraft()).join("\n\n")
+  ));
 }
 
 // Use the original selects as the answer state for both input modes and grading.
@@ -529,6 +567,11 @@ function initializeQuiz(panel) {
       fullscreenPending = false;
     }
   });
+
+  if (panel.hasAttribute("data-written")) {
+    initializeWrittenQuiz(panel);
+    return;
+  }
 
   const form = panel.querySelector("form");
   const questions = [...form.querySelectorAll(".question")];

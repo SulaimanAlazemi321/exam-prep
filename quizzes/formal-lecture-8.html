@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 8 · Unification and general resolution | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-8" data-written aria-labelledby="formal-lecture-8-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-8-title" tabindex="-1">Lecture 8 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Unification and general resolution · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Apply the unification algorithm based on the \(\Rightarrow_U\)-rules to the following problem.</p>
+        <p>\[\{P(x,f(y),y)\doteq P(g(z),f(a),u)\}.\]</p>
+        <p>Here \(x,y,z,u\) denote variables and \(a\) is a constant. Indicate the rule applied in each step and read off a most general unifier, if one exists.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Consider the signature \(\Sigma=\{P/2,f/1,g/1,a/0\}\), where \(P\) is a predicate symbol. Apply the unification algorithm to each of the following problems.</p>
+        <ol>
+          <li>\(P(f(x),y)\doteq P(z,g(z))\)</li>
+          <li>\(P(x,g(x))\doteq P(f(y),y)\)</li>
+          <li>\(P(f(x),a)\doteq P(g(y),z)\)</li>
+        </ol>
+        <p>For each unifiable problem give a most general unifier. In all other cases give the rule which establishes failure.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Determine whether the following equational system has a simultaneous unifier. Here \(x,y,z,u\) denote variables and \(a\) is a constant.</p>
+        <p>\[\{f(x,y)\doteq f(g(z),u),\quad h(y,z)\doteq h(a,u)\}.\]</p>
+        <p>Show the steps of the \(\Rightarrow_U\)-algorithm. If the system is unifiable, write down a most general unifier and verify it on both equations.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the atoms \(P(x,f(y))\) and \(P(g(z),f(z))\), where \(x,y,z\) are variables. A proposed most general unifier is \(\theta=\{x/g(a),y/a,z/a\}\), where \(a\) is a constant.</p>
+        <p>Is \(\theta\) a unifier? Is it most general? Justify your answers using the definition of a most general unifier.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Determine whether the following clauses have positive factors. Here \(x,y,z\) denote variables and \(a\) is a constant.</p>
+        <ol>
+          <li>\(P(x,f(y))\lor P(a,f(z))\lor Q(y)\)</li>
+          <li>\(P(x,x)\lor P(y,f(y))\)</li>
+          <li>\(\neg Q(x)\lor\neg Q(a)\lor P(x,a)\)</li>
+          <li>\(Q(f(x))\lor Q(y)\lor\neg P(x,y)\)</li>
+        </ol>
+        <p>Write down the most general unifier and the factor for each possible positive factoring inference.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Find all possible resolvents of the following pair of clauses using basic general resolution.</p>
+        <p>\[\begin{aligned} C&amp;=\neg P(x,y)\lor\neg P(y,f(x))\lor Q(x),\\ D&amp;=P(f(x),z)\lor R(x,z).\end{aligned}\]</p>
+        <p>Here \(x,y,z\) denote variables. Rename variables apart before applying resolution. For each resolvent indicate the literals resolved upon and a most general unifier.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the following clauses, where \(x,y\) are variables.</p>
+        <p>\[C=P(x)\lor Q(x),\qquad D=\neg P(f(x))\lor R(x,y).\]</p>
+        <p>It is claimed that these clauses have no resolvent since the equation \(x\doteq f(x)\) fails the occurs check. Is this argument correct? Explain your answer and write down all possible resolvents.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Use basic general resolution to check satisfiability of the following set of clauses.</p>
+        <ol>
+          <li>\(P(a)\)</li>
+          <li>\(\neg P(x)\lor Q(f(x))\)</li>
+          <li>\(\neg Q(y)\lor R(y,a)\)</li>
+          <li>\(\neg R(f(z),z)\)</li>
+        </ol>
+        <p>Write down the derivation in linear format. Indicate the relevant most general unifier at each step.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(N=\{P(x)\lor P(y),\ \neg P(u)\lor\neg P(v)\}\), where \(x,y,u,v\) are variables.</p>
+        <p>Use positive factoring and resolution to derive \(\bot\) from \(N\). Write down all inference steps, including any renaming of variables when a clause is used again.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Use resolution to show that if a binary relation \(R\) is symmetric and transitive, then \(R(x,y)\) implies \(R(x,x)\) for all \(x,y\).</p>
+        <p>Write down the first-order formulae expressing symmetry, transitivity and the property to be proved. Give the transformation to clausal form needed for a refutation and the resolution steps with their unifiers.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>

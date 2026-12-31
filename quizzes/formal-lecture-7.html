@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture 7 · Herbrand interpretations and ground resolution | Formal Methods | Exam Prep</title>
+  <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <main class="container standalone-quiz">
+    <section class="quiz-panel" data-quiz="formal-lecture-7" data-written aria-labelledby="formal-lecture-7-title">
+      <div class="quiz-toolbar">
+        <a class="back-link" href="../index.html#formal-methods/quizzes">← All quizzes</a>
+        <button class="btn btn-default btn-sm quiz-fullscreen" type="button">Full screen</button>
+      </div>
+      <h2 id="formal-lecture-7-title" tabindex="-1">Lecture 7 <span class="quiz-tag">Practice</span></h2>
+      <p class="quiz-meta">Herbrand interpretations and ground resolution · 10 written questions</p>
+      <p>Work on paper or draft your answers below. Points indicate the expected amount of work. There is no automatic marking. Drafts are temporary. Copy them before leaving the page.</p>
+      <fieldset class="question">
+        <legend>Question 1</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Let \(\Sigma=\{P/1,R/2,f/1,a/0,b/0\}\), where \(P,R\) are predicate symbols.</p>
+        <p>Write down the Herbrand universe and the Herbrand base over \(\Sigma\), using set notation. List all ground terms of depth at most 2, taking constants to be of depth 0. How many different ground \(R\)-atoms can be formed using only these terms?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 2</legend>
+        <p class="question-type">Essay · 4 points</p>
+        <p>Consider the Herbrand interpretation \(I=\{P(a),P(f(b)),Q(a,b),Q(b,b)\}\) over the signature \(\{P/1,Q/2,f/1,a/0,b/0\}\).</p>
+        <p>Evaluate the following ground clauses in \(I\). Explain your answers.</p>
+        <ol>
+          <li>\(\neg P(a)\lor Q(b,a)\)</li>
+          <li>\(P(b)\lor Q(a,b)\)</li>
+          <li>\(\neg Q(b,b)\lor\neg P(f(b))\)</li>
+          <li>\(\neg P(f(a))\lor Q(f(a),a)\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 3</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(\Sigma=\{P/1,Q/1,f/1,a/0,b/0\}\) and let \(I=\{P(a),P(b),Q(f(a)),Q(f(b))\}\) be a Herbrand interpretation.</p>
+        <p>Determine which of the following clauses are true in \(I\). For each false clause give a ground substitution witnessing this.</p>
+        <ol>
+          <li>\(\neg P(x)\lor Q(f(x))\)</li>
+          <li>\(\neg Q(x)\lor P(x)\)</li>
+          <li>\(P(x)\lor Q(x)\)</li>
+          <li>\(\neg Q(f(x))\lor P(x)\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 4</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the Herbrand interpretation over \(\Sigma=\{R/2,f/1,a/0\}\) given by</p>
+        <p>\[I=\{R(t,f(t))\mid t\text{ is a ground term over }\Sigma\}.\]</p>
+        <p>Evaluate each of the following clauses in this interpretation. Justify your answers.</p>
+        <ol>
+          <li>\(R(a,f(a))\)</li>
+          <li>\(R(x,x)\)</li>
+          <li>\(\neg R(x,y)\lor R(y,f(y))\)</li>
+          <li>\(\neg R(x,y)\lor\neg R(y,z)\lor R(x,z)\)</li>
+        </ol>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 5</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let \(\Sigma\) consist of a binary predicate symbol \(P\) and the constants \(a,b\). Consider the set of clauses</p>
+        <p>\[N=\{P(x,a)\lor P(b,x),\ \neg P(a,a),\ \neg P(b,b)\}.\]</p>
+        <p>Write down all ground instances of the clauses in \(N\). Using Herbrand’s theorem determine whether \(N\) is satisfiable. If it is, give a Herbrand interpretation satisfying \(N\).</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 6</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Suppose \(\Sigma=\{P/1,Q/1,a/0,b/0\}\) and \(N\) consists of the clauses</p>
+        <ol>
+          <li>\(P(x)\lor Q(x)\)</li>
+          <li>\(\neg P(a)\)</li>
+          <li>\(\neg Q(y)\lor P(b)\)</li>
+          <li>\(\neg P(b)\)</li>
+        </ol>
+        <p>Give a finite set of ground instances of clauses in \(N\) which is unsatisfiable. Give a ground resolution proof in linear form. What can you conclude about \(N\)?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 7</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Let the only constant be \(a\), the only function symbol of positive arity be \(f/1\), and the only predicate symbol be \(P/1\). Consider</p>
+        <p>\[N=\{P(a),\ \neg P(x)\lor P(f(f(x))),\ \neg P(f(a))\}.\]</p>
+        <p>Does \(N\) have a Herbrand model? If so, describe one by specifying exactly which ground atoms are true. Verify all three clauses in your interpretation.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 8</legend>
+        <p class="question-type">Essay · 6 points</p>
+        <p>Is the following formula valid?</p>
+        <p>\[\big(P(a)\land\forall x\,(P(x)\to P(f(x)))\big)\to P(b).\]</p>
+        <p>Explain your answer. Transform the negation into clausal form and try to construct a Herbrand interpretation over \(\{P/1,f/1,a/0,b/0\}\) satisfying the resulting clauses.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 8" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 9</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the following set \(N\) of clauses over the signature \(\{P/1,Q/1,a/0,b/0\}\).</p>
+        <ol>
+          <li>\(P(a)\lor P(b)\)</li>
+          <li>\(\neg P(a)\lor Q(a)\)</li>
+          <li>\(\neg P(b)\lor Q(b)\)</li>
+        </ol>
+        <p>Does \(N\models\exists x\,Q(x)\)? Does \(N\models Q(a)\)? Justify each answer using a ground resolution refutation or a Herbrand countermodel.</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 9" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+      <fieldset class="question">
+        <legend>Question 10</legend>
+        <p class="question-type">Essay · 5 points</p>
+        <p>Consider the following set \(N\) of clauses.</p>
+        <ol>
+          <li>\(R(a,b)\)</li>
+          <li>\(R(b,c)\)</li>
+          <li>\(\neg R(x,y)\lor\neg R(y,z)\lor R(x,z)\)</li>
+        </ol>
+        <p>The signature consists of \(R/2\) and constants \(a,b,c\).</p>
+        <p>A proposed Herbrand model is \(I=\{R(a,b),R(b,c)\}\). Check the proposal. If it fails, give a falsifying instance and extend \(I\) by as few atoms as possible to obtain a model. Does \(N\models R(c,a)\)?</p>
+        <details class="written-answer">
+          <summary>Draft an answer</summary>
+          <textarea class="form-control" rows="5" aria-label="Draft answer to question 10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        </details>
+      </fieldset>
+    </section>
+  </main>
+</body>
+</html>
